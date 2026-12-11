@@ -1,0 +1,30 @@
+# Never send secrets, runtime data or local tooling to the image build context.
+.env
+.env.*
+!.env.example
+**/tokens.json
+**/token.json
+**/credentials*.json
+**/client_secret*.json
+.streamlit/secrets.toml
+secrets/
+.git/
+.github/
+.venv/
+venv/
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+logs/
+runtime/
+data/
+tests/
+docs/
+.claude/
+# Databases are excluded except the labelled deployment seed.
+*.db
+*.db-*
+!deploy/seed/demo/phase9_demo.db

@@ -1,0 +1,36 @@
+# Groww Support Intelligence — Streamlit configuration (Phase 8).
+# No secrets belong here. Credentials come from environment variables (see .env.example and
+# docs/live-integration-setup.md).
+
+[theme]
+base = "light"
+primaryColor = "#00B386"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1B2430"
+linkColor = "#007A5C"
+borderColor = "#E2E8F0"
+baseRadius = "0.5rem"
+showWidgetBorder = true
+font = "sans-serif"
+
+[client]
+# Never show exception messages or stack traces in the browser (privacy).
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[runner]
+magicEnabled = false
+# Phase 8.1: with fast reruns, a click during a long-running external execution started a second
+# script thread while the first was still inside DeliveryGateway.execute (stale ledger snapshot,
+# duplicate_execution_refused). Disabled so reruns wait for the running script; the DB unique
+# index remains the authoritative duplicate guard.
+fastReruns = false
+
+[server]
+# Review CSV uploads are small; keep the limit low (MB).
+maxUploadSize = 5
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false

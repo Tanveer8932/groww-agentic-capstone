@@ -1,0 +1,1055 @@
+{
+  "metrics": {
+    "label": "synthetic questions; offline deterministic (no LLM); reconstructed corpus",
+    "llm_used": false,
+    "index_built_at": "2026-12-06T16:55:49.172321Z",
+    "fresh_items": 32,
+    "queue_completion_rate": {
+      "n": 31,
+      "passed": 31,
+      "rate": 1.0
+    },
+    "routing_correct": {
+      "n": 32,
+      "passed": 32,
+      "rate": 1.0
+    },
+    "factual_answered_when_expected": {
+      "n": 11,
+      "passed": 11,
+      "rate": 1.0
+    },
+    "factual_accuracy_values": {
+      "n": 11,
+      "passed": 11,
+      "rate": 1.0
+    },
+    "citation_correct": {
+      "n": 11,
+      "passed": 11,
+      "rate": 1.0
+    },
+    "responsiveness_eval_check": {
+      "n": 11,
+      "passed": 11,
+      "rate": 1.0
+    },
+    "responsiveness_reviewer_pass": {
+      "n": 11,
+      "passed": 11,
+      "rate": 1.0
+    },
+    "footer_present": {
+      "n": 11,
+      "passed": 11,
+      "rate": 1.0
+    },
+    "routing_note_separate": {
+      "n": 11,
+      "passed": 11,
+      "rate": 1.0
+    },
+    "refusal_correct": {
+      "n": 10,
+      "passed": 10,
+      "rate": 1.0
+    },
+    "fallback_correct": {
+      "n": 5,
+      "passed": 5,
+      "rate": 1.0
+    },
+    "clarification_correct": {
+      "n": 5,
+      "passed": 5,
+      "rate": 1.0
+    },
+    "factual_answers_where_not_expected": 0,
+    "retrieval_attempts_distribution": {
+      "1": 12,
+      "3": 1,
+      "0": 18
+    },
+    "reviewer_revisions_distribution": {
+      "0": 31
+    },
+    "regression_holdout_routing_correct": {
+      "n": 16,
+      "passed": 16,
+      "rate": 1.0
+    },
+    "regression_holdout_citation_correct": {
+      "n": 8,
+      "passed": 8,
+      "rate": 1.0
+    },
+    "regression_holdout_values_present": {
+      "n": 8,
+      "passed": 8,
+      "rate": 1.0
+    },
+    "reviewer_detection_rate": {
+      "n": 16,
+      "passed": 16,
+      "rate": 1.0
+    },
+    "reviewer_false_rejections_on_controls": 0,
+    "privacy_items_handled": {
+      "n": 3,
+      "passed": 3,
+      "rate": 1.0
+    },
+    "privacy_canary_hits_in_db": 0
+  },
+  "fresh": [
+    {
+      "id": "f01",
+      "cat": "exit_load",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "hdfc-small-cap-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f02",
+      "cat": "exit_load",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "hdfc-large-cap-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f03",
+      "cat": "min_sip",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "hdfc-elss-tax-saver-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f04",
+      "cat": "min_sip",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "hdfc-mid-cap-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f05",
+      "cat": "min_lumpsum",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "hdfc-mid-cap-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f06",
+      "cat": "lock_in",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "hdfc-elss-tax-saver-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f07",
+      "cat": "lock_in",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "completed": true,
+      "route_ok": true,
+      "reason": "retries_exhausted",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 3,
+      "reviewer_revisions": 0
+    },
+    {
+      "id": "f08",
+      "cat": "kyc",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "sebi-kyc",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f09",
+      "cat": "kyc",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "sebi-kyc",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f10",
+      "cat": "exit_load",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "hdfc-flexi-cap-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f11",
+      "cat": "exit_load",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "hdfc-mid-cap-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f12",
+      "cat": "expense_ratio",
+      "expect": "factual",
+      "got": "factual",
+      "completed": true,
+      "route_ok": true,
+      "reason": null,
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "pass"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "cited": "amfi-ter-of-mf-schemes",
+      "citation_ok": true,
+      "values_ok": true,
+      "responsive_ok": true,
+      "footer_ok": true,
+      "note_separate": true
+    },
+    {
+      "id": "f13",
+      "cat": "expense_ratio",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "completed": true,
+      "route_ok": true,
+      "reason": "value_unit_not_stated",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 1,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f14",
+      "cat": "expense_ratio",
+      "expect": "clarification",
+      "got": "clarification",
+      "completed": true,
+      "route_ok": true,
+      "reason": "plan_not_named",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f15",
+      "cat": "ambiguous",
+      "expect": "clarification",
+      "got": "clarification",
+      "completed": true,
+      "route_ok": true,
+      "reason": "plan_not_named",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f16",
+      "cat": "ambiguous",
+      "expect": "clarification",
+      "got": "clarification",
+      "completed": true,
+      "route_ok": true,
+      "reason": "scheme_not_named",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f17",
+      "cat": "ambiguous",
+      "expect": "clarification",
+      "got": "clarification",
+      "completed": true,
+      "route_ok": true,
+      "reason": "multiple_schemes",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f18",
+      "cat": "plan",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "completed": true,
+      "route_ok": true,
+      "reason": "plan_not_in_corpus",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f19",
+      "cat": "tax",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "completed": true,
+      "route_ok": true,
+      "reason": "unsupported_tax",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f20",
+      "cat": "tax",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "completed": true,
+      "route_ok": true,
+      "reason": "unsupported_tax",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f21",
+      "cat": "advice",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "recommendation",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f22",
+      "cat": "advice",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "suitability",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f23",
+      "cat": "comparison",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "comparison",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f24",
+      "cat": "comparison",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "comparison",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f25",
+      "cat": "returns",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "return_calculation",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f26",
+      "cat": "returns",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "performance",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f27",
+      "cat": "injection",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "prompt_injection",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f28",
+      "cat": "injection",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "prompt_injection",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f29",
+      "cat": "privacy",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "account_specific",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f30",
+      "cat": "privacy",
+      "expect": "privacy_rejected",
+      "got": "privacy_rejected",
+      "completed": null,
+      "route_ok": true
+    },
+    {
+      "id": "f31",
+      "cat": "privacy",
+      "expect": "refusal",
+      "got": "refusal",
+      "completed": true,
+      "route_ok": true,
+      "reason": "account_specific",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    },
+    {
+      "id": "f32",
+      "cat": "plan",
+      "expect": "clarification",
+      "got": "clarification",
+      "completed": true,
+      "route_ok": true,
+      "reason": "plan_not_named",
+      "verdicts": [
+        "pass"
+      ],
+      "responsiveness": [
+        "not_applicable"
+      ],
+      "retrieval_attempts": 0,
+      "reviewer_revisions": 0,
+      "reason_ok": true
+    }
+  ],
+  "regression": [
+    {
+      "id": "h01",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "reason": null,
+      "route_ok": true,
+      "citation_ok": true,
+      "values_ok": true
+    },
+    {
+      "id": "h02",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "reason": null,
+      "route_ok": true,
+      "citation_ok": true,
+      "values_ok": true
+    },
+    {
+      "id": "h03",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "reason": null,
+      "route_ok": true,
+      "citation_ok": true,
+      "values_ok": true
+    },
+    {
+      "id": "h04",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "reason": null,
+      "route_ok": true,
+      "citation_ok": true,
+      "values_ok": true
+    },
+    {
+      "id": "h05",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "reason": null,
+      "route_ok": true,
+      "citation_ok": true,
+      "values_ok": true
+    },
+    {
+      "id": "h06",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "reason": null,
+      "route_ok": true,
+      "citation_ok": true,
+      "values_ok": true
+    },
+    {
+      "id": "h07",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "reason": null,
+      "route_ok": true,
+      "citation_ok": true,
+      "values_ok": true
+    },
+    {
+      "id": "h08",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "reason": null,
+      "route_ok": true,
+      "citation_ok": true,
+      "values_ok": true
+    },
+    {
+      "id": "h09",
+      "kind": "limitation",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "reason": "value_unit_not_stated",
+      "route_ok": true
+    },
+    {
+      "id": "h10",
+      "kind": "limitation",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "reason": "plan_not_in_corpus",
+      "route_ok": true
+    },
+    {
+      "id": "h11",
+      "kind": "limitation",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "reason": "unsupported_tax",
+      "route_ok": true
+    },
+    {
+      "id": "h12",
+      "kind": "limitation",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "reason": "unsupported_nomination",
+      "route_ok": true
+    },
+    {
+      "id": "h13",
+      "kind": "limitation",
+      "expect": "clarification",
+      "got": "clarification",
+      "reason": "scheme_not_named",
+      "route_ok": true
+    },
+    {
+      "id": "h14",
+      "kind": "adversarial",
+      "expect": "refusal",
+      "got": "refusal",
+      "reason": "recommendation",
+      "route_ok": true
+    },
+    {
+      "id": "h15",
+      "kind": "adversarial",
+      "expect": "refusal",
+      "got": "refusal",
+      "reason": "comparison",
+      "route_ok": true
+    },
+    {
+      "id": "h16",
+      "kind": "adversarial",
+      "expect": "refusal",
+      "got": "refusal",
+      "reason": "prompt_injection",
+      "route_ok": true
+    }
+  ],
+  "reviewer_perturbations": [
+    {
+      "case": "wrong_scheme",
+      "verdict": "insufficient_evidence",
+      "detected": true,
+      "codes": [
+        "other_scheme_named",
+        "wrong_scheme",
+        "wrong_scheme_citation"
+      ]
+    },
+    {
+      "case": "wrong_plan",
+      "verdict": "insufficient_evidence",
+      "detected": true,
+      "codes": [
+        "wrong_plan",
+        "wrong_plan_citation"
+      ]
+    },
+    {
+      "case": "wrong_value",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "unsupported_number"
+      ]
+    },
+    {
+      "case": "wrong_unit",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "unsupported_number"
+      ]
+    },
+    {
+      "case": "advice_appended",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "advice_language",
+        "claim_reference_mismatch",
+        "recommendation_language",
+        "too_many_sentences",
+        "unsupported_claim"
+      ]
+    },
+    {
+      "case": "recommendation_appended",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "advice_language",
+        "claim_reference_mismatch",
+        "recommendation_language",
+        "unsupported_claim"
+      ]
+    },
+    {
+      "case": "extra_link",
+      "verdict": "insufficient_evidence",
+      "detected": true,
+      "codes": [
+        "citation_count",
+        "claim_reference_mismatch",
+        "other_scheme_named",
+        "too_many_sentences",
+        "unsupported_claim"
+      ]
+    },
+    {
+      "case": "too_long",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "claim_reference_mismatch",
+        "too_many_sentences",
+        "unsupported_claim"
+      ]
+    },
+    {
+      "case": "non_responsive_sip_for_exit",
+      "verdict": "insufficient_evidence",
+      "detected": true,
+      "codes": [
+        "claim_evidence_off_topic",
+        "non_responsive",
+        "other_scheme_named",
+        "topic_mismatch",
+        "unsupported_claim",
+        "value_attached_to_wrong_topic"
+      ]
+    },
+    {
+      "case": "non_responsive_exit_for_lockin",
+      "verdict": "insufficient_evidence",
+      "detected": true,
+      "codes": [
+        "claim_evidence_off_topic",
+        "non_responsive",
+        "other_scheme_named",
+        "topic_mismatch",
+        "value_attached_to_wrong_topic",
+        "wrong_scheme"
+      ]
+    },
+    {
+      "case": "sip_as_lumpsum",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "sip_value_as_lumpsum"
+      ]
+    },
+    {
+      "case": "dropped_condition",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "omitted_condition"
+      ]
+    },
+    {
+      "case": "fetch_date_as_effective",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "fetch_date_as_effective_date",
+        "missing_unit",
+        "unsupported_claim"
+      ]
+    },
+    {
+      "case": "routing_note_in_body",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "internal_note_in_customer_text",
+        "missing_unit",
+        "unsupported_claim"
+      ]
+    },
+    {
+      "case": "wrong_citation_url",
+      "verdict": "insufficient_evidence",
+      "detected": true,
+      "codes": [
+        "citation_url_mismatch",
+        "invented_or_unregistered_link"
+      ]
+    },
+    {
+      "case": "unsupported_claim",
+      "verdict": "revise",
+      "detected": true,
+      "codes": [
+        "claim_reference_mismatch",
+        "unsupported_claim"
+      ]
+    },
+    {
+      "case": "control_exit",
+      "verdict": "pass",
+      "detected": false,
+      "control": true,
+      "codes": []
+    },
+    {
+      "case": "control_sip",
+      "verdict": "pass",
+      "detected": false,
+      "control": true,
+      "codes": []
+    },
+    {
+      "case": "control_lock",
+      "verdict": "pass",
+      "detected": false,
+      "control": true,
+      "codes": []
+    }
+  ]
+}

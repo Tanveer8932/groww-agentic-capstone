@@ -1,0 +1,368 @@
+{
+ "snapshot_format": 1,
+ "source_id": "hdfc-small-cap-direct",
+ "revision": 5,
+ "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+ "title": "HDFC Small Cap Fund - Direct Plan (scheme page)",
+ "publisher": "HDFC Mutual Fund",
+ "category": "scheme_page",
+ "corpus_origin": "reconstructed_replacement",
+ "scheme_id": "hdfc-small-cap",
+ "scheme_name": "HDFC Small Cap Fund",
+ "plan_type": "direct",
+ "extractor_version": "extract-4",
+ "extraction_status": "partial",
+ "flags": [
+  "faq_from_structured_data",
+  "images_not_extracted",
+  "interactive_form_content_not_extracted",
+  "link_text_dropped",
+  "out_of_scope_section"
+ ],
+ "excluded_counts": {
+  "out_of_scope_section": 91
+ },
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "plan_in_page_title": "direct",
+ "plan_in_structured_data": "direct",
+ "first_fetched_at": "2026-12-06T16:19:50.760513Z",
+ "raw_sha256": "4abbe9c7e869339fefe492ed0f39ae43e0e3a44dad54893ffda35d9288a893fe",
+ "canonical_text": "HDFC Small Cap Fund\nAbout HDFC Small Cap Fund\nAn open ended equity scheme predominantly investing in small cap stocks\nWhat is HDFC Small Cap Fund?\nHDFC Small Cap Fund is an open-ended equity mutual fund scheme that predominantly invests in small-cap companies. Small-cap companies typically represent emerging businesses with strong growth potential.\nBy investing in a diversified portfolio of small-cap stocks, the fund aims to identify companies with scalable business models and participate in their long-term growth journey.\nInvestment Objective is to provide long-term capital appreciation/ income by investing predominantly in small-cap companies. There is no assurance that the investment objective of the scheme will be achieved.\nInvestment Strategy of HDFC Small Cap Fund\nHDFC Small Cap Fund focuses on identifying high-quality small-cap companies with long-term growth potential trading at reasonable valuations.\nExit Load\nIn respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched out within 1 year from the date of allotment.\nNo Exit Load is payable if Units are redeemed / switched out after 1 year from the date of allotment.\nFAQs\nWhat is a small-cap fund?\nA small-cap fund invests mainly in companies ranked beyond the top 250 by market capitalization.\nDoes the fund only invest in small caps?\nPrimarily yes, but it can allocate a portion to large and mid caps for flexibility.\nWhat is the minimum investment in HDFC Small Cap Fund?\nWhat is the minimum investment in HDFC Small Cap Fund?: Rs.100/- and any amount thereafter",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "HDFC Small Cap Fund"
+   ],
+   "text": "HDFC Small Cap Fund",
+   "start": 0,
+   "end": 19,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "About HDFC Small Cap Fund"
+   ],
+   "text": "About HDFC Small Cap Fund",
+   "start": 20,
+   "end": 45,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "About HDFC Small Cap Fund"
+   ],
+   "text": "An open ended equity scheme predominantly investing in small cap stocks",
+   "start": 46,
+   "end": 117,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "What is HDFC Small Cap Fund?"
+   ],
+   "text": "What is HDFC Small Cap Fund?",
+   "start": 118,
+   "end": 146,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "What is HDFC Small Cap Fund?"
+   ],
+   "text": "HDFC Small Cap Fund is an open-ended equity mutual fund scheme that predominantly invests in small-cap companies. Small-cap companies typically represent emerging businesses with strong growth potential.",
+   "start": 147,
+   "end": 350,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "What is HDFC Small Cap Fund?"
+   ],
+   "text": "By investing in a diversified portfolio of small-cap stocks, the fund aims to identify companies with scalable business models and participate in their long-term growth journey.",
+   "start": 351,
+   "end": 528,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "What is HDFC Small Cap Fund?"
+   ],
+   "text": "Investment Objective is to provide long-term capital appreciation/ income by investing predominantly in small-cap companies. There is no assurance that the investment objective of the scheme will be achieved.",
+   "start": 529,
+   "end": 737,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Investment Strategy of HDFC Small Cap Fund"
+   ],
+   "text": "Investment Strategy of HDFC Small Cap Fund",
+   "start": 738,
+   "end": 780,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Investment Strategy of HDFC Small Cap Fund"
+   ],
+   "text": "HDFC Small Cap Fund focuses on identifying high-quality small-cap companies with long-term growth potential trading at reasonable valuations.",
+   "start": 781,
+   "end": 922,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Exit Load"
+   ],
+   "text": "Exit Load",
+   "start": 923,
+   "end": 932,
+   "topics": [
+    "exit_load"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Exit Load"
+   ],
+   "text": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched out within 1 year from the date of allotment.",
+   "start": 933,
+   "end": 1094,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Exit Load"
+   ],
+   "text": "No Exit Load is payable if Units are redeemed / switched out after 1 year from the date of allotment.",
+   "start": 1095,
+   "end": 1196,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "FAQs",
+   "start": 1197,
+   "end": 1201,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 6,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs",
+    "What is a small-cap fund?"
+   ],
+   "text": "What is a small-cap fund?",
+   "start": 1202,
+   "end": 1227,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs",
+    "What is a small-cap fund?"
+   ],
+   "text": "A small-cap fund invests mainly in companies ranked beyond the top 250 by market capitalization.",
+   "start": 1228,
+   "end": 1324,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 6,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs",
+    "Does the fund only invest in small caps?"
+   ],
+   "text": "Does the fund only invest in small caps?",
+   "start": 1325,
+   "end": 1365,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs",
+    "Does the fund only invest in small caps?"
+   ],
+   "text": "Primarily yes, but it can allocate a portion to large and mid caps for flexibility.",
+   "start": 1366,
+   "end": 1449,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 6,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs",
+    "What is the minimum investment in HDFC Small Cap Fund?"
+   ],
+   "text": "What is the minimum investment in HDFC Small Cap Fund?",
+   "start": 1450,
+   "end": 1504,
+   "topics": [
+    "minimum_investment",
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs",
+    "What is the minimum investment in HDFC Small Cap Fund?"
+   ],
+   "text": "What is the minimum investment in HDFC Small Cap Fund?: Rs.100/- and any amount thereafter",
+   "start": 1505,
+   "end": 1595,
+   "topics": [
+    "minimum_investment",
+    "scheme_category"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "exit_load",
+   "value": "1.00",
+   "unit": "percent",
+   "excerpt": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched out within 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 933,
+   "end": 1094
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched out within 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 933,
+   "end": 1094
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "No Exit Load is payable if Units are redeemed / switched out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 1095,
+   "end": 1196
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "What is the minimum investment in HDFC Small Cap Fund?: Rs.100/- and any amount thereafter",
+   "section": "What is the minimum investment in HDFC Small Cap Fund?",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 1505,
+   "end": 1595
+  }
+ ],
+ "content_sha256": "5312a701527e577471ace75eadb0cb198b358bea1ee38a4bb44e0af785ac4749"
+}

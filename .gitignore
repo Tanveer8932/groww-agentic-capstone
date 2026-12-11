@@ -1,0 +1,86 @@
+# ---- Secrets and credentials (never commit) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+tokens.json
+token.json
+credentials*.json
+client_secret*.json
+service-account*.json
+.streamlit/secrets.toml
+secrets/
+
+# ---- Databases and runtime data ----
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+runtime/
+data/*
+!data/README.md
+
+# ---- Raw inputs (review exports, question dumps) ----
+*.csv
+!tests/fixtures/**/*.csv
+*.jsonl
+!tests/fixtures/**/*.jsonl
+*.xlsx
+imports/
+raw/
+
+# ---- Logs and generated artifacts ----
+*.log
+logs/
+eval/results/
+eval/reports/
+sources/snapshots/*
+!sources/snapshots/README.md
+indexes/
+*.npy
+*.npz
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# ---- Node / tooling / OS ----
+node_modules/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
+
+# ---- Phase 10: explicitly packaged, sanitized submission artifacts ----
+# Evaluation evidence (official first-run results + labelled post-fix re-runs). Reviewed: no
+# secrets, destinations, emails or PII; IDs and public official URLs only.
+!eval/results/
+eval/results/*
+!eval/results/*.json
+# Deployment seed: isolated demonstration DB (labelled) + official-source index and sanitized
+# snapshots of registered public official pages. See deploy/README.md and seed_manifest.json.
+!deploy/seed/
+!deploy/seed/**
+!deploy/seed/demo/phase9_demo.db
+!deploy/seed/index/chunks.jsonl
+!deploy/seed/index/embeddings.npy

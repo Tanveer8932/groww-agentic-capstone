@@ -1,0 +1,958 @@
+{
+ "snapshot_format": 1,
+ "source_id": "hdfc-large-cap-direct",
+ "revision": 1,
+ "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+ "title": "HDFC Large Cap Fund - Direct Plan (scheme page)",
+ "publisher": "HDFC Mutual Fund",
+ "category": "scheme_page",
+ "corpus_origin": "reconstructed_replacement",
+ "scheme_id": "hdfc-large-cap",
+ "scheme_name": "HDFC Large Cap Fund",
+ "plan_type": "direct",
+ "extractor_version": "extract-1",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "interactive_form_content_not_extracted",
+  "link_text_dropped",
+  "performance_content"
+ ],
+ "excluded_counts": {
+  "performance_content": 3
+ },
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "first_fetched_at": "2026-12-06T16:14:25.806228Z",
+ "raw_sha256": "57baca6176ed489e841b3ecf2bae8c6cde2d57e914b3f5ae07c4d7ee51555ce8",
+ "canonical_text": "HDFC Large Cap Fund\nAbout HDFC Large Cap Fund\nAn open ended equity scheme predominantly investing in large cap stocks.\nThis is a simple and performing scheme which is eligible for distribution by new cadre of distributors.\nThe Scheme aims to provide long-term capital appreciation. It will maintain a minimum exposure of 80% to Large Cap stocks, as defined by SEBI, which currently are the 100 largest companies in India in terms of full market capitalization. Generally, large cap companies are well established businesses that are in operation for a longer period of time and are well positioned to absorb business pressures across various market cycles. Due to their size, they also benefit from economies of scale.\nThe Scheme will remain diversified across key sectors and economic variables.\nReturns\n12.48%\nInception Date\n01/01/2013\nMin SIP\n₹ 100\nWealth Creation\n3 Years and above\nEntry Load\nAn entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.\nTER\nThe Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.\nIncluding Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio\n1.00\nLock in\nA lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.\nNAV NA\nNet Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.\nNA\nAUM (30/11/2026)\nAssets Under Management (AUM) is the total market value of all assets that a Mutual Fund manages on behalf of its investors.\n₹41,863.23 Cr.\nBenchmark\nA benchmark is a standard market index used to compare a Fund’s performance. It helps investors know whether the Fund is performing better, worse, or similar to the market.\nNIFTY 100 (Total Return Index)\nBenchmark Performance\nScheme Returns (%)\nScheme Returns (Rs.)\nBenchmark (Rs.)#\nAdditional Benchmark (Rs.)##\nPortfolio Allocation & Top Holdings\nAs on 31 Oct 2026\nExit Load\n● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment\nProduct Suitability\nThis product is suitable for investors who are seeking~ • to generate long-term capital appreciation/income • investment predominantly in Large-Cap companies ~Investors should consult their financial advisers if in doubt about whether the product is suitable for them\nFAQs\nThis product is suitable for investors who are seeking~\nTo generate long-term capital appreciation / income\nInvestment predominantly in Large-cap companies\n~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them\nInvestors can apply for their transactions requests either offline or electronically using the relevant application / transaction request forms available on our website or at any of our Officials Points of Acceptance.\nThe application form/transaction slip for subscription/ redemption/ switches can be submitted at our Official Points of Acceptances whose addresses are available on the website of the AMC. These include:\nAMC / RTA’s branches i.e. Investor Services Centres*\nHDFC MF website and App/ RTA website for Investors to transact\nMFSS/BSE StAR MF/NMF II platforms of the Stock Exchanges(s)\nAuthorized Points of Service of MF Utilities India Private Limited (MFUI)\nChannel partners/ Distributors/ RIAs/ Portfolio Managers/Execution Only Platforms (EOPs) who have tied up with the AMC\nMF Central\n* Note: Business Centres i.e. Sales offices of HDFC AMC are not Official Points of Acceptance of transactions. The above list is indicative. For further details, including cut-off timing and applicability of NAV, refer Section II. Please refer Scheme Documents above for more details",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "HDFC Large Cap Fund"
+   ],
+   "text": "HDFC Large Cap Fund",
+   "start": 0,
+   "end": 19,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund"
+   ],
+   "text": "About HDFC Large Cap Fund",
+   "start": 20,
+   "end": 45,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund"
+   ],
+   "text": "An open ended equity scheme predominantly investing in large cap stocks.",
+   "start": 46,
+   "end": 118,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund"
+   ],
+   "text": "This is a simple and performing scheme which is eligible for distribution by new cadre of distributors.",
+   "start": 119,
+   "end": 222,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund"
+   ],
+   "text": "The Scheme aims to provide long-term capital appreciation. It will maintain a minimum exposure of 80% to Large Cap stocks, as defined by SEBI, which currently are the 100 largest companies in India in terms of full market capitalization. Generally, large cap companies are well established businesses that are in operation for a longer period of time and are well positioned to absorb business pressures across various market cycles. Due to their size, they also benefit from economies of scale.",
+   "start": 223,
+   "end": 718,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund"
+   ],
+   "text": "The Scheme will remain diversified across key sectors and economic variables.",
+   "start": 719,
+   "end": 796,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Returns"
+   ],
+   "text": "Returns",
+   "start": 797,
+   "end": 804,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Returns"
+   ],
+   "text": "12.48%",
+   "start": 805,
+   "end": 811,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Inception Date"
+   ],
+   "text": "Inception Date",
+   "start": 812,
+   "end": 826,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Inception Date"
+   ],
+   "text": "01/01/2013",
+   "start": 827,
+   "end": 837,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Min SIP"
+   ],
+   "text": "Min SIP",
+   "start": 838,
+   "end": 845,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Min SIP"
+   ],
+   "text": "₹ 100",
+   "start": 846,
+   "end": 851,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Wealth Creation"
+   ],
+   "text": "Wealth Creation",
+   "start": 852,
+   "end": 867,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Wealth Creation"
+   ],
+   "text": "3 Years and above",
+   "start": 868,
+   "end": 885,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Entry Load"
+   ],
+   "text": "Entry Load",
+   "start": 886,
+   "end": 896,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Entry Load"
+   ],
+   "text": "An entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.",
+   "start": 897,
+   "end": 1159,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "TER"
+   ],
+   "text": "TER",
+   "start": 1160,
+   "end": 1163,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "TER"
+   ],
+   "text": "The Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.",
+   "start": 1164,
+   "end": 1418,
+   "topics": [
+    "expense_ratio",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "TER"
+   ],
+   "text": "Including Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio",
+   "start": 1419,
+   "end": 1545,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "TER"
+   ],
+   "text": "1.00",
+   "start": 1546,
+   "end": 1550,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Lock in"
+   ],
+   "text": "Lock in",
+   "start": 1551,
+   "end": 1558,
+   "topics": [
+    "lock_in"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Lock in"
+   ],
+   "text": "A lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.",
+   "start": 1559,
+   "end": 1758,
+   "topics": [
+    "lock_in",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "NAV NA"
+   ],
+   "text": "NAV NA",
+   "start": 1759,
+   "end": 1765,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "NAV NA"
+   ],
+   "text": "Net Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.",
+   "start": 1766,
+   "end": 1932,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "NA"
+   ],
+   "text": "NA",
+   "start": 1933,
+   "end": 1935,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "NA"
+   ],
+   "text": "AUM (30/11/2026)",
+   "start": 1936,
+   "end": 1952,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "NA"
+   ],
+   "text": "Assets Under Management (AUM) is the total market value of all assets that a Mutual Fund manages on behalf of its investors.",
+   "start": 1953,
+   "end": 2077,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "NA"
+   ],
+   "text": "₹41,863.23 Cr.",
+   "start": 2078,
+   "end": 2092,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Benchmark"
+   ],
+   "text": "Benchmark",
+   "start": 2093,
+   "end": 2102,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Benchmark"
+   ],
+   "text": "A benchmark is a standard market index used to compare a Fund’s performance. It helps investors know whether the Fund is performing better, worse, or similar to the market.",
+   "start": 2103,
+   "end": 2275,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Benchmark"
+   ],
+   "text": "NIFTY 100 (Total Return Index)",
+   "start": 2276,
+   "end": 2306,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Benchmark Performance",
+   "start": 2307,
+   "end": 2328,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Scheme Returns (%)",
+   "start": 2329,
+   "end": 2347,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Scheme Returns (Rs.)",
+   "start": 2348,
+   "end": 2368,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Benchmark (Rs.)#",
+   "start": 2369,
+   "end": 2385,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Additional Benchmark (Rs.)##",
+   "start": 2386,
+   "end": 2414,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Portfolio Allocation & Top Holdings"
+   ],
+   "text": "Portfolio Allocation & Top Holdings",
+   "start": 2415,
+   "end": 2450,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Portfolio Allocation & Top Holdings"
+   ],
+   "text": "As on 31 Oct 2026",
+   "start": 2451,
+   "end": 2468,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Exit Load"
+   ],
+   "text": "Exit Load",
+   "start": 2469,
+   "end": 2478,
+   "topics": [
+    "exit_load"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Exit Load"
+   ],
+   "text": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment",
+   "start": 2479,
+   "end": 2834,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Product Suitability"
+   ],
+   "text": "Product Suitability",
+   "start": 2835,
+   "end": 2854,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Product Suitability"
+   ],
+   "text": "This product is suitable for investors who are seeking~ • to generate long-term capital appreciation/income • investment predominantly in Large-Cap companies ~Investors should consult their financial advisers if in doubt about whether the product is suitable for them",
+   "start": 2855,
+   "end": 3122,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "FAQs",
+   "start": 3123,
+   "end": 3127,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "This product is suitable for investors who are seeking~",
+   "start": 3128,
+   "end": 3183,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "To generate long-term capital appreciation / income",
+   "start": 3184,
+   "end": 3235,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "Investment predominantly in Large-cap companies",
+   "start": 3236,
+   "end": 3283,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them",
+   "start": 3284,
+   "end": 3395,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "Investors can apply for their transactions requests either offline or electronically using the relevant application / transaction request forms available on our website or at any of our Officials Points of Acceptance.",
+   "start": 3396,
+   "end": 3613,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "The application form/transaction slip for subscription/ redemption/ switches can be submitted at our Official Points of Acceptances whose addresses are available on the website of the AMC. These include:",
+   "start": 3614,
+   "end": 3817,
+   "topics": [
+    "redemption"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "AMC / RTA’s branches i.e. Investor Services Centres*",
+   "start": 3818,
+   "end": 3870,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "HDFC MF website and App/ RTA website for Investors to transact",
+   "start": 3871,
+   "end": 3933,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "MFSS/BSE StAR MF/NMF II platforms of the Stock Exchanges(s)",
+   "start": 3934,
+   "end": 3993,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "Authorized Points of Service of MF Utilities India Private Limited (MFUI)",
+   "start": 3994,
+   "end": 4067,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "Channel partners/ Distributors/ RIAs/ Portfolio Managers/Execution Only Platforms (EOPs) who have tied up with the AMC",
+   "start": 4068,
+   "end": 4186,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "MF Central",
+   "start": 4187,
+   "end": 4197,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "* Note: Business Centres i.e. Sales offices of HDFC AMC are not Official Points of Acceptance of transactions. The above list is indicative. For further details, including cut-off timing and applicability of NAV, refer Section II. Please refer Scheme Documents above for more details",
+   "start": 4198,
+   "end": 4481,
+   "topics": [
+    "redemption",
+    "nav"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "scheme_category",
+   "value": "80",
+   "unit": "percent",
+   "excerpt": "It will maintain a minimum exposure of 80% to Large Cap stocks, as defined by SEBI, which currently are the 100 largest companies in India in terms of full market capitalization.",
+   "section": "About HDFC Large Cap Fund",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 282,
+   "end": 460
+  },
+  {
+   "topic": "general",
+   "value": "12.48",
+   "unit": "percent",
+   "excerpt": "12.48%",
+   "section": "Returns",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 805,
+   "end": 811
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "₹ 100",
+   "section": "Min SIP",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 846,
+   "end": 851
+  },
+  {
+   "topic": "general",
+   "value": "3",
+   "unit": "years",
+   "excerpt": "3 Years and above",
+   "section": "Wealth Creation",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 868,
+   "end": 885
+  },
+  {
+   "topic": "general",
+   "value": "41,863.23",
+   "unit": "inr_cr",
+   "excerpt": "₹41,863.23 Cr.",
+   "section": "NA",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 2078,
+   "end": 2092
+  },
+  {
+   "topic": "exit_load",
+   "value": "1.00",
+   "unit": "percent",
+   "excerpt": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 2479,
+   "end": 2740
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 2479,
+   "end": 2740
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 2479,
+   "end": 2740
+  }
+ ],
+ "content_sha256": "ddcf3d60fb3c0f8d0bebb5bbf3457a0e283a647c9eba6c84622647128954379c"
+}

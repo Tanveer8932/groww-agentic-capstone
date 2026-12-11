@@ -1,0 +1,296 @@
+# Official source registry — Groww Agentic Capstone
+#
+# STATUS: CONFIGURED with a RECONSTRUCTED official corpus (Phase 3, 2026-12-06).
+#
+# The five assignment-provided HDFC scheme URLs (Milestone 1) remain unavailable. The scheme pages
+# below are a reconstructed replacement chosen from the official HDFC Mutual Fund website on the
+# user's instruction. Their exact match with the original assignment sources is UNVERIFIED. They
+# must never be labelled "assignment_provided".
+#
+# This file holds static configuration only. Fetch status, revisions, content hashes, and
+# last-checked timestamps live in the runtime database (sources, source_revisions,
+# source_fetch_attempts) and are produced by `python -m groww_capstone.jobs.sources ingest`.
+#
+# Do NOT add URLs, financial facts, NAVs, expense ratios, or exit loads from memory.
+# Validation: groww_capstone.knowledge.source_registry.load_registry
+
+version: 3
+status: configured
+corpus_disclosure: >-
+  Reconstructed official corpus. The five original assignment-provided HDFC scheme URLs are
+  unavailable; the HDFC scheme pages listed here are official replacements whose exact match with
+  the original Milestone 1 sources is unverified. AMFI and SEBI pages are additional official
+  educational sources.
+
+# Narrow host + path allowlist. A URL must ALSO be listed under `sources` to be used.
+approved_hosts:
+  - hostname: www.hdfcfund.com
+    publisher: HDFC Mutual Fund
+    path_prefixes:
+      - /explore/mutual-funds/hdfc-large-cap-fund/direct
+      - /explore/mutual-funds/hdfc-mid-cap-fund/direct
+      - /explore/mutual-funds/hdfc-small-cap-fund/direct
+      - /explore/mutual-funds/hdfc-flexi-cap-fund/direct
+      - /explore/mutual-funds/hdfc-elss-tax-saver-fund/direct
+  # Phase 4: supplemental KIM PDFs, linked from the registered scheme pages (exact URLs below).
+  - hostname: files.hdfcfund.com
+    publisher: HDFC Mutual Fund
+    path_prefixes:
+      - /s3fs-public/KIM/2026-11/
+  - hostname: www.amfiindia.com
+    publisher: Association of Mutual Funds in India (AMFI)
+    path_prefixes:
+      - /investor/knowledge-center-info
+      - /ter-of-mf-schemes
+      - /kyc
+  - hostname: investor.sebi.gov.in
+    publisher: Securities and Exchange Board of India (SEBI)
+    path_prefixes:
+      - /kyc.html
+      - /iematerial.html
+
+# Routing aliases only (names, never facts). Used to recognise which scheme a question names.
+schemes:
+  - scheme_id: hdfc-large-cap
+    display_name: HDFC Large Cap Fund
+    aliases: [hdfc large cap, hdfc largecap, hdfc large-cap, large cap fund, large cap, largecap]
+  - scheme_id: hdfc-mid-cap
+    display_name: HDFC Mid Cap Fund
+    aliases: [hdfc mid cap, hdfc midcap, hdfc mid-cap, mid cap fund, mid cap, midcap]
+  - scheme_id: hdfc-small-cap
+    display_name: HDFC Small Cap Fund
+    aliases: [hdfc small cap, hdfc smallcap, hdfc small-cap, small cap fund, small cap, smallcap]
+  - scheme_id: hdfc-flexi-cap
+    display_name: HDFC Flexi Cap Fund
+    aliases: [hdfc flexi cap, hdfc flexicap, hdfc flexi-cap, flexi cap fund, flexi cap, flexicap]
+  - scheme_id: hdfc-elss-tax-saver
+    display_name: HDFC ELSS Tax Saver Fund
+    aliases: [hdfc elss, hdfc tax saver, elss tax saver, tax saver fund, elss fund, elss, tax saver]
+
+sources:
+  # ---------------------------------------------------------- reconstructed HDFC scheme pages
+  - source_id: hdfc-large-cap-direct
+    title: HDFC Large Cap Fund - Direct Plan (scheme page)
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct
+    category: scheme_page
+    scheme_id: hdfc-large-cap
+    scheme_name: HDFC Large Cap Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-mid-cap-direct
+    title: HDFC Mid Cap Fund - Direct Plan (scheme page)
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct
+    category: scheme_page
+    scheme_id: hdfc-mid-cap
+    scheme_name: HDFC Mid Cap Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-small-cap-direct
+    title: HDFC Small Cap Fund - Direct Plan (scheme page)
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct
+    category: scheme_page
+    scheme_id: hdfc-small-cap
+    scheme_name: HDFC Small Cap Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-flexi-cap-direct
+    title: HDFC Flexi Cap Fund - Direct Plan (scheme page)
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct
+    category: scheme_page
+    scheme_id: hdfc-flexi-cap
+    scheme_name: HDFC Flexi Cap Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-elss-tax-saver-direct
+    title: HDFC ELSS Tax Saver Fund - Direct Plan (scheme page)
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct
+    category: scheme_page
+    scheme_id: hdfc-elss-tax-saver
+    scheme_name: HDFC ELSS Tax Saver Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    extraction: {content_root: body, start_heading: h1}
+
+  # ---------------------------------------------------------- Phase 4 supplemental KIM documents
+  # Each KIM is linked from the registered scheme page named in `linked_from` (verified
+  # 2026-12-07). Only the "Actual expenses" statement is extracted (scheme- and plan-specific
+  # expense ratio with an explicit unit and period). The KIM covers both plans; only the
+  # Direct Plan statement is kept, because the registered corpus is Direct-Plan scoped.
+  - source_id: hdfc-large-cap-kim
+    title: HDFC Large Cap Fund - Key Information Memorandum (25 Nov 2026)
+    publisher: HDFC Mutual Fund
+    official_url: https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=YAhAMZf.whs5g9ZG4tSN0BKD30VBT35L
+    category: key_information_memorandum
+    scheme_id: hdfc-large-cap
+    scheme_name: HDFC Large Cap Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    linked_from: hdfc-large-cap-direct
+    supplemental_reason: >-
+      The scheme page states its TER without a unit; the KIM states audited actual expenses per
+      plan in % p.a. with the financial year they apply to.
+    extraction:
+      document_format: pdf
+      pdf_max_pages: 40
+      pdf_sections:
+        - anchor: Actual expenses
+          label: Recurring Expenses
+          stop: [Direct Plan under the Scheme]
+          max_lines: 8
+  - source_id: hdfc-mid-cap-kim
+    title: HDFC Mid Cap Fund - Key Information Memorandum (25 Nov 2026)
+    publisher: HDFC Mutual Fund
+    official_url: https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=bO0q0TWuFM0bDuH0MGff4n9nB.omdmX6
+    category: key_information_memorandum
+    scheme_id: hdfc-mid-cap
+    scheme_name: HDFC Mid Cap Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    linked_from: hdfc-mid-cap-direct
+    supplemental_reason: >-
+      The scheme page states its TER without a unit; the KIM states audited actual expenses per
+      plan in % p.a. with the financial year they apply to.
+    extraction:
+      document_format: pdf
+      pdf_max_pages: 40
+      pdf_sections:
+        - anchor: Actual expenses
+          label: Recurring Expenses
+          stop: [Direct Plan under the Scheme]
+          max_lines: 8
+  - source_id: hdfc-small-cap-kim
+    title: HDFC Small Cap Fund - Key Information Memorandum (25 Nov 2026)
+    publisher: HDFC Mutual Fund
+    official_url: https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Small%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=PZlR9OM.AF.lEvSeK0FUuIQmoCalV3A5
+    category: key_information_memorandum
+    scheme_id: hdfc-small-cap
+    scheme_name: HDFC Small Cap Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    linked_from: hdfc-small-cap-direct
+    supplemental_reason: >-
+      The scheme page states its TER without a unit; the KIM states audited actual expenses per
+      plan in % p.a. with the financial year they apply to.
+    extraction:
+      document_format: pdf
+      pdf_max_pages: 40
+      pdf_sections:
+        - anchor: Actual expenses
+          label: Recurring Expenses
+          stop: [Direct Plan under the Scheme]
+          max_lines: 8
+  - source_id: hdfc-flexi-cap-kim
+    title: HDFC Flexi Cap Fund - Key Information Memorandum (25 Nov 2026)
+    publisher: HDFC Mutual Fund
+    official_url: https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe
+    category: key_information_memorandum
+    scheme_id: hdfc-flexi-cap
+    scheme_name: HDFC Flexi Cap Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    linked_from: hdfc-flexi-cap-direct
+    supplemental_reason: >-
+      The scheme page states its TER without a unit; the KIM states audited actual expenses per
+      plan in % p.a. with the financial year they apply to.
+    extraction:
+      document_format: pdf
+      pdf_max_pages: 40
+      pdf_sections:
+        - anchor: Actual expenses
+          label: Recurring Expenses
+          stop: [Direct Plan under the Scheme]
+          max_lines: 8
+  - source_id: hdfc-elss-tax-saver-kim
+    title: HDFC ELSS Tax Saver Fund - Key Information Memorandum (25 Nov 2026)
+    publisher: HDFC Mutual Fund
+    official_url: https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x
+    category: key_information_memorandum
+    scheme_id: hdfc-elss-tax-saver
+    scheme_name: HDFC ELSS Tax Saver Fund
+    plan_type: direct
+    corpus_origin: reconstructed_replacement
+    linked_from: hdfc-elss-tax-saver-direct
+    supplemental_reason: >-
+      The scheme page states its TER without a unit; the KIM states audited actual expenses per
+      plan in % p.a. with the financial year they apply to.
+    extraction:
+      document_format: pdf
+      pdf_max_pages: 40
+      pdf_sections:
+        - anchor: Actual expenses
+          label: Recurring Expenses
+          stop: [Direct Plan under the Scheme]
+          max_lines: 8
+
+  # ---------------------------------------------------------- additional official education
+  - source_id: amfi-expense-ratio
+    title: AMFI - Expense Ratio (Investor Corner)
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=expenseRatio
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: main, start_heading: h1, stop_headings: [Related Topics]}
+  - source_id: amfi-ter-of-mf-schemes
+    title: AMFI - Total Expense Ratio (TER) of Mutual Fund Schemes
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.amfiindia.com/ter-of-mf-schemes
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: main, start_heading: h1, stop_headings: [Related Topics]}
+  - source_id: amfi-kyc
+    title: AMFI - Know Your Customer (KYC)
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.amfiindia.com/kyc
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction:
+      content_root: main
+      start_heading: h1
+      stop_headings: [Links to eKYC Modification page of every AMC, Related Topics]
+  - source_id: amfi-nav-redemption
+    title: AMFI - Net Asset Value (NAV) and Redemption Price
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=NetAssetValueNAV
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: main, start_heading: h1, stop_headings: [Related Topics]}
+  - source_id: sebi-kyc
+    title: SEBI Investor - Know Your Customer (KYC)
+    publisher: Securities and Exchange Board of India (SEBI)
+    official_url: https://investor.sebi.gov.in/kyc.html
+    category: regulator_guidance
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: sebi-investor-education
+    title: SEBI Investor - Investor Education Reading Material
+    publisher: Securities and Exchange Board of India (SEBI)
+    official_url: https://investor.sebi.gov.in/iematerial.html
+    category: regulator_guidance
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+
+blockers:
+  - blocker_id: assignment-sources-unverified
+    description: >-
+      The five original assignment-provided HDFC scheme URLs are unavailable. The HDFC pages in
+      this registry are a reconstructed replacement; their exact match with the Milestone 1
+      sources is unverified, so IR-05 cannot be marked fully satisfied.
+  - blocker_id: supplemental-documents-scoped
+    description: >-
+      Phase 4 registered the five KIM PDFs linked from the scheme pages, extracting only the
+      audited actual-expense statement (Direct Plan). SIDs, factsheets, and other KIM sections
+      are not registered. KIM URLs are versioned; a new KIM needs re-verification and a new entry.
+  - blocker_id: kim-host-robots-403
+    description: >-
+      files.hdfcfund.com/robots.txt answers 403 AccessDenied (checked 2026-12-07). The fetcher
+      treats a 401/403 robots response as disallow-all, so the KIMs are NOT ingested and scheme
+      TER questions keep the unit-not-stated fallback. Changing that policy needs a user decision.

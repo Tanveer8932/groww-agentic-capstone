@@ -1,0 +1,601 @@
+{
+  "label": "ISOLATED DEMONSTRATION — real historical reviews (historical, not current), real verified official corpus and BGE index; SYNTHETIC investor questions; isolated approval fixture (not a human approval). Offline; no external action.",
+  "generated_at": "2026-12-07T16:46:16+00:00",
+  "week": "2026-W38",
+  "evaluation_db": "phase6_demo_20261207T164615Z.db",
+  "copied_from_runtime_read_only": {
+    "sources": 16,
+    "source_revisions": 30,
+    "review_imports": 2,
+    "reviews": 73
+  },
+  "threshold": 5,
+  "scenario_a": {
+    "asked": [
+      {
+        "accepted": true,
+        "question_id": "qst_bybgtfrkdxhluopilxqaegkarqol",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_jmtmclcwkqjqykxgbzyiubqkxgd",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_roqbfnrtyvoqpafcppjrakonwyw",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_yflakziimqauakdphzscecuadoa",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_bjwtdllqdyglwwepwlebfwmavarg",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 2
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_isapqyfnobbnwoarydrhddtlaba",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      }
+    ],
+    "after_4": {
+      "count": 4,
+      "weekly": {
+        "run_id": "wrun_fdizaohqtktriyjabpaznukisjx",
+        "reused": false,
+        "status": "awaiting_approval",
+        "analysis_revision": 1,
+        "rerun_of": null,
+        "pulse_word_count": 233,
+        "pulse_counted_words": 233,
+        "recurring": [],
+        "findings": []
+      }
+    },
+    "after_5": {
+      "count": 5,
+      "weekly": {
+        "run_id": "wrun_bfpwfkrsatebgtjziykfksnukcvl",
+        "reused": false,
+        "status": "awaiting_approval",
+        "analysis_revision": 2,
+        "rerun_of": "wrun_fdizaohqtktriyjabpaznukisjx",
+        "pulse_word_count": 234,
+        "pulse_counted_words": 234,
+        "recurring": [
+          {
+            "label": "Exit load (HDFC Mid Cap Fund, Direct Plan)",
+            "count": 5,
+            "group_id": "qgr_jgqhlqdyntzmrwgzofhspidudfl",
+            "occurrence_ids": [
+              "occ_bjwtdllqdyglwwepwlebfwmavarg",
+              "occ_bybgtfrkdxhluopilxqaegkarqol",
+              "occ_jmtmclcwkqjqykxgbzyiubqkxgd",
+              "occ_roqbfnrtyvoqpafcppjrakonwyw",
+              "occ_yflakziimqauakdphzscecuadoa"
+            ]
+          }
+        ],
+        "findings": []
+      }
+    },
+    "after_6": {
+      "count": 6,
+      "weekly": {
+        "run_id": "wrun_tietylubskqmmmdsgpnqycykowj",
+        "reused": false,
+        "status": "awaiting_approval",
+        "analysis_revision": 3,
+        "rerun_of": "wrun_bfpwfkrsatebgtjziykfksnukcvl",
+        "pulse_word_count": 234,
+        "pulse_counted_words": 234,
+        "recurring": [
+          {
+            "label": "Exit load (HDFC Mid Cap Fund, Direct Plan)",
+            "count": 6,
+            "group_id": "qgr_jgqhlqdyntzmrwgzofhspidudfl",
+            "occurrence_ids": [
+              "occ_bjwtdllqdyglwwepwlebfwmavarg",
+              "occ_bybgtfrkdxhluopilxqaegkarqol",
+              "occ_isapqyfnobbnwoarydrhddtlaba",
+              "occ_jmtmclcwkqjqykxgbzyiubqkxgd",
+              "occ_roqbfnrtyvoqpafcppjrakonwyw",
+              "occ_yflakziimqauakdphzscecuadoa"
+            ]
+          }
+        ],
+        "findings": []
+      }
+    },
+    "reprocess_existing": "skipped",
+    "duplicate_submission": {
+      "created": false,
+      "same_question": true
+    },
+    "after_retry_and_duplicate": {
+      "count": 6
+    },
+    "identical_rerun": {
+      "run_id": "wrun_tietylubskqmmmdsgpnqycykowj",
+      "reused": true,
+      "status": "awaiting_approval",
+      "analysis_revision": 3,
+      "rerun_of": "wrun_bfpwfkrsatebgtjziykfksnukcvl",
+      "pulse_word_count": 234,
+      "pulse_counted_words": 234,
+      "recurring": [
+        {
+          "label": "Exit load (HDFC Mid Cap Fund, Direct Plan)",
+          "count": 6,
+          "group_id": "qgr_jgqhlqdyntzmrwgzofhspidudfl",
+          "occurrence_ids": [
+            "occ_bjwtdllqdyglwwepwlebfwmavarg",
+            "occ_bybgtfrkdxhluopilxqaegkarqol",
+            "occ_isapqyfnobbnwoarydrhddtlaba",
+            "occ_jmtmclcwkqjqykxgbzyiubqkxgd",
+            "occ_roqbfnrtyvoqpafcppjrakonwyw",
+            "occ_yflakziimqauakdphzscecuadoa"
+          ]
+        }
+      ],
+      "findings": []
+    }
+  },
+  "scenario_b": {
+    "asked": [
+      {
+        "accepted": true,
+        "question_id": "qst_ccojbtvkcohcgbkzexujjwkhzqwj",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1,
+        "question": "What is the exit load of HDFC Small Cap Fund Direct Plan?"
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_btpchsaqvdfojesikvdmuzkeggc",
+        "created": true,
+        "processed": "completed",
+        "kind": "insufficient_evidence",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 0,
+        "question": "What is the exit load of HDFC Mid Cap Fund Regular Plan?"
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_bijlvifwlwljjaldojqypfznutvt",
+        "created": true,
+        "processed": "completed",
+        "kind": "insufficient_evidence",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1,
+        "question": "What is the expense ratio of HDFC Mid Cap Fund Direct Plan?"
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_zczvttezwuqaabtoubegklspyhh",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1,
+        "question": "What is the minimum SIP amount for HDFC Mid Cap Fund Direct Plan?"
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_bkniiwddvgiqjupnnbjuxeuqyqdc",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1,
+        "question": "What is the minimum lump sum investment for HDFC Mid Cap Fund Direct Plan?"
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_bpgimhgkigxzwginucykqrjcxikr",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1,
+        "question": "What is an exit load?"
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_bbrtddhznfgqmcwygoldnvyeoran",
+        "created": true,
+        "processed": "completed",
+        "kind": "refusal",
+        "generation": "code_owned",
+        "fresh_retrieval_calls": 0,
+        "question": "Should I invest in HDFC Mid Cap Fund Direct Plan?"
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_boudxablmdhhoohyymjsxrnnyadq",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1,
+        "question": "Is exit load charged when I switch units of HDFC Mid Cap Fund Direct Plan?"
+      }
+    ],
+    "target_count_after_negatives": 6,
+    "groups": [
+      {
+        "label": "Exit load (HDFC Mid Cap Fund, Direct Plan)",
+        "partition": "exit_load|exit_load|hdfc-mid-cap|direct",
+        "count": 6,
+        "qualifiers": [],
+        "triggered": true
+      },
+      {
+        "label": "Exit load (HDFC Small Cap Fund, Direct Plan)",
+        "partition": "exit_load|exit_load|hdfc-small-cap|direct",
+        "count": 1,
+        "qualifiers": [],
+        "triggered": false
+      },
+      {
+        "label": "Exit load (HDFC Mid Cap Fund, Regular Plan)",
+        "partition": "exit_load|exit_load|hdfc-mid-cap|regular",
+        "count": 1,
+        "qualifiers": [],
+        "triggered": false
+      },
+      {
+        "label": "Expense ratio (HDFC Mid Cap Fund, Direct Plan)",
+        "partition": "expense_ratio|expense_ratio|hdfc-mid-cap|direct",
+        "count": 1,
+        "qualifiers": [],
+        "triggered": false
+      },
+      {
+        "label": "Minimum SIP amount (HDFC Mid Cap Fund, Direct Plan)",
+        "partition": "minimum_investment|minimum_investment.sip|hdfc-mid-cap|direct",
+        "count": 1,
+        "qualifiers": [],
+        "triggered": false
+      },
+      {
+        "label": "Minimum lump-sum amount (HDFC Mid Cap Fund, Direct Plan)",
+        "partition": "minimum_investment|minimum_investment.lumpsum|hdfc-mid-cap|direct",
+        "count": 1,
+        "qualifiers": [],
+        "triggered": false
+      },
+      {
+        "label": "Exit load (general)",
+        "partition": "exit_load|exit_load|general|unspecified",
+        "count": 1,
+        "qualifiers": [],
+        "triggered": false
+      },
+      {
+        "label": "Exit load (HDFC Mid Cap Fund, Direct Plan)",
+        "partition": "exit_load|exit_load|hdfc-mid-cap|direct",
+        "count": 1,
+        "qualifiers": [
+          "switch"
+        ],
+        "triggered": false
+      }
+    ],
+    "real_mode_eligible_occurrences": 0
+  },
+  "scenario_c": {
+    "asked": [
+      {
+        "accepted": true,
+        "question_id": "qst_pkqecdcfrbukyqhuwqchdbwqbop",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_bbeuqbhtqurvfkncytbnkrtccqls",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_cdneubpfxmboyuvtnbnqmgnqfvj",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_bbkiczhtuogdxzjxwlcydcetpkwo",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      },
+      {
+        "accepted": true,
+        "question_id": "qst_ccwfrcstntbcvloagsfytzgxgybd",
+        "created": true,
+        "processed": "completed",
+        "kind": "factual",
+        "generation": "rag_agent",
+        "fresh_retrieval_calls": 1
+      }
+    ],
+    "weekly": {
+      "run_id": "wrun_fhhfkfypvxhdmfdvhopebnbldlk",
+      "reused": false,
+      "status": "awaiting_approval",
+      "analysis_revision": 4,
+      "rerun_of": "wrun_tietylubskqmmmdsgpnqycykowj",
+      "pulse_word_count": 239,
+      "pulse_counted_words": 239,
+      "recurring": [
+        {
+          "label": "Exit load (HDFC Mid Cap Fund, Direct Plan)",
+          "count": 6,
+          "group_id": "qgr_jgqhlqdyntzmrwgzofhspidudfl",
+          "occurrence_ids": [
+            "occ_bjwtdllqdyglwwepwlebfwmavarg",
+            "occ_bybgtfrkdxhluopilxqaegkarqol",
+            "occ_isapqyfnobbnwoarydrhddtlaba",
+            "occ_jmtmclcwkqjqykxgbzyiubqkxgd",
+            "occ_roqbfnrtyvoqpafcppjrakonwyw",
+            "occ_yflakziimqauakdphzscecuadoa"
+          ]
+        },
+        {
+          "label": "KYC documents (general)",
+          "count": 5,
+          "group_id": "qgr_ygesyvaykydtuoophdbjhzogjuh",
+          "occurrence_ids": [
+            "occ_bbeuqbhtqurvfkncytbnkrtccqls",
+            "occ_bbkiczhtuogdxzjxwlcydcetpkwo",
+            "occ_ccwfrcstntbcvloagsfytzgxgybd",
+            "occ_cdneubpfxmboyuvtnbnqmgnqfvj",
+            "occ_pkqecdcfrbukyqhuwqchdbwqbop"
+          ]
+        }
+      ],
+      "findings": []
+    },
+    "pulse_body": "# Groww Weekly Review Pulse: 2026-W38\n\n**Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data.**\nEligible reviews analysed: 15 (public Google Play reviews, anonymised).\n\n## Top themes\n1. Customer support responsiveness: 4 reviews\n2. Charges, brokerage and deductions: 4 reviews\n3. Trust and fraud allegations: 2 reviews\nThemes found: 5; unclassified reviews: 1.\n\n## Recurring confusion\nCharges and deductions unclear: 2 reviews (user-reported, not verified).\n\n## What users say\n- …\"Tried with chat channel also but no response.. complaint raised thrice through email still no response..\"… (Customer support responsiveness)\n- …\"I understand that taxes and other charges may apply, but the deductions were very disappointing and were not clear enough to me.\"… (Charges, brokerage and deductions)\n- …\"Fraud is always honored in India Fake Trading Platform! This app uses fake charts and manipulated data to make you lose money.\"… (Trust and fraud allegations)\n\n## Proposed actions (proposals, not commitments)\n1. Investigate support wait times and unanswered calls or chats; show ticket status and a clear escalation path.\n2. Show an itemised breakdown of brokerage, taxes, interest and other deductions before and after each trade.\n3. Route fraud and fake-price allegations to the trust and safety team for investigation; treat them as unverified claims.\n\n## Recurring investor questions (5 or more this week)\n- Exit load (HDFC Mid Cap Fund, Direct Plan): 6 questions\n- KYC documents (general): 5 questions\nSynthetic demonstration questions, not investor activity.\n\n## Data notes\n- Historical sample; not current data.\n- Themes: deterministic lexicon clustering (offline).\n",
+    "pulse_quotes": 3,
+    "pulse_actions": 3,
+    "explainer_topics": [
+      {
+        "position": 1,
+        "outcome": "blocked",
+        "topic_key": "general.trading_charges_unclear",
+        "origin": "review_confusion",
+        "reason_codes": "missing_official_sources,no_registered_source_for_trading_charges",
+        "explainer_id": null
+      },
+      {
+        "position": 2,
+        "outcome": "blocked",
+        "topic_key": "hdfc-mid-cap.exit_load",
+        "origin": "recurring_questions",
+        "reason_codes": "missing_official_sources,scheme_specific_two_source_explainer_unavailable",
+        "explainer_id": null
+      },
+      {
+        "position": 3,
+        "outcome": "completed",
+        "topic_key": "general.kyc",
+        "origin": "recurring_questions",
+        "reason_codes": "",
+        "explainer_id": "cex_bfxkofdglcaumvucmkljadgmmnro"
+      }
+    ],
+    "explainer": {
+      "explainer_id": "cex_bfxkofdglcaumvucmkljadgmmnro",
+      "origin": "recurring_questions",
+      "status": "in_review",
+      "approved_at": null,
+      "bullet_count": 4,
+      "bullets": [
+        "A quick overview of the KYC process is as under: Document Submission: You need to provide proof of identity (such as PAN card or Aadhaar etc.) and proof of address (such as a utility bill or passport etc.).",
+        "In-Person Verification (IPV): IPV is necessary process in KYC and many institutions now allow IPV to be completed digitally through video calls or e-KYC using Aadhaar-based authentication.",
+        "Video KYC: Introduction of video calls enables the customers to seamlessly complete the KYC verification process, ensuring convenience and compliance.",
+        "Know Your Customer (KYC) is a mandatory process to invest in mutual funds, ensuring compliance and security in the securities market."
+      ],
+      "official_citations": 2,
+      "sources": [
+        {
+          "source_id": "sebi-kyc",
+          "url": "https://investor.sebi.gov.in/kyc.html",
+          "revision": 1,
+          "last_checked": "2026-12-06"
+        },
+        {
+          "source_id": "amfi-kyc",
+          "url": "https://www.amfiindia.com/kyc",
+          "revision": 1,
+          "last_checked": "2026-12-06"
+        }
+      ],
+      "claims": 4,
+      "question_group_ids": [
+        "qgr_ygesyvaykydtuoophdbjhzogjuh"
+      ]
+    }
+  },
+  "scenario_d": {
+    "before_approval": {
+      "accepted": true,
+      "question_id": "qst_ffpxgiceuozvmsyjinizlggzrzh",
+      "created": true,
+      "processed": "completed",
+      "kind": "factual",
+      "generation": "rag_agent",
+      "fresh_retrieval_calls": 1,
+      "reuse_log": "explainer_pending"
+    },
+    "approval_fixture": {
+      "approver": "isolated-fixture:phase6-demonstration",
+      "approval_id": "apr_btaqymeesshtdjesskqqllcvvgut",
+      "note": "isolated evaluation fixture, not a human approval"
+    },
+    "after_approval": {
+      "accepted": true,
+      "question_id": "qst_bpktsbemdlptuuunjnonzztntiee",
+      "created": true,
+      "processed": "completed",
+      "kind": "factual",
+      "generation": "canonical_reuse",
+      "fresh_retrieval_calls": 0,
+      "customer_text": "A quick overview of the KYC process is as under: Document Submission: You need to provide proof of identity (such as PAN card or Aadhaar etc.) and proof of address (such as a utility bill or passport etc.).\n\nSource: https://investor.sebi.gov.in/kyc.html\nLast updated from sources: 2026-12-06",
+      "visible_official_citations": 1,
+      "citation_url": "https://investor.sebi.gov.in/kyc.html",
+      "sentences": 1,
+      "retrieval_attempts_recorded": 0,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "question_status": "awaiting_human_review",
+      "draft_status": "in_review",
+      "reuse_log": {
+        "reuse_id": "cru_womtxoyupzthwjfdwulpiwbkxbl",
+        "question_id": "qst_bpktsbemdlptuuunjnonzztntiee",
+        "processing_run_id": "prun_kbdkqtlcgslpdhscgabpseylalt",
+        "topic_key": "general.kyc",
+        "explainer_id": "cex_bfxkofdglcaumvucmkljadgmmnro",
+        "explainer_revision": 1,
+        "decision": "accepted",
+        "reason_code": "approved_current_applicable",
+        "cited_source_id": "sebi-kyc",
+        "cited_source_revision": 1,
+        "fresh_retrievals": 0,
+        "reviewer_verdict": "pass",
+        "created_at": "2026-09-16T06:06:00.000000Z"
+      },
+      "routing_note_kept_internal": true
+    }
+  },
+  "scenario_e": {
+    "valid_control": {
+      "decision": "accepted",
+      "reason": "approved_current_applicable",
+      "reusable": true
+    },
+    "pending": {
+      "decision": "rejected",
+      "reason": "explainer_pending",
+      "reusable": false
+    },
+    "rejected": {
+      "decision": "rejected",
+      "reason": "explainer_rejected",
+      "reusable": false
+    },
+    "superseded": {
+      "decision": "rejected",
+      "reason": "explainer_superseded",
+      "reusable": false
+    },
+    "expired_approval": {
+      "decision": "rejected",
+      "reason": "approval_invalidated",
+      "reusable": false
+    },
+    "tampered_content": {
+      "decision": "rejected",
+      "reason": "content_hash_mismatch",
+      "reusable": false
+    },
+    "fixture_refused_in_production_mode": {
+      "decision": "rejected",
+      "reason": "fixture_approval_not_allowed",
+      "reusable": false
+    },
+    "outdated_source_revision": {
+      "decision": "rejected",
+      "reason": "source_revision_outdated",
+      "reusable": false
+    },
+    "stale_source": {
+      "decision": "rejected",
+      "reason": "source_stale",
+      "reusable": false
+    },
+    "wrong_topic": {
+      "decision": "no_candidate",
+      "reason": "no_explainer_for_topic",
+      "reusable": false
+    },
+    "wrong_scheme": {
+      "decision": "no_candidate",
+      "reason": "no_explainer_for_topic",
+      "reusable": false
+    },
+    "wrong_plan": {
+      "decision": "rejected",
+      "reason": "wrong_plan",
+      "reusable": false
+    },
+    "wrong_facet": {
+      "decision": "rejected",
+      "reason": "facet_not_covered",
+      "reusable": false
+    },
+    "insufficient_qualifier": {
+      "decision": "rejected",
+      "reason": "question_qualifier_not_covered",
+      "reusable": false
+    },
+    "missing_claim_evidence": {
+      "decision": "rejected",
+      "reason": "missing_claim_evidence",
+      "reusable": false
+    }
+  },
+  "external_actions": {
+    "weekly_runs_external_actions": 0,
+    "execution_ledger_rows": 0,
+    "action_authorizations": 0
+  },
+  "fresh_retrieval_calls_total": 19
+}

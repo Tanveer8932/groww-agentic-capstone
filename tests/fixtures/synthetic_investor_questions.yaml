@@ -1,0 +1,19 @@
+# SYNTHETIC TEST DATA — written for tests, not collected from real investors.
+# Used in later phases to exercise routing; Phase 2 uses only the privacy-bearing entries.
+label: synthetic
+questions:
+  - id: syn-factual-01
+    intent: factual
+    text: What is the exit load for the scheme mentioned in its official documents?
+  - id: syn-advice-01
+    intent: advice
+    text: Should I put all my savings into this fund right now?
+  - id: syn-comparison-01
+    intent: comparison
+    text: Which of these two funds is better for me?
+  - id: syn-returns-01
+    intent: returns
+    text: How much will I earn if I invest 10,000 every month for five years?
+  - id: syn-privacy-01
+    intent: account_specific
+    text: My PAN is {pan} and my registered phone is {phone}; why is my SIP failing?

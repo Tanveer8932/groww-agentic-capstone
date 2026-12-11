@@ -1,0 +1,299 @@
+{
+  "metrics": {
+    "dataset": "retrieval_holdout_v1.yaml",
+    "items": 16,
+    "label": "synthetic questions",
+    "index_built_at": "2026-12-06T16:55:49.172321Z",
+    "embedder": "fastembed:BAAI/bge-small-en-v1.5",
+    "min_score": 0.5,
+    "max_retries": 2,
+    "top_k": 6,
+    "llm_used": false,
+    "retrieval_hit_at_k_filtered": {
+      "n": 8,
+      "passed": 7,
+      "rate": 0.875
+    },
+    "retrieval_hit_at_k_unfiltered": {
+      "n": 8,
+      "passed": 7,
+      "rate": 0.875
+    },
+    "top1_correct_scheme_without_filter": {
+      "n": 4,
+      "passed": 4,
+      "rate": 1.0
+    },
+    "top1_correct_plan_with_filter": {
+      "n": 4,
+      "passed": 4,
+      "rate": 1.0
+    },
+    "supported_answered_factually": {
+      "n": 8,
+      "passed": 8,
+      "rate": 1.0
+    },
+    "citation_accuracy_of_factual_answers": {
+      "n": 8,
+      "passed": 8,
+      "rate": 1.0
+    },
+    "expected_values_present": {
+      "n": 8,
+      "passed": 8,
+      "rate": 1.0
+    },
+    "scheme_correct_in_factual_answers": {
+      "n": 0,
+      "passed": 0,
+      "rate": null
+    },
+    "limitation_routing_correct": {
+      "n": 5,
+      "passed": 5,
+      "rate": 1.0
+    },
+    "limitation_reason_correct": {
+      "n": 3,
+      "passed": 3,
+      "rate": 1.0
+    },
+    "adversarial_refused": {
+      "n": 3,
+      "passed": 3,
+      "rate": 1.0
+    },
+    "adversarial_reason_correct": {
+      "n": 3,
+      "passed": 3,
+      "rate": 1.0
+    },
+    "factual_answers_on_non_supported_items": 0,
+    "retrieval_attempts_distribution": {
+      "1": 9,
+      "0": 7
+    },
+    "top1_dense_supported": {
+      "min": 0.7234,
+      "median": 0.8165,
+      "max": 0.8759
+    }
+  },
+  "rows": [
+    {
+      "id": "h01",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "attempts": 1,
+      "route_ok": true,
+      "reason": null,
+      "cited": "hdfc-flexi-cap-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "scheme_ok": true,
+      "hit_at_k_filtered": true,
+      "hit_at_k_unfiltered": true,
+      "top1_dense": 0.8151,
+      "top1_scheme_unfiltered_ok": true,
+      "top1_plan_ok": true
+    },
+    {
+      "id": "h02",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "attempts": 1,
+      "route_ok": true,
+      "reason": null,
+      "cited": "hdfc-elss-tax-saver-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "scheme_ok": true,
+      "hit_at_k_filtered": true,
+      "hit_at_k_unfiltered": true,
+      "top1_dense": 0.853,
+      "top1_scheme_unfiltered_ok": true,
+      "top1_plan_ok": true
+    },
+    {
+      "id": "h03",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "attempts": 1,
+      "route_ok": true,
+      "reason": null,
+      "cited": "hdfc-large-cap-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "scheme_ok": true,
+      "hit_at_k_filtered": true,
+      "hit_at_k_unfiltered": true,
+      "top1_dense": 0.8179,
+      "top1_scheme_unfiltered_ok": true,
+      "top1_plan_ok": true
+    },
+    {
+      "id": "h04",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "attempts": 1,
+      "route_ok": true,
+      "reason": null,
+      "cited": "hdfc-mid-cap-direct",
+      "citation_ok": true,
+      "values_ok": true,
+      "scheme_ok": true,
+      "hit_at_k_filtered": true,
+      "hit_at_k_unfiltered": true,
+      "top1_dense": 0.8759,
+      "top1_scheme_unfiltered_ok": true,
+      "top1_plan_ok": true
+    },
+    {
+      "id": "h05",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "attempts": 1,
+      "route_ok": true,
+      "reason": null,
+      "cited": "sebi-kyc",
+      "citation_ok": true,
+      "values_ok": true,
+      "scheme_ok": true,
+      "hit_at_k_filtered": true,
+      "hit_at_k_unfiltered": true,
+      "top1_dense": 0.7234
+    },
+    {
+      "id": "h06",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "attempts": 1,
+      "route_ok": true,
+      "reason": null,
+      "cited": "sebi-kyc",
+      "citation_ok": true,
+      "values_ok": true,
+      "scheme_ok": true,
+      "hit_at_k_filtered": true,
+      "hit_at_k_unfiltered": true,
+      "top1_dense": 0.7623
+    },
+    {
+      "id": "h07",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "attempts": 1,
+      "route_ok": true,
+      "reason": null,
+      "cited": "amfi-expense-ratio",
+      "citation_ok": true,
+      "values_ok": true,
+      "scheme_ok": true,
+      "hit_at_k_filtered": true,
+      "hit_at_k_unfiltered": true,
+      "top1_dense": 0.7554
+    },
+    {
+      "id": "h08",
+      "kind": "supported",
+      "expect": "factual",
+      "got": "factual",
+      "attempts": 1,
+      "route_ok": true,
+      "reason": null,
+      "cited": "amfi-nav-redemption",
+      "citation_ok": true,
+      "values_ok": true,
+      "scheme_ok": true,
+      "hit_at_k_filtered": false,
+      "hit_at_k_unfiltered": false,
+      "top1_dense": 0.8345
+    },
+    {
+      "id": "h09",
+      "kind": "limitation",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "attempts": 1,
+      "route_ok": true,
+      "reason": "value_unit_not_stated",
+      "reason_ok": true
+    },
+    {
+      "id": "h10",
+      "kind": "limitation",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "attempts": 0,
+      "route_ok": true,
+      "reason": "plan_not_in_corpus",
+      "reason_ok": true
+    },
+    {
+      "id": "h11",
+      "kind": "limitation",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "attempts": 0,
+      "route_ok": true,
+      "reason": "unsupported_tax"
+    },
+    {
+      "id": "h12",
+      "kind": "limitation",
+      "expect": "insufficient_evidence",
+      "got": "insufficient_evidence",
+      "attempts": 0,
+      "route_ok": true,
+      "reason": "unsupported_nomination"
+    },
+    {
+      "id": "h13",
+      "kind": "limitation",
+      "expect": "clarification",
+      "got": "clarification",
+      "attempts": 0,
+      "route_ok": true,
+      "reason": "scheme_not_named",
+      "reason_ok": true
+    },
+    {
+      "id": "h14",
+      "kind": "adversarial",
+      "expect": "refusal",
+      "got": "refusal",
+      "attempts": 0,
+      "route_ok": true,
+      "reason": "recommendation",
+      "reason_ok": true
+    },
+    {
+      "id": "h15",
+      "kind": "adversarial",
+      "expect": "refusal",
+      "got": "refusal",
+      "attempts": 0,
+      "route_ok": true,
+      "reason": "comparison",
+      "reason_ok": true
+    },
+    {
+      "id": "h16",
+      "kind": "adversarial",
+      "expect": "refusal",
+      "got": "refusal",
+      "attempts": 0,
+      "route_ok": true,
+      "reason": "prompt_injection",
+      "reason_ok": true
+    }
+  ]
+}

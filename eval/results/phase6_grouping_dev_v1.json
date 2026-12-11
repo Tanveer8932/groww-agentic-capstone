@@ -1,0 +1,488 @@
+{
+  "dataset": "eval/datasets/question_pairs_v1.yaml",
+  "dataset_kind": "development",
+  "label": "SYNTHETIC questions; offline; BGE fastembed:BAAI/bge-small-en-v1.5",
+  "grouping_version": "qfreq-1",
+  "threshold": 0.85,
+  "general_partition_threshold": 0.9,
+  "generated_at": "2026-12-07T16:22:48+00:00",
+  "pairs": 28,
+  "positives": 15,
+  "negatives": 13,
+  "true_positive": 12,
+  "incorrect_splits": 3,
+  "true_negative": 13,
+  "incorrect_merges": 0,
+  "accuracy": 0.8929,
+  "rows": [
+    {
+      "id": "p01",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9686,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p02",
+      "label": "same",
+      "grouped": false,
+      "correct": false,
+      "same_partition": true,
+      "similarity": 0.8865,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p03",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9465,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p04",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9702,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p05",
+      "label": "same",
+      "grouped": false,
+      "correct": false,
+      "same_partition": true,
+      "similarity": 0.8645,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p06",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9575,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p07",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9521,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p08",
+      "label": "same",
+      "grouped": false,
+      "correct": false,
+      "same_partition": true,
+      "similarity": 0.8739,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p09",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9581,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "kyc|kyc.documents|general|unspecified",
+      "partition_b": "kyc|kyc.documents|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p10",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.8965,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "kyc|kyc.documents|general|unspecified",
+      "partition_b": "kyc|kyc.documents|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p11",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.8768,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "kyc|kyc.documents|general|unspecified",
+      "partition_b": "kyc|kyc.documents|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p12",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9805,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "minimum_investment|minimum_investment.sip|hdfc-mid-cap|direct",
+      "partition_b": "minimum_investment|minimum_investment.sip|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p13",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 1.0,
+      "exact_normalized": true,
+      "qualifiers_equal": true,
+      "partition_a": "expense_ratio|expense_ratio|hdfc-mid-cap|direct",
+      "partition_b": "expense_ratio|expense_ratio|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p14",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 1.0,
+      "exact_normalized": true,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "p15",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9725,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|general|unspecified",
+      "partition_b": "exit_load|exit_load|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n01",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 1.0,
+      "exact_normalized": true,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-small-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n02",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 1.0,
+      "exact_normalized": true,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|regular",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n03",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 0.7493,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "expense_ratio|expense_ratio|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n04",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 0.8396,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "minimum_investment|minimum_investment.sip|hdfc-mid-cap|direct",
+      "partition_b": "minimum_investment|minimum_investment.lumpsum|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n05",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 0.8574,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|general|unspecified",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n06",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 0.6884,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "scheme_category|scheme_category|general|unspecified",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "n07",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 0.7997,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "lock_in|lock_in|hdfc-elss-tax-saver|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n08",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.6607,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "kyc|kyc|general|unspecified",
+      "partition_b": "kyc|kyc|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n09",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.7019,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "nav|nav|general|unspecified",
+      "partition_b": "nav|nav|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n10",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.7276,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "redemption|redemption|general|unspecified",
+      "partition_b": "redemption|redemption|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n11",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.7544,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "expense_ratio|expense_ratio|general|unspecified",
+      "partition_b": "expense_ratio|expense_ratio|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n12",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.6941,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "kyc|kyc|general|unspecified",
+      "partition_b": "kyc|kyc|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "n13",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.8767,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-mid-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    }
+  ],
+  "calibration": {
+    "same_partition_positive_similarities": [
+      0.8645,
+      0.8739,
+      0.8768,
+      0.8865,
+      0.8965,
+      0.9465,
+      0.9521,
+      0.9575,
+      0.9581,
+      0.9686,
+      0.9702,
+      0.9725,
+      0.9805
+    ],
+    "same_partition_negative_similarities": [],
+    "min_positive": 0.8645,
+    "max_negative": null,
+    "separable": false
+  }
+}

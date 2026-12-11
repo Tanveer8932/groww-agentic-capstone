@@ -1,0 +1,202 @@
+{
+ "snapshot_format": 1,
+ "source_id": "amfi-ter-of-mf-schemes",
+ "revision": 1,
+ "official_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+ "title": "AMFI - Total Expense Ratio (TER) of Mutual Fund Schemes",
+ "publisher": "Association of Mutual Funds in India (AMFI)",
+ "category": "investor_education",
+ "corpus_origin": "additional_educational",
+ "scheme_id": null,
+ "scheme_name": null,
+ "plan_type": "not_applicable",
+ "extractor_version": "extract-1",
+ "extraction_status": "partial",
+ "flags": [
+  "interactive_form_content_not_extracted",
+  "link_text_dropped",
+  "placeholder_value"
+ ],
+ "excluded_counts": {
+  "placeholder_value": 1
+ },
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "first_fetched_at": "2026-12-06T16:14:38.731237Z",
+ "raw_sha256": "59ad117ff5976066eb73ca9cb6ef9b1065bfea73c928a7dfd033851133de1c3c",
+ "canonical_text": "Total Expense Ratio (TER) of Mutual Fund Schemes\nDisclaimer\nBase Expense Ratio (BER) as per Regulation 66(7) of SEBI (Mutual Funds) Regulations, 2026.\nBrokerage Cost as per Regulation 66(9) of SEBI (Mutual Funds) Regulations, 2026 .This represents annualized, cumulative daily average brokerage cost incurred on trades executed during the reference period*. The same shall be reset monthly and is intended to provide an indicative measure of brokerage cost.\nTransaction cost incurred for the purpose of execution of trade as referred under Regulation 66(10) of SEBI (Mutual Funds) Regulations, 2026. This represents annualized, cumulative daily average transaction cost incurred on trades executed during the reference period*. The same shall be reset monthly and is intended to provide an indicative measure of transaction cost.\nGST on the Base TER; and\nStatutory charges such as STT, GST on brokerage and stamp duty incurred for trade execution. This represents annualized, cumulative daily average statutory cost incurred during the reference period*. The same shall be reset monthly and is intended to provide an indicative measure of statutory cost.\nPercentages mentioned above are annualized.\nBase Expense Ratio of direct plan shall have a lower expense ratio excluding distribution expenses, commission, etc., and no commission shall be paid from such plans.\nReference period\nFor April of a financial year (Other than April 2026)- the reference period is April 1 to March 31 of the immediately preceding financial year.\nFor months May to March, the reference period is April 1 of the current financial year up to the end of the month immediately preceding the month of disclosure.",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes"
+   ],
+   "text": "Total Expense Ratio (TER) of Mutual Fund Schemes",
+   "start": 0,
+   "end": 48,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Disclaimer"
+   ],
+   "text": "Disclaimer",
+   "start": 49,
+   "end": 59,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Disclaimer"
+   ],
+   "text": "Base Expense Ratio (BER) as per Regulation 66(7) of SEBI (Mutual Funds) Regulations, 2026.",
+   "start": 60,
+   "end": 150,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Disclaimer"
+   ],
+   "text": "Brokerage Cost as per Regulation 66(9) of SEBI (Mutual Funds) Regulations, 2026 .This represents annualized, cumulative daily average brokerage cost incurred on trades executed during the reference period*. The same shall be reset monthly and is intended to provide an indicative measure of brokerage cost.",
+   "start": 151,
+   "end": 457,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Disclaimer"
+   ],
+   "text": "Transaction cost incurred for the purpose of execution of trade as referred under Regulation 66(10) of SEBI (Mutual Funds) Regulations, 2026. This represents annualized, cumulative daily average transaction cost incurred on trades executed during the reference period*. The same shall be reset monthly and is intended to provide an indicative measure of transaction cost.",
+   "start": 458,
+   "end": 829,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Disclaimer"
+   ],
+   "text": "GST on the Base TER; and",
+   "start": 830,
+   "end": 854,
+   "topics": [
+    "expense_ratio",
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Disclaimer"
+   ],
+   "text": "Statutory charges such as STT, GST on brokerage and stamp duty incurred for trade execution. This represents annualized, cumulative daily average statutory cost incurred during the reference period*. The same shall be reset monthly and is intended to provide an indicative measure of statutory cost.",
+   "start": 855,
+   "end": 1154,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Disclaimer"
+   ],
+   "text": "Percentages mentioned above are annualized.",
+   "start": 1155,
+   "end": 1198,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Disclaimer"
+   ],
+   "text": "Base Expense Ratio of direct plan shall have a lower expense ratio excluding distribution expenses, commission, etc., and no commission shall be paid from such plans.",
+   "start": 1199,
+   "end": 1365,
+   "topics": [
+    "expense_ratio",
+    "fee_definition",
+    "plan_identity"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Reference period"
+   ],
+   "text": "Reference period",
+   "start": 1366,
+   "end": 1382,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Reference period"
+   ],
+   "text": "For April of a financial year (Other than April 2026)- the reference period is April 1 to March 31 of the immediately preceding financial year.",
+   "start": 1383,
+   "end": 1526,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "Reference period"
+   ],
+   "text": "For months May to March, the reference period is April 1 of the current financial year up to the end of the month immediately preceding the month of disclosure.",
+   "start": 1527,
+   "end": 1687,
+   "topics": [
+    "general"
+   ]
+  }
+ ],
+ "facts": [],
+ "content_sha256": "6b2eb47459b971df80d503383a6ed6da16aaf97e5391ce2127a88d31c8920b4b"
+}

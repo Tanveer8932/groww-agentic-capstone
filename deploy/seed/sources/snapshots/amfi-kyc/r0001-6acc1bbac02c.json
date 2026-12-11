@@ -1,0 +1,68 @@
+{
+ "snapshot_format": 1,
+ "source_id": "amfi-kyc",
+ "revision": 1,
+ "official_url": "https://www.amfiindia.com/kyc",
+ "title": "AMFI - Know Your Customer (KYC)",
+ "publisher": "Association of Mutual Funds in India (AMFI)",
+ "category": "investor_education",
+ "corpus_origin": "additional_educational",
+ "scheme_id": null,
+ "scheme_name": null,
+ "plan_type": "not_applicable",
+ "extractor_version": "extract-1",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "link_text_dropped"
+ ],
+ "excluded_counts": {},
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "first_fetched_at": "2026-12-06T16:14:40.772749Z",
+ "raw_sha256": "a58287dffda295aee1ae8f2ee94697fc3408c5304e6eaefce37fbc3121f50562",
+ "canonical_text": "Know Your Customer\nKnow Your Customer (KYC) is a mandatory process to invest in mutual funds, ensuring compliance and security in the securities market.\nThis page offers a comprehensive KYC Guide, status checks, essential FAQs, downloadable forms, and quick links to eKYC modification pages across AMCs for a seamless experience.",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "Know Your Customer"
+   ],
+   "text": "Know Your Customer",
+   "start": 0,
+   "end": 18,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer"
+   ],
+   "text": "Know Your Customer (KYC) is a mandatory process to invest in mutual funds, ensuring compliance and security in the securities market.",
+   "start": 19,
+   "end": 152,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer"
+   ],
+   "text": "This page offers a comprehensive KYC Guide, status checks, essential FAQs, downloadable forms, and quick links to eKYC modification pages across AMCs for a seamless experience.",
+   "start": 153,
+   "end": 329,
+   "topics": [
+    "kyc"
+   ]
+  }
+ ],
+ "facts": [],
+ "content_sha256": "6acc1bbac02c25cdc47b59b169167f3f032a012b11d0174cd4c2607f99ac778f"
+}

@@ -1,0 +1,191 @@
+{
+ "snapshot_format": 1,
+ "source_id": "amfi-expense-ratio",
+ "revision": 1,
+ "official_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=expenseRatio",
+ "title": "AMFI - Expense Ratio (Investor Corner)",
+ "publisher": "Association of Mutual Funds in India (AMFI)",
+ "category": "investor_education",
+ "corpus_origin": "additional_educational",
+ "scheme_id": null,
+ "scheme_name": null,
+ "plan_type": "not_applicable",
+ "extractor_version": "extract-1",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "link_text_dropped"
+ ],
+ "excluded_counts": {},
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "first_fetched_at": "2026-12-06T16:14:36.455976Z",
+ "raw_sha256": "740f1f55de793e422e7b9ede901938b658f3c63f50e797115fd7a445b7390690",
+ "canonical_text": "Expense Ratio\nUnder SEBI (Mutual Funds) Regulations, 1996, Mutual Funds are permitted to charge certain operating expenses for managing a mutual fund scheme – such as sales & marketing / advertising expenses, administrative expenses, transaction costs, investment management fees, registrar fees, custodian fees, audit fees – as a percentage of the fund’s daily net assets.\nAll such costs for running and managing a mutual fund scheme are collectively referred to as ‘Total Expense Ratio’ (TER)\nThe TER is calculated as a percentage of the Scheme’s average Net Asset Value (NAV). The daily NAV of a mutual fund is disclosed after deducting the expenses.\nCurrently, in India, the expense ratio is fungible, i.e., there is no limit on any particular type of allowed expense as long as the total expense ratio is within the prescribed limit. The regulatory limits of TER that can be incurred/charged to the fund by a Mutual Fund AMC have been specified under Regulation 52 of SEBI Mutual Fund Regulations.\nEffective from April 1, 2020 the TER limit has been revised as follows.\nIn addition, mutual funds have been allowed to charge up to 30 bps more, if the new inflows from retail investors from beyond top 30 cities (B30) cities are at least (a) 30% of gross new inflows in the scheme or (b) 15% of the average assets under management (year to date) of the scheme, whichever is higher. This is essentially to encourage inflows into mutual funds from tier - 2 and tier - 3 cities.\nTER has a direct bearing on a scheme’s NAV – the lower the expense ratio of a scheme, the higher the NAV. Thus, TER is an important parameter while selecting a mutual fund scheme.\nAs per the current SEBI Regulations, mutual funds are required to disclose the TER of all schemes on a daily basis on their websites as well as AMFI’s website.",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "Expense Ratio"
+   ],
+   "text": "Expense Ratio",
+   "start": 0,
+   "end": 13,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Expense Ratio"
+   ],
+   "text": "Under SEBI (Mutual Funds) Regulations, 1996, Mutual Funds are permitted to charge certain operating expenses for managing a mutual fund scheme – such as sales & marketing / advertising expenses, administrative expenses, transaction costs, investment management fees, registrar fees, custodian fees, audit fees – as a percentage of the fund’s daily net assets.",
+   "start": 14,
+   "end": 373,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Expense Ratio"
+   ],
+   "text": "All such costs for running and managing a mutual fund scheme are collectively referred to as ‘Total Expense Ratio’ (TER)",
+   "start": 374,
+   "end": 494,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Expense Ratio"
+   ],
+   "text": "The TER is calculated as a percentage of the Scheme’s average Net Asset Value (NAV). The daily NAV of a mutual fund is disclosed after deducting the expenses.",
+   "start": 495,
+   "end": 653,
+   "topics": [
+    "expense_ratio",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Expense Ratio"
+   ],
+   "text": "Currently, in India, the expense ratio is fungible, i.e., there is no limit on any particular type of allowed expense as long as the total expense ratio is within the prescribed limit. The regulatory limits of TER that can be incurred/charged to the fund by a Mutual Fund AMC have been specified under Regulation 52 of SEBI Mutual Fund Regulations.",
+   "start": 654,
+   "end": 1002,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Expense Ratio"
+   ],
+   "text": "Effective from April 1, 2020 the TER limit has been revised as follows.",
+   "start": 1003,
+   "end": 1074,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Expense Ratio"
+   ],
+   "text": "In addition, mutual funds have been allowed to charge up to 30 bps more, if the new inflows from retail investors from beyond top 30 cities (B30) cities are at least (a) 30% of gross new inflows in the scheme or (b) 15% of the average assets under management (year to date) of the scheme, whichever is higher. This is essentially to encourage inflows into mutual funds from tier - 2 and tier - 3 cities.",
+   "start": 1075,
+   "end": 1478,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Expense Ratio"
+   ],
+   "text": "TER has a direct bearing on a scheme’s NAV – the lower the expense ratio of a scheme, the higher the NAV. Thus, TER is an important parameter while selecting a mutual fund scheme.",
+   "start": 1479,
+   "end": 1658,
+   "topics": [
+    "expense_ratio",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Expense Ratio"
+   ],
+   "text": "As per the current SEBI Regulations, mutual funds are required to disclose the TER of all schemes on a daily basis on their websites as well as AMFI’s website.",
+   "start": 1659,
+   "end": 1818,
+   "topics": [
+    "expense_ratio"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "expense_ratio",
+   "value": "30",
+   "unit": "basis_points",
+   "excerpt": "In addition, mutual funds have been allowed to charge up to 30 bps more, if the new inflows from retail investors from beyond top 30 cities (B30) cities are at least (a) 30% of gross new inflows in the scheme or (b) 15% of the average assets under management (year to date) of the scheme, whichever is higher.",
+   "section": "Expense Ratio",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 1075,
+   "end": 1384
+  },
+  {
+   "topic": "expense_ratio",
+   "value": "30",
+   "unit": "percent",
+   "excerpt": "In addition, mutual funds have been allowed to charge up to 30 bps more, if the new inflows from retail investors from beyond top 30 cities (B30) cities are at least (a) 30% of gross new inflows in the scheme or (b) 15% of the average assets under management (year to date) of the scheme, whichever is higher.",
+   "section": "Expense Ratio",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 1075,
+   "end": 1384
+  },
+  {
+   "topic": "expense_ratio",
+   "value": "15",
+   "unit": "percent",
+   "excerpt": "In addition, mutual funds have been allowed to charge up to 30 bps more, if the new inflows from retail investors from beyond top 30 cities (B30) cities are at least (a) 30% of gross new inflows in the scheme or (b) 15% of the average assets under management (year to date) of the scheme, whichever is higher.",
+   "section": "Expense Ratio",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 1075,
+   "end": 1384
+  }
+ ],
+ "content_sha256": "578d99479ee3824d271ee06ed804fadf03ee3b5b76f8da54b627ff496e3705b8"
+}

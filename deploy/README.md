@@ -1,0 +1,134 @@
+# Deployment (Phase 10)
+
+One Railway service built from the repository `Dockerfile`. One container runs:
+
+| Process | Role |
+|---|---|
+| Streamlit (foreground, `$PORT`, `0.0.0.0`) | The eight-page dashboard, behind an application-wide operator sign-in (`APP_ACCESS_MODE=operator`) |
+| supercronic (background) | Runs `python -m groww_capstone.jobs.scheduler tick --trigger scheduler` hourly at :15 UTC; the configured slot is Monday 09:00 Asia/Kolkata |
+| tini (PID 1) | Signal handling and zombie reaping |
+
+Both processes use the same persistent volume at **`/data`** (SQLite DB, index, snapshots), so the
+scheduler and the dashboard share durable storage. Railway terminates HTTPS at its edge.
+
+```
+Browser ──HTTPS──▶ Railway edge ──▶ container: Streamlit ──┐
+                                     supercronic ── tick ──┼──▶ /data (Railway Volume)
+                                                           │      demo/phase9_demo.db (SQLite v7)
+                                                           │      index/  sources/snapshots/
+                                                           │      models -> /opt/models (baked in image)
+Existing MCP service (separate Railway service) ◀── never called: EXTERNAL_ACTION_MODE=dry_run
+```
+
+## What the image contains
+
+* Dependencies constrained to the tested local environment (`deploy/constraints.txt`, Python 3.12).
+* The FastEmbed model `BAAI/bge-small-en-v1.5` baked into `/opt/models` at build time (never
+  downloaded at startup).
+* `deploy/seed/` (built by `deploy/make_seed.py`, digests in `deploy/seed/seed_manifest.json`):
+  the official-source index, sanitized snapshots of the registered public official pages, and the
+  **isolated Phase 9 demonstration database** (historical reviews labelled historical, synthetic
+  investor questions and review fixtures, TEST approvals by an evaluation operator, dry-run
+  execution records only). The genuine local runtime database is never packaged.
+* `eval/results/*.json` — the evaluation evidence the Evaluations page reads.
+
+## Startup (`deploy/entrypoint.sh`) — idempotent, non-destructive
+
+1. Copies seed files to `/data` **only where missing** (an existing DB is never overwritten).
+2. `python -m groww_capstone.jobs.init_db` — checksummed migrations; a no-op at schema v7.
+3. Starts supercronic, then `exec`s Streamlit.
+
+**Demo reset (demo DB only):** set `DEMO_RESET_ID` to a new value (e.g. `reset-2`) and redeploy;
+the demo DB is re-seeded and the previous file kept as `phase9_demo.db.before-reset-<UTC>`.
+
+## Measured resources (local Docker, `--memory 512m`, same image)
+
+| Measure | Value |
+|---|---|
+| Image size | 1.22 GB (Railway Free limit 4 GB) |
+| Idle memory (Streamlit + supercronic) | ~53–66 MiB |
+| Peak container memory while answering an investor question (FastEmbed + LangGraph) | 329 MB (`memory.peak`) |
+| Volume data | 2.1 MB (model is in the image, not the volume) |
+
+Railway Free plan (per Railway docs, checked 2026-12-11): 0.5 GB RAM and 1 vCPU per service,
+0.5 GB volume, 4 GB image, $1/month usage credit, services **sleep when idle**. The app fits the
+limits. Consequences disclosed: while the service sleeps no cron trigger fires; the hourly trigger
+catches up the most recent due slot after the service wakes. The monthly credit is shared with the
+MCP service. A paid plan is not required for the demonstration and was not purchased.
+
+## Railway setup (dashboard, from GitHub)
+
+1. Railway → **New Project → Deploy from GitHub repo** → `Tanveer8932/groww-agentic-capstone`
+   (or add a new service to the existing project that hosts the MCP server).
+2. Service → **Settings**: builder Dockerfile is picked up from `railway.toml`
+   (health check `/_stcore/health`, restart on failure).
+3. Service → **Volumes → Add Volume**, mount path **`/data`**.
+4. Service → **Variables** (Railway's secret store; never commit values):
+
+   | Variable | Value |
+   |---|---|
+   | `OPERATOR_ACCOUNTS` | `evaluator:<hash>` and optionally `,<your-id>:<hash>` — hashes from `python -m groww_capstone.jobs.approvals hash-password` run locally (only the hash goes into Railway) |
+   | `GOOGLE_DOCS_DOCUMENT_ID` | `DEMO_DRY_RUN_PLACEHOLDER_DOC_0001` (fictional; dry-run only, no network call) |
+   | `GMAIL_DRAFT_RECIPIENTS` | `demo-recipient@example.invalid` (fictional; dry-run only) |
+
+   Already set by the image (override only deliberately): `APP_ENV=production`,
+   `APP_ACCESS_MODE=operator`, `EXTERNAL_ACTION_MODE=dry_run`, `RAG_USE_LLM=false`,
+   `WEEKLY_USE_LLM=false`, `RUNTIME_DATA_DIR=/data`,
+   `DATABASE_URL=sqlite:////data/demo/phase9_demo.db`, `WEEKLY_SCHEDULE_PLATFORM=container_cron`.
+   **Do not set** `GROQ_API_KEY`, `MCP_ENDPOINT` or `MCP_BEARER_TOKEN` in the demo deployment.
+5. Service → **Settings → Networking → Generate Domain** (HTTPS `*.up.railway.app`).
+6. Deploy. Check `https://<domain>/_stcore/health` returns `ok`, then sign in as `evaluator`.
+
+## Evaluator access procedure
+
+The whole application requires a sign-in. Give evaluators the URL and the `evaluator` operator ID
+and share the password **privately** (e.g. in the submission form's private notes), never in the
+repository. Sign-in has a lockout after repeated failures (`OPERATOR_LOCKOUT_THRESHOLD`). Signed-in
+evaluators can approve demo content and run **dry-run** deliveries only; nothing is sent.
+
+## Safeguards
+
+* Whole-app access gate (Phase 7 PBKDF2 operator accounts + server-side sessions + lockout).
+* `EXTERNAL_ACTION_MODE=dry_run`; no MCP endpoint or token configured → live writes impossible.
+* No LLM key → deterministic agents only (no paid analysis can be triggered).
+* Upload limit 5 MB, XSRF protection, error details hidden from the browser
+  (`client.showErrorDetails = "none"`), one replica, platform memory cap.
+* The scheduler tick never approves, authorizes or executes; live reviews only, never historical
+  substitution (in the demo there are none → `insufficient_data` / `no_live_data`).
+
+## Credential rotation checklist (operator, before any future live use)
+
+Earlier OAuth material was exposed during Phase 8.1 troubleshooting. The demo deployment does not
+use it. Before enabling live integrations again:
+
+1. Google Cloud Console → APIs & Services → Credentials → the OAuth client used by the MCP server →
+   **Reset secret** (or create a new client and delete the old one).
+2. Google Account → Security → Third-party access → remove the MCP app's access (revokes the old
+   refresh token).
+3. Locally (outside the repository), re-run the MCP server's auth flow with the new client
+   (`npm run auth -- --callback-server`, token store outside any repo), then `npm run tokens:env`.
+4. Railway → MCP service → Variables: replace `GOOGLE_CLIENT_SECRET` / `GOOGLE_TOKENS_JSON` with the
+   new values; redeploy; delete the local token file.
+5. Rotate the MCP bearer token: `npm run auth:token` (in your MCP checkout) prints a new token and
+   its hash; put the hash in the MCP service's `MCP_AUTH_TOKEN_SHA256` (replacing the old hash) and
+   the plaintext only in your local `.env` (`MCP_BEARER_TOKEN`). Rotate the Groq API key in the Groq console and update your local `.env`.
+6. Never paste values into chat, issues, commits or logs.
+
+## Smoke test inside the container
+
+```sh
+GROWW_OPERATOR_PASSWORD=... python deploy/smoke_pages.py --operator evaluator
+```
+
+Drives the real shell with Streamlit AppTest: gate shown before sign-in, wrong password refused,
+sign-in, all eight pages rendered (JSON counts only; read-only).
+
+## Rebuilding the seed
+
+```powershell
+.\.venv\Scripts\python deploy\make_seed.py --demo-db <runtime>\demo\phase9_demo_<stamp>.db
+```
+
+The index and snapshots come from `python -m groww_capstone.jobs.sources ingest` (registered
+official pages only, robots.txt honoured) and `python -m groww_capstone.jobs.index build`; the demo
+DB from `python -m groww_capstone.jobs.phase9_eval --out <new file> --demo-copy`.

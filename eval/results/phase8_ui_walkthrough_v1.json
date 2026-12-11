@@ -1,0 +1,144 @@
+{
+  "label": "PHASE 8 UI WALKTHROUGH — real Streamlit pages via AppTest on a COPY of the isolated demonstration DB; HISTORICAL reviews (not current); SYNTHETIC questions; temporary verifier operator (not a production human approval); dry-run delivery with synthetic destinations; genuine external operations: 0.",
+  "generated_at": "2026-12-08T07:45:16+00:00",
+  "verification_db": "ui_walkthrough_20261208T074514Z.db",
+  "demo_marker": {
+    "label": "ISOLATED DEMONSTRATION DATABASE — copied historical reviews (historical, not current) and official source metadata; SYNTHETIC investor questions; no approvals; external actions must stay disabled or dry_run.",
+    "created_at": "2026-12-08T06:56:23+00:00",
+    "week": "2026-W38",
+    "copied_from_runtime_read_only": {
+      "sources": 16,
+      "source_revisions": 30,
+      "review_imports": 2,
+      "reviews": 73
+    },
+    "synthetic_questions_seeded": 5,
+    "approvals_created": 0,
+    "reuse_question_for_step_6": "What documents must be provided to complete KYC?"
+  },
+  "step1_4_weekly": {
+    "metrics": {
+      "Reviews in period": "15",
+      "Eligible reviews": "15",
+      "Excluded": "0",
+      "Unclassified": "1",
+      "External actions": "0",
+      "#1 Customer support responsiveness": "4",
+      "#2 Charges, brokerage and deductions": "4",
+      "#3 Trust and fraud allegations": "2",
+      "Word count (measured)": "229 / 250",
+      "Verified quotes": "3 / 3",
+      "Action proposals": "3 / 3",
+      "Revision": "1"
+    },
+    "recurring_group_reached_5": true,
+    "synthetic_warning_shown": true,
+    "blocked_explainers": [
+      "Blocked: missing_official_sources, no_registered_source_for_trading_charges"
+    ],
+    "explainers": [
+      [
+        "general.kyc",
+        "in_review",
+        1,
+        "recurring_questions"
+      ]
+    ]
+  },
+  "step5_explainer_approvable": true,
+  "step5_messages": [
+    "Approved revision 1 of canonical_explainer:cex_pwozqlgnfjggfvtsvuolodsymtf."
+  ],
+  "step6_8_reuse": {
+    "canonical_reuse_path_shown": true,
+    "zero_fresh_retrieval_shown": true,
+    "reviewer_pass_shown": true,
+    "reuse_log": [
+      [
+        "no_candidate",
+        "no_explainer_for_topic",
+        1,
+        null
+      ],
+      [
+        "no_candidate",
+        "no_explainer_for_topic",
+        1,
+        null
+      ],
+      [
+        "no_candidate",
+        "no_explainer_for_topic",
+        1,
+        null
+      ],
+      [
+        "no_candidate",
+        "no_explainer_for_topic",
+        1,
+        null
+      ],
+      [
+        "no_candidate",
+        "no_explainer_for_topic",
+        1,
+        null
+      ],
+      [
+        "accepted",
+        "approved_current_applicable",
+        0,
+        "pass"
+      ]
+    ]
+  },
+  "step9_10_delivery": {
+    "google_docs_append": {
+      "authorized": true,
+      "other_action_authorizations": 0,
+      "dry_run_message": true
+    },
+    "gmail_create_draft": {
+      "authorized": true,
+      "other_action_authorizations": 1,
+      "dry_run_message": true
+    }
+  },
+  "totals": {
+    "content_approvals": [
+      [
+        "weekly_pulse",
+        "approved",
+        "operator:ui-verifier"
+      ],
+      [
+        "canonical_explainer",
+        "approved",
+        "operator:ui-verifier"
+      ]
+    ],
+    "authorizations": [
+      [
+        "google_docs_append",
+        "approved"
+      ],
+      [
+        "gmail_create_draft",
+        "approved"
+      ]
+    ],
+    "executions": [
+      [
+        "google_docs_append",
+        "dry_run",
+        "dry_run_completed"
+      ],
+      [
+        "gmail_create_draft",
+        "dry_run",
+        "dry_run_completed"
+      ]
+    ],
+    "genuine_external_operations": 0
+  }
+}

@@ -1,0 +1,6 @@
+# supercronic format (UTC). Installed by the Phase 10 container (deploy/entrypoint.sh).
+# The configured slot is Monday 09:00 Asia/Kolkata (WEEKLY_SCHEDULE_* settings, = Monday 03:30 UTC).
+# The trigger fires hourly at :15 because the tick is idempotent: it only claims the most recent
+# DUE slot once (scheduler_runs UNIQUE), so extra triggers are recorded as duplicates and refused,
+# and a slot missed while the container was asleep or restarting is caught up on the next trigger.
+15 * * * * /app/deploy/scheduler/run_weekly_tick.sh

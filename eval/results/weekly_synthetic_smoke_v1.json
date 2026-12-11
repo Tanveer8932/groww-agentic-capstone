@@ -1,0 +1,260 @@
+{
+  "label": "SYNTHETIC reviews; in-memory database; offline deterministic agents; real official index (read-only)",
+  "imported": 12,
+  "outcome": {
+    "run_id": "wrun_prqlzxhhhwnidrfnovaaodhwpfo",
+    "status": "awaiting_approval",
+    "reused": false,
+    "iso_week": "2026-W10",
+    "input_review_count": 12,
+    "eligible_review_count": 12,
+    "pulse_outcome": "completed",
+    "explainer_outcome": "completed",
+    "llm_requests": 0,
+    "error_code": null
+  },
+  "themes": [
+    {
+      "theme_id": "thm_bjecvtagntefqdsdeixspdmutkgd",
+      "rank": 1,
+      "key": "account_kyc",
+      "label": "Account access, KYC and verification",
+      "review_count": 3,
+      "low_rating_count": 3,
+      "method": "deterministic_lexicon",
+      "signal_terms": [
+        "documents",
+        "kyc",
+        "verification"
+      ],
+      "is_confusion": true
+    },
+    {
+      "theme_id": "thm_bhxjuwgtdptkdocswagckyknybsw",
+      "rank": 2,
+      "key": "customer_support",
+      "label": "Customer support responsiveness",
+      "review_count": 3,
+      "low_rating_count": 3,
+      "method": "deterministic_lexicon",
+      "signal_terms": [
+        "call_hold",
+        "chat",
+        "customer_care",
+        "no_response",
+        "support",
+        "ticket"
+      ],
+      "is_confusion": false
+    },
+    {
+      "theme_id": "thm_tjgrvjqqokmweudubiizgycdcfu",
+      "rank": 3,
+      "key": "payments_withdrawals",
+      "label": "Payments and withdrawals",
+      "review_count": 2,
+      "low_rating_count": 2,
+      "method": "deterministic_lexicon",
+      "signal_terms": [
+        "money_blocked",
+        "payment"
+      ],
+      "is_confusion": false
+    },
+    {
+      "theme_id": "thm_watidtfggpcthqkaqntfbnmvnfq",
+      "rank": 4,
+      "key": "app_usability",
+      "label": "App updates, navigation and responsiveness",
+      "review_count": 2,
+      "low_rating_count": 1,
+      "method": "deterministic_lexicon",
+      "signal_terms": [
+        "interface",
+        "lag",
+        "navigation",
+        "update"
+      ],
+      "is_confusion": false
+    }
+  ],
+  "pulse": {
+    "pulse_id": "pls_btfwulqnakulecqefjhodayeisrx",
+    "revision": 1,
+    "status": "in_review",
+    "pending_approval": true,
+    "word_count": 207,
+    "content_sha256": "874eabecaffe8324962b9613ded842838375642df472c8ffa9b087cc1196c1b8",
+    "body_markdown": "# Groww Weekly Review Pulse: 2026-W10\n\n**Historical dataset: ISO week 2026-W10 (2026-03-02 to 2026-03-08, IST); not current data.**\nEligible reviews analysed: 12 (public Google Play reviews, anonymised).\n\n## Top themes\n1. Account access, KYC and verification: 3 reviews\n2. Customer support responsiveness: 3 reviews\n3. Payments and withdrawals: 2 reviews\nThemes found: 4; unclassified reviews: 2.\n\n## Recurring confusion\nKYC document requirements unclear: 3 reviews (user-reported, not verified).\n\n## What users say\n- \"The KYC document requirements were not clear, so my verification was rejected twice without a reason.\" (Account access, KYC and verification)\n- \"Customer support kept me on hold for twenty minutes and nobody replied to my chat at all.\" (Customer support responsiveness)\n- \"My UPI payment failed in the app but the money stays blocked in my bank for days.\" (Payments and withdrawals)\n\n## Proposed actions (proposals, not commitments)\n1. Improve KYC and PAN-update document guidance and remove unnecessary re-submission steps where possible.\n2. Investigate support wait times and unanswered calls or chats; show ticket status and a clear escalation path.\n3. Add clearer payment-status messaging when a payment fails but the bank shows money blocked or deducted.\n\n## Recurring investor questions\nNot yet connected (investor-question integration is a later phase).\n\n## Data notes\n- Historical sample; not current data.\n- Themes: deterministic lexicon clustering (offline).\n",
+    "quotes": [
+      {
+        "position": 1,
+        "review_id": "rev_knvwzxwuuifusdosehjrqxfbegm",
+        "theme_id": "thm_bjecvtagntefqdsdeixspdmutkgd",
+        "text": "The KYC document requirements were not clear, so my verification was rejected twice without a reason.",
+        "offsets": [
+          0,
+          101
+        ]
+      },
+      {
+        "position": 2,
+        "review_id": "rev_bmmxpupnwdhjrqokfzutdtibjeto",
+        "theme_id": "thm_bhxjuwgtdptkdocswagckyknybsw",
+        "text": "Customer support kept me on hold for twenty minutes and nobody replied to my chat at all.",
+        "offsets": [
+          0,
+          89
+        ]
+      },
+      {
+        "position": 3,
+        "review_id": "rev_dadsraabkqcmoenhchbrxtlvfaj",
+        "theme_id": "thm_tjgrvjqqokmweudubiizgycdcfu",
+        "text": "My UPI payment failed in the app but the money stays blocked in my bank for days.",
+        "offsets": [
+          0,
+          81
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "position": 1,
+        "theme_id": "thm_bjecvtagntefqdsdeixspdmutkgd",
+        "text": "Improve KYC and PAN-update document guidance and remove unnecessary re-submission steps where possible.",
+        "label": "proposal",
+        "evidence_review_ids": [
+          "rev_blowxvofxootgnwocgulwqzqtfnw",
+          "rev_bzanvtepwpdmzdulpinwuwkkcmdj",
+          "rev_knvwzxwuuifusdosehjrqxfbegm"
+        ]
+      },
+      {
+        "position": 2,
+        "theme_id": "thm_bhxjuwgtdptkdocswagckyknybsw",
+        "text": "Investigate support wait times and unanswered calls or chats; show ticket status and a clear escalation path.",
+        "label": "proposal",
+        "evidence_review_ids": [
+          "rev_bbfkjjoctyqgwmzsakvzhyequwtj",
+          "rev_bmmxpupnwdhjrqokfzutdtibjeto",
+          "rev_cddjewgbrdahvmqnszfolttpuhgm"
+        ]
+      },
+      {
+        "position": 3,
+        "theme_id": "thm_tjgrvjqqokmweudubiizgycdcfu",
+        "text": "Add clearer payment-status messaging when a payment fails but the bank shows money blocked or deducted.",
+        "label": "proposal",
+        "evidence_review_ids": [
+          "rev_buvpmlxduscvrdkwmzztvxmnycvd",
+          "rev_dadsraabkqcmoenhchbrxtlvfaj"
+        ]
+      }
+    ],
+    "recurring_investor_questions": {
+      "items": [],
+      "status": "not_connected"
+    }
+  },
+  "explainer": {
+    "outcome": "completed",
+    "topic_key": "general.kyc",
+    "confusion_id": "cnf_bgypjkjsyquhrllgtbvtosvwgbk",
+    "reason_codes": [],
+    "available_source_ids": [
+      "sebi-kyc",
+      "amfi-kyc"
+    ],
+    "explainer": {
+      "explainer_id": "cex_bmknmvonvvgjrgpgykxuaxetgqtt",
+      "revision": 1,
+      "status": "in_review",
+      "pending_approval": true,
+      "topic_key": "general.kyc",
+      "factual_topic": "kyc",
+      "title": "KYC for mutual fund investors: what the official guidance says",
+      "summary": "Official guidance relevant to a recurring confusion reported in this week's reviews. Educational information only, not advice.",
+      "scheme_id": null,
+      "plan_type": null,
+      "bullets": [
+        "A quick overview of the KYC process is as under: Document Submission: You need to provide proof of identity (such as PAN card or Aadhaar etc.) and proof of address (such as a utility bill or passport etc.).",
+        "In-Person Verification (IPV): IPV is necessary process in KYC and many institutions now allow IPV to be completed digitally through video calls or e-KYC using Aadhaar-based authentication.",
+        "Video KYC: Introduction of video calls enables the customers to seamlessly complete the KYC verification process, ensuring convenience and compliance.",
+        "Know Your Customer (KYC) is a mandatory process to invest in mutual funds, ensuring compliance and security in the securities market."
+      ],
+      "bullet_count": 4,
+      "content_sha256": "cee781f1247f17f1130eb680fdf326d3d8abcbeacfb1123a0a7e3f51bdfd1c7d",
+      "created_at": "2026-12-07T12:18:10.245356Z",
+      "related_review_ids": [
+        "rev_blowxvofxootgnwocgulwqzqtfnw",
+        "rev_bzanvtepwpdmzdulpinwuwkkcmdj",
+        "rev_knvwzxwuuifusdosehjrqxfbegm"
+      ],
+      "sources": [
+        {
+          "position": 1,
+          "source_id": "sebi-kyc",
+          "title": "SEBI Investor - Know Your Customer (KYC)",
+          "official_url": "https://investor.sebi.gov.in/kyc.html",
+          "source_revision": 1,
+          "last_checked": "2026-12-06",
+          "verification_status": "verified"
+        },
+        {
+          "position": 2,
+          "source_id": "amfi-kyc",
+          "title": "AMFI - Know Your Customer (KYC)",
+          "official_url": "https://www.amfiindia.com/kyc",
+          "source_revision": 1,
+          "last_checked": "2026-12-06",
+          "verification_status": "verified"
+        }
+      ],
+      "claims": [
+        {
+          "bullet_index": 0,
+          "chunk_id": "chk_bemgsikclxyoqggfkjynbwkzemshqejxeywitdzkzhytnaicmngsqog",
+          "source_id": "sebi-kyc",
+          "source_revision": 1,
+          "offsets": [
+            2867,
+            3072
+          ]
+        },
+        {
+          "bullet_index": 1,
+          "chunk_id": "chk_bemgsikclxyoqggfkjynbwkzemshqejxeywitdzkzhytnaicmngsqog",
+          "source_id": "sebi-kyc",
+          "source_revision": 1,
+          "offsets": [
+            3074,
+            3261
+          ]
+        },
+        {
+          "bullet_index": 2,
+          "chunk_id": "chk_hlwlxaszpyweipauddcgxngyjfifjqmkknbxfoeuhmanqvibxpzadn",
+          "source_id": "sebi-kyc",
+          "source_revision": 1,
+          "offsets": [
+            3680,
+            3829
+          ]
+        },
+        {
+          "bullet_index": 3,
+          "chunk_id": "chk_codhtohzvvossqhsbnshvpphxjqubrqumcobcmsfgcuvglganmlulpg",
+          "source_id": "amfi-kyc",
+          "source_revision": 1,
+          "offsets": [
+            19,
+            151
+          ]
+        }
+      ]
+    }
+  },
+  "findings": [],
+  "external_actions_executed": false
+}

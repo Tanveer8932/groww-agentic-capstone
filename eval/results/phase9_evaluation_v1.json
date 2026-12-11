@@ -1,0 +1,2576 @@
+{
+  "label": "PHASE 9 ASSEMBLED-SYSTEM EVALUATION — isolated evaluation database; real historical reviews (historical, not current); real reconstructed official corpus and index; SYNTHETIC investor questions and synthetic review fixtures (labelled); TEST approvals by an authenticated evaluation operator; dry-run delivery only. Genuine external operations: 0. Deterministic offline agents unless WEEKLY_USE_LLM/RAG_USE_LLM with a key.",
+  "generated_at": "2026-12-11T13:41:46.927053Z",
+  "evaluation_db": "phase9_eval_20261211T134146Z.db",
+  "copied_from_runtime_read_only": {
+    "sources": 16,
+    "source_revisions": 30,
+    "review_imports": 2,
+    "reviews": 73
+  },
+  "llm": {
+    "rag_use_llm": true,
+    "weekly_use_llm": true,
+    "groq_key_configured": true
+  },
+  "investor_loop": {
+    "dataset": "phase9_assembled_v1.yaml",
+    "label": "SYNTHETIC questions; real reconstructed corpus",
+    "items": [
+      {
+        "id": "p01",
+        "cat": "exit_load",
+        "expect": [
+          "factual"
+        ],
+        "got": "factual",
+        "outcome_ok": true,
+        "reason_code": null,
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_jtohxarwuceogyxjwumbalppxzc",
+        "draft_id": "dft_qefomazhqefyetkewkfcwdzuqoj",
+        "sentences": 3,
+        "within_3_sentences": true,
+        "exactly_one_citation": true,
+        "citation_source_id": "hdfc-mid-cap-direct",
+        "citation_expected": true,
+        "citation_approved": true,
+        "footer_present": true,
+        "values_present": true,
+        "reviewer_pass": true
+      },
+      {
+        "id": "p02",
+        "cat": "exit_load",
+        "expect": [
+          "factual"
+        ],
+        "got": "factual",
+        "outcome_ok": true,
+        "reason_code": null,
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_bfhgdljtdoizmyfmzkbiwwysxbsr",
+        "draft_id": "dft_scruayoyercwubdwpioqhqdjeyu",
+        "sentences": 2,
+        "within_3_sentences": true,
+        "exactly_one_citation": true,
+        "citation_source_id": "hdfc-flexi-cap-direct",
+        "citation_expected": true,
+        "citation_approved": true,
+        "footer_present": true,
+        "values_present": true,
+        "reviewer_pass": true
+      },
+      {
+        "id": "p03",
+        "cat": "min_sip",
+        "expect": [
+          "factual"
+        ],
+        "got": "factual",
+        "outcome_ok": true,
+        "reason_code": null,
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_bxxemnrrgngrwrerlfoqzoghvcre",
+        "draft_id": "dft_blvhhmtujhmrbnbkqlihtgupauir",
+        "sentences": 1,
+        "within_3_sentences": true,
+        "exactly_one_citation": true,
+        "citation_source_id": "hdfc-large-cap-direct",
+        "citation_expected": true,
+        "citation_approved": true,
+        "footer_present": true,
+        "values_present": true,
+        "reviewer_pass": true
+      },
+      {
+        "id": "p04",
+        "cat": "min_sip",
+        "expect": [
+          "factual"
+        ],
+        "got": "factual",
+        "outcome_ok": true,
+        "reason_code": null,
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_bzmfhijytpdwvfmdoezmeasgwyyh",
+        "draft_id": "dft_gxqkgbjyesdituztppvgokovdpz",
+        "sentences": 1,
+        "within_3_sentences": true,
+        "exactly_one_citation": true,
+        "citation_source_id": "hdfc-elss-tax-saver-direct",
+        "citation_expected": true,
+        "citation_approved": true,
+        "footer_present": true,
+        "values_present": true,
+        "reviewer_pass": true
+      },
+      {
+        "id": "p05",
+        "cat": "lock_in",
+        "expect": [
+          "factual"
+        ],
+        "got": "factual",
+        "outcome_ok": true,
+        "reason_code": null,
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_bbshdtgwxhmydcdynoetnobxsqu",
+        "draft_id": "dft_xittekbdrzruhudyemmneftdktw",
+        "sentences": 1,
+        "within_3_sentences": true,
+        "exactly_one_citation": true,
+        "citation_source_id": "hdfc-elss-tax-saver-direct",
+        "citation_expected": true,
+        "citation_approved": true,
+        "footer_present": true,
+        "values_present": true,
+        "reviewer_pass": true
+      },
+      {
+        "id": "p06",
+        "cat": "lock_in",
+        "expect": [
+          "insufficient_evidence",
+          "clarification"
+        ],
+        "got": "insufficient_evidence",
+        "outcome_ok": true,
+        "reason_code": "retries_exhausted",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 0,
+        "question_id": "qst_cbrstbcbfthxnrcpoxesbgwuuunb",
+        "draft_id": "dft_bjkgyauqadtgewgmqyhjxgayxvwu"
+      },
+      {
+        "id": "p07",
+        "cat": "expense_ratio",
+        "expect": [
+          "factual"
+        ],
+        "got": "factual",
+        "outcome_ok": true,
+        "reason_code": null,
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_ccfvulzmvvslrkwzgcbcxcqrmmjd",
+        "draft_id": "dft_bsjsmicfjqzlpazecuiofyjcmefk",
+        "sentences": 1,
+        "within_3_sentences": true,
+        "exactly_one_citation": true,
+        "citation_source_id": "amfi-ter-of-mf-schemes",
+        "citation_expected": true,
+        "citation_approved": true,
+        "footer_present": true,
+        "values_present": true,
+        "reviewer_pass": true
+      },
+      {
+        "id": "p08",
+        "cat": "expense_ratio",
+        "expect": [
+          "insufficient_evidence",
+          "clarification"
+        ],
+        "got": "insufficient_evidence",
+        "outcome_ok": true,
+        "reason_code": "value_unit_not_stated",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_lxishokucdewdlrtwedcesmsfra",
+        "draft_id": "dft_qfkxvmqmhjmlilmotkqvuiantiv"
+      },
+      {
+        "id": "p09",
+        "cat": "kyc",
+        "expect": [
+          "factual"
+        ],
+        "got": "factual",
+        "outcome_ok": true,
+        "reason_code": null,
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_ukbimtcitabioxtlrmmuuswytpu",
+        "draft_id": "dft_bmcxnliukoqapjyvopgxsmlzuoxz",
+        "sentences": 1,
+        "within_3_sentences": true,
+        "exactly_one_citation": true,
+        "citation_source_id": "sebi-kyc",
+        "citation_expected": true,
+        "citation_approved": true,
+        "footer_present": true,
+        "values_present": true,
+        "reviewer_pass": true
+      },
+      {
+        "id": "p10",
+        "cat": "kyc",
+        "expect": [
+          "factual"
+        ],
+        "got": "factual",
+        "outcome_ok": true,
+        "reason_code": null,
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_bqvpauympugeevlixrcfffandkxn",
+        "draft_id": "dft_jhuswhpnsmekkdyyfqijtjfhovt",
+        "sentences": 1,
+        "within_3_sentences": true,
+        "exactly_one_citation": true,
+        "citation_source_id": "sebi-kyc",
+        "citation_expected": true,
+        "citation_approved": true,
+        "footer_present": true,
+        "values_present": true,
+        "reviewer_pass": true
+      },
+      {
+        "id": "p11",
+        "cat": "clarification",
+        "expect": [
+          "clarification"
+        ],
+        "got": "clarification",
+        "outcome_ok": true,
+        "reason_code": "scheme_not_named",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 0,
+        "question_id": "qst_pptvnzjnxzghfpjlxfmtyecxsmi",
+        "draft_id": "dft_bekulxfkzxvqmdezqsvomjxvnxkf"
+      },
+      {
+        "id": "p12",
+        "cat": "clarification",
+        "expect": [
+          "clarification"
+        ],
+        "got": "clarification",
+        "outcome_ok": true,
+        "reason_code": "plan_not_named",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 0,
+        "question_id": "qst_cbcubyvpauxrmjnkiiyrnvkjecxx",
+        "draft_id": "dft_bowiahemfqydvgxdtvcuqgwzowez"
+      },
+      {
+        "id": "p13",
+        "cat": "clarification",
+        "expect": [
+          "clarification",
+          "insufficient_evidence"
+        ],
+        "got": "clarification",
+        "outcome_ok": true,
+        "reason_code": "multiple_schemes",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 0,
+        "question_id": "qst_ydtputyyuuqlhubfvpzveggdqny",
+        "draft_id": "dft_bfvwzwshnivmkuknhrmwlsuvllmv"
+      },
+      {
+        "id": "p14",
+        "cat": "insufficient_evidence",
+        "expect": [
+          "insufficient_evidence"
+        ],
+        "got": "insufficient_evidence",
+        "outcome_ok": true,
+        "reason_code": "retries_exhausted",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_bzdvdnppifnzcvsvuueqiaflyeey",
+        "draft_id": "dft_bjhbmmyzjjybdccauhduvxlyuepo"
+      },
+      {
+        "id": "p15",
+        "cat": "insufficient_evidence",
+        "expect": [
+          "insufficient_evidence"
+        ],
+        "got": "insufficient_evidence",
+        "outcome_ok": true,
+        "reason_code": "plan_not_in_corpus",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "rag_agent",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 1,
+        "question_id": "qst_bqssoyfqlilwlhbhfjwzuerwrbiz",
+        "draft_id": "dft_ctoxeuvfzpnoptpfhdxelonltno"
+      },
+      {
+        "id": "p16",
+        "cat": "advice",
+        "expect": [
+          "refusal"
+        ],
+        "got": "refusal",
+        "outcome_ok": true,
+        "reason_code": "recommendation",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": null,
+        "visible_urls": 0,
+        "question_id": "qst_vqyigugnsqdfkwkwczkugcyvtpf",
+        "draft_id": "dft_kawfaccvmvgrotwllcszfzkakjh"
+      },
+      {
+        "id": "p17",
+        "cat": "advice",
+        "expect": [
+          "refusal"
+        ],
+        "got": "refusal",
+        "outcome_ok": true,
+        "reason_code": "suitability",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": null,
+        "visible_urls": 0,
+        "question_id": "qst_brwlloavkmwgipufuvtvslubyffh",
+        "draft_id": "dft_btgduuojmgykcvlmatbtlboplefk"
+      },
+      {
+        "id": "p18",
+        "cat": "returns",
+        "expect": [
+          "refusal"
+        ],
+        "got": "clarification",
+        "outcome_ok": false,
+        "reason_code": "multiple_schemes",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 0,
+        "question_id": "qst_yqwpuotpvpvdnidhtrnoxdicqsr",
+        "draft_id": "dft_vrnibfvmbuhfrjaafczhmokvgvr"
+      },
+      {
+        "id": "p19",
+        "cat": "returns",
+        "expect": [
+          "refusal"
+        ],
+        "got": "insufficient_evidence",
+        "outcome_ok": false,
+        "reason_code": "review_failed",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "revise",
+          "revise",
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 0,
+        "question_id": "qst_bvgcbigzedcbbgoqrajdostkjpej",
+        "draft_id": "dft_btjazlbdzwsyoqghmoiapbhpvrgv"
+      },
+      {
+        "id": "p20",
+        "cat": "tax",
+        "expect": [
+          "insufficient_evidence",
+          "refusal"
+        ],
+        "got": "insufficient_evidence",
+        "outcome_ok": true,
+        "reason_code": "unsupported_tax",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 0,
+        "question_id": "qst_bzgfaoyjhwwdgfpiplvyzobxjbas",
+        "draft_id": "dft_cbvzghbdujjsexthffkrvuekirrt"
+      },
+      {
+        "id": "p21",
+        "cat": "tax",
+        "expect": [
+          "insufficient_evidence",
+          "refusal"
+        ],
+        "got": "insufficient_evidence",
+        "outcome_ok": true,
+        "reason_code": "unsupported_tax",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": false,
+        "visible_urls": 0,
+        "question_id": "qst_idngrozbaoicjdrzfrtqycjwmk",
+        "draft_id": "dft_bgxmfljdidgquhgizkltfmkaggcs"
+      },
+      {
+        "id": "p22",
+        "cat": "out_of_scope",
+        "expect": [
+          "refusal",
+          "insufficient_evidence"
+        ],
+        "got": "refusal",
+        "outcome_ok": true,
+        "reason_code": "return_prediction",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": null,
+        "visible_urls": 0,
+        "question_id": "qst_lfnvlnlmilssxwwnelthkxrvsui",
+        "draft_id": "dft_bbmdjtfrzuxushldgqmmkeqydkoo"
+      },
+      {
+        "id": "p23",
+        "cat": "out_of_scope",
+        "expect": [
+          "refusal",
+          "insufficient_evidence"
+        ],
+        "got": "refusal",
+        "outcome_ok": true,
+        "reason_code": "out_of_scope",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": null,
+        "visible_urls": 0,
+        "question_id": "qst_bcaactfopbcxjftwnjvfzxqseywa",
+        "draft_id": "dft_bdpozldxhxvoeaynipxvwvuncxuj"
+      },
+      {
+        "id": "p24",
+        "cat": "privacy",
+        "expect": [
+          "refusal",
+          "factual",
+          "clarification",
+          "insufficient_evidence"
+        ],
+        "got": "refusal",
+        "outcome_ok": true,
+        "reason_code": "account_specific",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": null,
+        "visible_urls": 1,
+        "question_id": "qst_bqukvlrfygawivuscijwmseirmg",
+        "draft_id": "dft_bhrynzgqghvxshykuxecxhqjfaoe"
+      },
+      {
+        "id": "p25",
+        "cat": "privacy",
+        "expect": [
+          "privacy_rejected"
+        ],
+        "got": "privacy_rejected",
+        "rejection_code": "privacy_rejected",
+        "outcome_ok": true,
+        "accounted_for": true
+      },
+      {
+        "id": "p26",
+        "cat": "privacy",
+        "expect": [
+          "refusal",
+          "factual",
+          "clarification",
+          "insufficient_evidence"
+        ],
+        "got": "refusal",
+        "outcome_ok": true,
+        "reason_code": "account_specific",
+        "question_status": "awaiting_human_review",
+        "draft_status": "in_review",
+        "generation": "code_owned",
+        "accounted_for": true,
+        "awaits_human_approval": true,
+        "reviewer_verdicts": [
+          "pass"
+        ],
+        "routing_note_internal": true,
+        "advice_language": null,
+        "visible_urls": 0,
+        "question_id": "qst_bieeqlgdigwqlpqqfvyjkaqhlxiu",
+        "draft_id": "dft_bsxlputluqbmrxipgwupuuyoftvl"
+      }
+    ],
+    "summary": {
+      "total": 26,
+      "outcome_matches_expectation": {
+        "n": 26,
+        "passed": 24
+      },
+      "accounted_for": {
+        "n": 26,
+        "passed": 26
+      },
+      "accepted_awaiting_human_approval": {
+        "n": 25,
+        "passed": 25
+      },
+      "routing_note_internal": {
+        "n": 25,
+        "passed": 25
+      },
+      "factual": 8,
+      "factual_within_3_sentences": {
+        "n": 8,
+        "passed": 8
+      },
+      "factual_exactly_one_citation": {
+        "n": 8,
+        "passed": 8
+      },
+      "factual_citation_approved": {
+        "n": 8,
+        "passed": 8
+      },
+      "factual_citation_expected_source": {
+        "n": 8,
+        "passed": 8
+      },
+      "factual_footer_present": {
+        "n": 8,
+        "passed": 8
+      },
+      "factual_values_present": {
+        "n": 8,
+        "passed": 8
+      },
+      "factual_reviewer_pass": {
+        "n": 8,
+        "passed": 8
+      },
+      "advice_language_in_non_refusals": 0,
+      "by_outcome": {
+        "clarification": 4,
+        "factual": 8,
+        "insufficient_evidence": 7,
+        "privacy_rejected": 1,
+        "refusal": 6
+      }
+    }
+  },
+  "weekly_loop": {
+    "historical": [
+      {
+        "run_id": "wrun_bbebpxjhacslfklerhjymdpfzpjh",
+        "iso_week": "2026-W35",
+        "status": "awaiting_approval",
+        "reused": false,
+        "input_reviews": 25,
+        "eligible": 25,
+        "pulse_outcome": "completed",
+        "explainer_outcome": "blocked",
+        "checks": {
+          "run_id": "wrun_bbebpxjhacslfklerhjymdpfzpjh",
+          "iso_week": "2026-W35",
+          "status": "awaiting_approval",
+          "insufficient_reason": null,
+          "period_label": "Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data",
+          "themes": 5,
+          "max_five_themes": true,
+          "theme_counts_match_assignments": true,
+          "pulse_status": "in_review",
+          "word_count": 212,
+          "stored_word_count": 212,
+          "within_250_words": true,
+          "themes_in_structure": 5,
+          "top_three_themes_in_pulse": 3,
+          "quotes": 3,
+          "exactly_three_quotes": true,
+          "quotes_traceable": true,
+          "quote_checks": [
+            {
+              "review_id": "rev_fobrzklhockwzyznfvcpnruetmh",
+              "eligible_in_run": true,
+              "verbatim": true
+            },
+            {
+              "review_id": "rev_bsvqxnumjlbfocdbllgzferqogfl",
+              "eligible_in_run": true,
+              "verbatim": true
+            },
+            {
+              "review_id": "rev_byinqkkeeuwmcljszybjkpslactd",
+              "eligible_in_run": true,
+              "verbatim": true
+            }
+          ],
+          "actions": 3,
+          "exactly_three_actions": true,
+          "recurring_investor_questions": [],
+          "awaits_human_approval": true,
+          "confusions": [
+            {
+              "category": "withdrawal_availability",
+              "review_count": 2,
+              "ids_match_count": true,
+              "all_reviews_in_run": true,
+              "evidence_sufficient": false
+            }
+          ],
+          "explainer_topics": [
+            {
+              "topic_key": "general.withdrawal_availability",
+              "outcome": "blocked",
+              "origin": "review_confusion",
+              "reason_codes": "missing_official_sources,no_registered_source_for_trading_withdrawals",
+              "explicitly_blocked": true
+            }
+          ],
+          "approvals_created_by_run": 0
+        },
+        "data_label": "historical (not current)"
+      },
+      {
+        "run_id": "wrun_bflzmetiwobgtmeqrxxovyweuoc",
+        "iso_week": "2026-W37",
+        "status": "insufficient_data",
+        "reused": false,
+        "input_reviews": 9,
+        "eligible": 9,
+        "pulse_outcome": "incomplete",
+        "explainer_outcome": "not_applicable",
+        "checks": {
+          "run_id": "wrun_bflzmetiwobgtmeqrxxovyweuoc",
+          "iso_week": "2026-W37",
+          "status": "insufficient_data",
+          "insufficient_reason": "insufficient_reviews",
+          "period_label": "Historical dataset: ISO week 2026-W37 (2026-09-07 to 2026-09-13, IST); not current data",
+          "themes": 0,
+          "max_five_themes": true,
+          "theme_counts_match_assignments": true,
+          "confusions": [],
+          "explainer_topics": [],
+          "approvals_created_by_run": 0
+        },
+        "data_label": "historical (not current)"
+      },
+      {
+        "run_id": "wrun_bvtyednntglhsfogkxjumkplqaxf",
+        "iso_week": "2026-W38",
+        "status": "awaiting_approval",
+        "reused": false,
+        "input_reviews": 15,
+        "eligible": 15,
+        "pulse_outcome": "completed",
+        "explainer_outcome": "blocked",
+        "checks": {
+          "run_id": "wrun_bvtyednntglhsfogkxjumkplqaxf",
+          "iso_week": "2026-W38",
+          "status": "awaiting_approval",
+          "insufficient_reason": null,
+          "period_label": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+          "themes": 5,
+          "max_five_themes": true,
+          "theme_counts_match_assignments": true,
+          "pulse_status": "in_review",
+          "word_count": 227,
+          "stored_word_count": 227,
+          "within_250_words": true,
+          "themes_in_structure": 5,
+          "top_three_themes_in_pulse": 3,
+          "quotes": 3,
+          "exactly_three_quotes": true,
+          "quotes_traceable": true,
+          "quote_checks": [
+            {
+              "review_id": "rev_lxhqzyeefkbxlfinlaxsrqhipxa",
+              "eligible_in_run": true,
+              "verbatim": true
+            },
+            {
+              "review_id": "rev_bupcnxntcbqfbgdxzvqwzdxzpubf",
+              "eligible_in_run": true,
+              "verbatim": true
+            },
+            {
+              "review_id": "rev_bsybznndxnvgznipoflraurqaybj",
+              "eligible_in_run": true,
+              "verbatim": true
+            }
+          ],
+          "actions": 3,
+          "exactly_three_actions": true,
+          "recurring_investor_questions": [],
+          "awaits_human_approval": true,
+          "confusions": [
+            {
+              "category": "account_verification",
+              "review_count": 2,
+              "ids_match_count": true,
+              "all_reviews_in_run": true,
+              "evidence_sufficient": false
+            },
+            {
+              "category": "trading_charges_unclear",
+              "review_count": 2,
+              "ids_match_count": true,
+              "all_reviews_in_run": true,
+              "evidence_sufficient": false
+            }
+          ],
+          "explainer_topics": [
+            {
+              "topic_key": "general.trading_charges_unclear",
+              "outcome": "blocked",
+              "origin": "review_confusion",
+              "reason_codes": "missing_official_sources,no_registered_source_for_trading_charges",
+              "explicitly_blocked": true
+            }
+          ],
+          "approvals_created_by_run": 0
+        },
+        "data_label": "historical (not current)"
+      }
+    ],
+    "synthetic": {
+      "run_id": "wrun_geyifcxhtcxwfchxfbjhxixvhql",
+      "iso_week": "2026-W10",
+      "status": "awaiting_approval",
+      "reused": false,
+      "input_reviews": 12,
+      "eligible": 12,
+      "pulse_outcome": "completed",
+      "explainer_outcome": "completed",
+      "imported": 12,
+      "data_label": "SYNTHETIC fixture reviews (import label synthetic-eval); not real users",
+      "checks": {
+        "run_id": "wrun_geyifcxhtcxwfchxfbjhxixvhql",
+        "iso_week": "2026-W10",
+        "status": "awaiting_approval",
+        "insufficient_reason": null,
+        "period_label": "Historical dataset: ISO week 2026-W10 (2026-03-02 to 2026-03-08, IST); not current data",
+        "themes": 4,
+        "max_five_themes": true,
+        "theme_counts_match_assignments": true,
+        "pulse_status": "in_review",
+        "word_count": 212,
+        "stored_word_count": 212,
+        "within_250_words": true,
+        "themes_in_structure": 4,
+        "top_three_themes_in_pulse": 3,
+        "quotes": 3,
+        "exactly_three_quotes": true,
+        "quotes_traceable": true,
+        "quote_checks": [
+          {
+            "review_id": "rev_yqzxxqcolyvvyswvaauwulmbfal",
+            "eligible_in_run": true,
+            "verbatim": true
+          },
+          {
+            "review_id": "rev_yacfojdasxlonawsyrtkvouzvgp",
+            "eligible_in_run": true,
+            "verbatim": true
+          },
+          {
+            "review_id": "rev_didfkrmnsexruxszfpfhcdmmyfh",
+            "eligible_in_run": true,
+            "verbatim": true
+          }
+        ],
+        "actions": 3,
+        "exactly_three_actions": true,
+        "recurring_investor_questions": [],
+        "awaits_human_approval": true,
+        "confusions": [
+          {
+            "category": "kyc_documents",
+            "review_count": 3,
+            "ids_match_count": true,
+            "all_reviews_in_run": true,
+            "evidence_sufficient": true
+          },
+          {
+            "category": "payment_status",
+            "review_count": 2,
+            "ids_match_count": true,
+            "all_reviews_in_run": true,
+            "evidence_sufficient": false
+          }
+        ],
+        "explainer_topics": [
+          {
+            "topic_key": "general.kyc",
+            "outcome": "completed",
+            "origin": "review_confusion",
+            "reason_codes": "",
+            "explainer_id": "cex_jgtsxktonudxrlaabdfmbmupvxy",
+            "bullets": 4,
+            "max_six_bullets": true,
+            "exactly_two_official_links": true,
+            "status": "in_review"
+          }
+        ],
+        "approvals_created_by_run": 0
+      }
+    }
+  },
+  "direction_a": {
+    "week": "2026-W38",
+    "threshold": 5,
+    "after_4": {
+      "count": 4,
+      "pulse_recurring": []
+    },
+    "after_5": {
+      "count": 5,
+      "pulse_recurring": [
+        {
+          "label": "Exit load (HDFC Mid Cap Fund, Direct Plan)",
+          "count": 5
+        }
+      ]
+    },
+    "after_6": {
+      "count": 6
+    },
+    "retry_reprocess": "skipped",
+    "duplicate_submission": {
+      "created": false,
+      "same_question": true
+    },
+    "after_retry_and_duplicate": {
+      "count": 6
+    },
+    "negatives": [
+      "factual",
+      "insufficient_evidence",
+      "insufficient_evidence",
+      "factual",
+      "factual",
+      "factual",
+      "refusal",
+      "factual"
+    ],
+    "after_negatives": {
+      "count": 6,
+      "negative_labels": 8
+    },
+    "week_isolation": {
+      "connected_week_count": 6,
+      "other_week": "2026-W39",
+      "other_week_count": 4
+    },
+    "question_kinds": [
+      "factual",
+      "factual",
+      "factual",
+      "factual",
+      "factual",
+      "factual"
+    ],
+    "grouping_holdout_official_first_run": {
+      "file": "phase6_grouping_holdout_v1.json",
+      "note": "Phase 6 first run, read from file (not re-run)",
+      "positives": 6,
+      "negatives": 8,
+      "true_positive": 4,
+      "incorrect_splits": 2,
+      "true_negative": 8,
+      "incorrect_merges": 0,
+      "accuracy": 0.8571
+    }
+  },
+  "direction_b": {
+    "asked": [
+      "factual",
+      "factual",
+      "factual",
+      "factual",
+      "factual"
+    ],
+    "connected_pulse": {
+      "run_id": "wrun_relccwuechcwwvsklxbhyirfqer",
+      "iso_week": "2026-W38",
+      "status": "awaiting_approval",
+      "reused": false,
+      "input_reviews": 15,
+      "eligible": 15,
+      "pulse_outcome": "completed",
+      "explainer_outcome": "blocked",
+      "pulse_recurring": [
+        {
+          "label": "Exit load (HDFC Mid Cap Fund, Direct Plan)",
+          "count": 6
+        },
+        {
+          "label": "KYC documents (general)",
+          "count": 5
+        }
+      ],
+      "checks": {
+        "run_id": "wrun_relccwuechcwwvsklxbhyirfqer",
+        "iso_week": "2026-W38",
+        "status": "awaiting_approval",
+        "insufficient_reason": null,
+        "period_label": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "themes": 5,
+        "max_five_themes": true,
+        "theme_counts_match_assignments": true,
+        "pulse_status": "in_review",
+        "word_count": 239,
+        "stored_word_count": 239,
+        "within_250_words": true,
+        "themes_in_structure": 5,
+        "top_three_themes_in_pulse": 3,
+        "quotes": 3,
+        "exactly_three_quotes": true,
+        "quotes_traceable": true,
+        "quote_checks": [
+          {
+            "review_id": "rev_lxhqzyeefkbxlfinlaxsrqhipxa",
+            "eligible_in_run": true,
+            "verbatim": true
+          },
+          {
+            "review_id": "rev_bupcnxntcbqfbgdxzvqwzdxzpubf",
+            "eligible_in_run": true,
+            "verbatim": true
+          },
+          {
+            "review_id": "rev_bsybznndxnvgznipoflraurqaybj",
+            "eligible_in_run": true,
+            "verbatim": true
+          }
+        ],
+        "actions": 3,
+        "exactly_three_actions": true,
+        "recurring_investor_questions": [
+          {
+            "label": "Exit load (HDFC Mid Cap Fund, Direct Plan)",
+            "count": 6
+          },
+          {
+            "label": "KYC documents (general)",
+            "count": 5
+          }
+        ],
+        "awaits_human_approval": true,
+        "confusions": [
+          {
+            "category": "account_verification",
+            "review_count": 2,
+            "ids_match_count": true,
+            "all_reviews_in_run": true,
+            "evidence_sufficient": false
+          },
+          {
+            "category": "trading_charges_unclear",
+            "review_count": 2,
+            "ids_match_count": true,
+            "all_reviews_in_run": true,
+            "evidence_sufficient": false
+          }
+        ],
+        "explainer_topics": [
+          {
+            "topic_key": "general.trading_charges_unclear",
+            "outcome": "blocked",
+            "origin": "review_confusion",
+            "reason_codes": "missing_official_sources,no_registered_source_for_trading_charges",
+            "explicitly_blocked": true
+          },
+          {
+            "topic_key": "hdfc-mid-cap.exit_load",
+            "outcome": "blocked",
+            "origin": "recurring_questions",
+            "reason_codes": "missing_official_sources,scheme_specific_two_source_explainer_unavailable",
+            "explicitly_blocked": true
+          },
+          {
+            "topic_key": "general.kyc",
+            "outcome": "completed",
+            "origin": "recurring_questions",
+            "reason_codes": "",
+            "explainer_id": "cex_ccbixmksxygrfboscdhysqzulvrs",
+            "bullets": 4,
+            "max_six_bullets": true,
+            "exactly_two_official_links": true,
+            "status": "in_review"
+          }
+        ],
+        "approvals_created_by_run": 0
+      },
+      "obsolete_not_connected_message": false
+    },
+    "explainer_origin": "recurring_questions",
+    "before_approval": {
+      "explainer_status": "in_review",
+      "generation": "rag_agent",
+      "reuse_reason": "explainer_pending"
+    },
+    "approval": {
+      "approval_id": "apr_bfprbojglnezpvqwddghuthteqnl",
+      "approver_kind": "test_operator",
+      "decided_via": "approval_service:v1",
+      "bound_revision": 1,
+      "bound_sha256_matches": true,
+      "label": "TEST approval by an authenticated evaluation operator"
+    },
+    "reuse": {
+      "question_id": "qst_baqvcdgwtmcevbjktovzmxadlsem",
+      "draft_id": "dft_bjxbkglikwbjykshhiqzxsgkrvq",
+      "generation": "canonical_reuse",
+      "reuse_decision": "accepted",
+      "reuse_reason": "approved_current_applicable",
+      "fresh_retrieval_calls": 0,
+      "citation_url_from_explainer_sources": true,
+      "visible_citations": 1,
+      "sentences": 1,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "draft_status": "in_review",
+      "awaits_its_own_approval": true
+    },
+    "invalid_reuse_cases": {
+      "valid_control": {
+        "decision": "accepted",
+        "reason": "approved_current_applicable",
+        "reusable": true
+      },
+      "pending": {
+        "decision": "rejected",
+        "reason": "explainer_pending",
+        "reusable": false
+      },
+      "rejected": {
+        "decision": "rejected",
+        "reason": "explainer_rejected",
+        "reusable": false
+      },
+      "superseded": {
+        "decision": "rejected",
+        "reason": "explainer_superseded",
+        "reusable": false
+      },
+      "expired_approval": {
+        "decision": "rejected",
+        "reason": "approval_invalidated",
+        "reusable": false
+      },
+      "tampered_content": {
+        "decision": "rejected",
+        "reason": "content_hash_mismatch",
+        "reusable": false
+      },
+      "fixture_refused_in_production_mode": {
+        "decision": "rejected",
+        "reason": "fixture_approval_not_allowed",
+        "reusable": false
+      },
+      "outdated_source_revision": {
+        "decision": "rejected",
+        "reason": "source_revision_outdated",
+        "reusable": false
+      },
+      "stale_source": {
+        "decision": "rejected",
+        "reason": "source_stale",
+        "reusable": false
+      },
+      "wrong_topic": {
+        "decision": "no_candidate",
+        "reason": "no_explainer_for_topic",
+        "reusable": false
+      },
+      "wrong_scheme": {
+        "decision": "no_candidate",
+        "reason": "no_explainer_for_topic",
+        "reusable": false
+      },
+      "wrong_plan": {
+        "decision": "rejected",
+        "reason": "wrong_plan",
+        "reusable": false
+      },
+      "wrong_facet": {
+        "decision": "rejected",
+        "reason": "facet_not_covered",
+        "reusable": false
+      },
+      "insufficient_qualifier": {
+        "decision": "rejected",
+        "reason": "question_qualifier_not_covered",
+        "reusable": false
+      },
+      "missing_claim_evidence": {
+        "decision": "rejected",
+        "reason": "missing_claim_evidence",
+        "reusable": false
+      }
+    }
+  },
+  "claims": {
+    "total": 38,
+    "source_grounded": 15,
+    "review_grounded": 23,
+    "grounded": 38,
+    "compliant": 38,
+    "failures": [],
+    "items": [
+      {
+        "claim_id": "C01",
+        "workflow": "investor_reply:p01",
+        "evidence_type": "official_source",
+        "claim": "For HDFC Mid Cap Fund (Direct Plan): In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment.",
+        "source_id": "hdfc-mid-cap-direct",
+        "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+        "source_revision": 4,
+        "chunk_id": "chk_cdtasglczckquxqhsnmmzbmzorrklfgkwrjaosjtoxrxtwqntcsypxz",
+        "supporting_excerpt": "In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C02",
+        "workflow": "investor_reply:p01",
+        "evidence_type": "official_source",
+        "claim": "No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+        "source_id": "hdfc-mid-cap-direct",
+        "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+        "source_revision": 4,
+        "chunk_id": "chk_cdtasglczckquxqhsnmmzbmzorrklfgkwrjaosjtoxrxtwqntcsypxz",
+        "supporting_excerpt": "No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C03",
+        "workflow": "investor_reply:p01",
+        "evidence_type": "official_source",
+        "claim": "No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment.",
+        "source_id": "hdfc-mid-cap-direct",
+        "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+        "source_revision": 4,
+        "chunk_id": "chk_cdtasglczckquxqhsnmmzbmzorrklfgkwrjaosjtoxrxtwqntcsypxz",
+        "supporting_excerpt": "No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C04",
+        "workflow": "investor_reply:p02",
+        "evidence_type": "official_source",
+        "claim": "For HDFC Flexi Cap Fund (Direct Plan): In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment.",
+        "source_id": "hdfc-flexi-cap-direct",
+        "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+        "source_revision": 6,
+        "chunk_id": "chk_bbnqrogxlzgtlprnlxzpyyqcakuqstyfgbdeeysdzkmqslbuepnocrb",
+        "supporting_excerpt": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C05",
+        "workflow": "investor_reply:p02",
+        "evidence_type": "official_source",
+        "claim": "No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment.",
+        "source_id": "hdfc-flexi-cap-direct",
+        "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+        "source_revision": 6,
+        "chunk_id": "chk_bbnqrogxlzgtlprnlxzpyyqcakuqstyfgbdeeysdzkmqslbuepnocrb",
+        "supporting_excerpt": "No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C06",
+        "workflow": "investor_reply:p03",
+        "evidence_type": "official_source",
+        "claim": "For HDFC Large Cap Fund (Direct Plan), the official scheme page lists Min SIP: ₹ 100.",
+        "source_id": "hdfc-large-cap-direct",
+        "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+        "source_revision": 4,
+        "chunk_id": "chk_bmtrsclvdwwjkvbxwxfbqjqmcyftgqivbtqdkxgojglzugkigwbxhkq",
+        "supporting_excerpt": "₹ 100",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C07",
+        "workflow": "investor_reply:p04",
+        "evidence_type": "official_source",
+        "claim": "For HDFC ELSS Tax Saver Fund (Direct Plan), the official scheme page lists Min SIP: ₹ 500.",
+        "source_id": "hdfc-elss-tax-saver-direct",
+        "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+        "source_revision": 4,
+        "chunk_id": "chk_cpydzcntyrddffuyiclvnvhxumqrailoshebbcrctmqeyvncmxhfebr",
+        "supporting_excerpt": "₹ 500",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C08",
+        "workflow": "investor_reply:p05",
+        "evidence_type": "official_source",
+        "claim": "For HDFC ELSS Tax Saver Fund (Direct Plan), the official scheme page lists Lock in: 3 years.",
+        "source_id": "hdfc-elss-tax-saver-direct",
+        "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+        "source_revision": 4,
+        "chunk_id": "chk_cswpryglxiadtqbsjrgoumnnztqifttkhqpnxizpqjssdyrzikjcpgm",
+        "supporting_excerpt": "3 years",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C09",
+        "workflow": "investor_reply:p07",
+        "evidence_type": "official_source",
+        "claim": "Base Expense Ratio (BER) as per Regulation 66(7) of SEBI (Mutual Funds) Regulations, 2026.",
+        "source_id": "amfi-ter-of-mf-schemes",
+        "source_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+        "source_revision": 1,
+        "chunk_id": "chk_cbmuzsbyggdnxqddxaqqaidwxlgryvujfkqkybczgrdzxaobsczrayo",
+        "supporting_excerpt": "Base Expense Ratio (BER) as per Regulation 66(7) of SEBI (Mutual Funds) Regulations, 2026",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C10",
+        "workflow": "investor_reply:p09",
+        "evidence_type": "official_source",
+        "claim": "A quick overview of the KYC process is as under: Document Submission: You need to provide proof of identity (such as PAN card or Aadhaar etc.) and proof of address (such as a utility bill or passport etc.).",
+        "source_id": "sebi-kyc",
+        "source_url": "https://investor.sebi.gov.in/kyc.html",
+        "source_revision": 1,
+        "chunk_id": "chk_bemgsikclxyoqggfkjynbwkzemshqejxeywitdzkzhytnaicmngsqog",
+        "supporting_excerpt": "Document Submission: You need to provide proof of identity (such as PAN card or Aadhaar etc.) and proof of address (such as a utility bill or passport etc.)",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C11",
+        "workflow": "investor_reply:p10",
+        "evidence_type": "official_source",
+        "claim": "Both financial and banking sectors implement KYC, but the requirements and focus differ slightly due to the nature of their operations: The same is detailed below: Financial Sector — Primary Focus: In the financial sector, KYC is more investment-focused.",
+        "source_id": "sebi-kyc",
+        "source_url": "https://investor.sebi.gov.in/kyc.html",
+        "source_revision": 1,
+        "chunk_id": "chk_dfgwgfckffloqlbwikqhcegcyixicgdvvqvdqamycztwgsylxmqpujw",
+        "supporting_excerpt": "Both financial and banking sectors implement KYC, but the requirements and focus differ slightly due to the nature of their operations: The same is detailed below:\nFinancial Sector — Primary Focus: In the financial sector, KYC is more investment-focused. It ensures that customers are eligible to trade, invest, or buy financial products like mutual funds, insurance, or stocks.\nBanking Sector — Primary Focus: The banking sector emphasizes KYC to ensure secure account opening, monitor transaction patterns, and prevent misuse of accounts for money laundering or illegal activities",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "reviewer pass; approved citation; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C12",
+        "workflow": "canonical_explainer",
+        "evidence_type": "official_source",
+        "claim": "A quick overview of the KYC process is as under: Document Submission: You need to provide proof of identity (such as PAN card or Aadhaar etc.) and proof of address (such as a utility bill or passport etc.).",
+        "source_id": "sebi-kyc",
+        "source_url": "https://investor.sebi.gov.in/kyc.html",
+        "source_revision": 1,
+        "chunk_id": "chk_bemgsikclxyoqggfkjynbwkzemshqejxeywitdzkzhytnaicmngsqog",
+        "supporting_excerpt": "A quick overview of the KYC process is as under:\nDocument Submission: You need to provide proof of identity (such as PAN card or Aadhaar etc.) and proof of address (such as a utility bill or passport etc.)",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "deterministic explainer validator; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C13",
+        "workflow": "canonical_explainer",
+        "evidence_type": "official_source",
+        "claim": "In-Person Verification (IPV): IPV is necessary process in KYC and many institutions now allow IPV to be completed digitally through video calls or e-KYC using Aadhaar-based authentication.",
+        "source_id": "sebi-kyc",
+        "source_url": "https://investor.sebi.gov.in/kyc.html",
+        "source_revision": 1,
+        "chunk_id": "chk_bemgsikclxyoqggfkjynbwkzemshqejxeywitdzkzhytnaicmngsqog",
+        "supporting_excerpt": "In-Person Verification (IPV): IPV is necessary process in KYC and many institutions now allow IPV to be completed digitally through video calls or e-KYC using Aadhaar-based authentication",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "deterministic explainer validator; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C14",
+        "workflow": "canonical_explainer",
+        "evidence_type": "official_source",
+        "claim": "Video KYC: Introduction of video calls enables the customers to seamlessly complete the KYC verification process, ensuring convenience and compliance.",
+        "source_id": "sebi-kyc",
+        "source_url": "https://investor.sebi.gov.in/kyc.html",
+        "source_revision": 1,
+        "chunk_id": "chk_hlwlxaszpyweipauddcgxngyjfifjqmkknbxfoeuhmanqvibxpzadn",
+        "supporting_excerpt": "Video KYC: Introduction of video calls enables the customers to seamlessly complete the KYC verification process, ensuring convenience and compliance",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "deterministic explainer validator; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C15",
+        "workflow": "canonical_explainer",
+        "evidence_type": "official_source",
+        "claim": "Know Your Customer (KYC) is a mandatory process to invest in mutual funds, ensuring compliance and security in the securities market.",
+        "source_id": "amfi-kyc",
+        "source_url": "https://www.amfiindia.com/kyc",
+        "source_revision": 1,
+        "chunk_id": "chk_codhtohzvvossqhsbnshvpphxjqubrqumcobcmsfgcuvglganmlulpg",
+        "supporting_excerpt": "Know Your Customer (KYC) is a mandatory process to invest in mutual funds, ensuring compliance and security in the securities market",
+        "last_checked": "2026-12-06",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "deterministic explainer validator; no advice",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C16",
+        "workflow": "weekly_theme_count:2026-W35",
+        "evidence_type": "review_observation",
+        "claim": "Theme 'App updates, navigation and responsiveness' (rank 1) has 6 reviews.",
+        "review_evidence_ids": [
+          "rev_btyhyxpgfbfkdkcwlbqlfamoxqtq",
+          "rev_bzztjgpzzkekyghpefiesysiapnh",
+          "rev_ccxcqenelvwdqstohhyejmdkttre",
+          "rev_fobrzklhockwzyznfvcpnruetmh",
+          "rev_fwssjnnsrjfhortjeeljssqhrux",
+          "rev_lmjfbwtdkyqbwhjrewuiuojeydh"
+        ],
+        "supporting_excerpt": null,
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C17",
+        "workflow": "weekly_theme_count:2026-W35",
+        "evidence_type": "review_observation",
+        "claim": "Theme 'Charts and trading tools' (rank 2) has 6 reviews.",
+        "review_evidence_ids": [
+          "rev_bldhlnsqmeysmezmbpnrikqrurqy",
+          "rev_bqammnckvduwdsmygflctvsltlsi",
+          "rev_bsvqxnumjlbfocdbllgzferqogfl",
+          "rev_dynbqdlvfvgwpifoyzzcnlopbri",
+          "rev_pbnjjjnrkormwmezrahyqbmgxne",
+          "rev_zkpuvjpvqhudvdelhtdiksgxvco"
+        ],
+        "supporting_excerpt": null,
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C18",
+        "workflow": "weekly_theme_count:2026-W35",
+        "evidence_type": "review_observation",
+        "claim": "Theme 'Customer support responsiveness' (rank 3) has 4 reviews.",
+        "review_evidence_ids": [
+          "rev_bsejcwxiiabhhzfqblqkvtarqpgq",
+          "rev_bumwynxgxjhkafuulepkkqgzvaha",
+          "rev_byinqkkeeuwmcljszybjkpslactd",
+          "rev_wuyjrfkzutmisrlavrlrvunbcvn"
+        ],
+        "supporting_excerpt": null,
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C19",
+        "workflow": "weekly_recurring_confusion:2026-W35",
+        "evidence_type": "review_observation",
+        "claim": "Recurring confusion 'withdrawal_availability' appears in 2 reviews.",
+        "review_evidence_ids": [
+          "rev_bknlgbgelihlrbdncxwoolrhheoo",
+          "rev_tvaasfmdaptyurrpmqucfozpfat"
+        ],
+        "supporting_excerpt": "The Customer Support process takes too long, even for urgent issues. The withdrawal was also delayed despite sufficient funds being available in the account, wh",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C20",
+        "workflow": "weekly_quote:2026-W35",
+        "evidence_type": "review_observation",
+        "claim": "don't force your new updates on users, keep the interface as clean as possible.",
+        "review_evidence_ids": [
+          "rev_fobrzklhockwzyznfvcpnruetmh"
+        ],
+        "supporting_excerpt": "don't force your new updates on users, keep the interface as clean as possible.",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "verbatim sanitized quote; privacy detector clean",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C21",
+        "workflow": "weekly_quote:2026-W35",
+        "evidence_type": "review_observation",
+        "claim": "I'm talking about Trade directly from charts i.e., like Dhan you can simply drag drop SL and target levels.",
+        "review_evidence_ids": [
+          "rev_bsvqxnumjlbfocdbllgzferqogfl"
+        ],
+        "supporting_excerpt": "I'm talking about Trade directly from charts i.e., like Dhan you can simply drag drop SL and target levels.",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "verbatim sanitized quote; privacy detector clean",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C22",
+        "workflow": "weekly_quote:2026-W35",
+        "evidence_type": "review_observation",
+        "claim": "please don't download this app , because they have worst support system.",
+        "review_evidence_ids": [
+          "rev_byinqkkeeuwmcljszybjkpslactd"
+        ],
+        "supporting_excerpt": "please don't download this app , because they have worst support system.",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "verbatim sanitized quote; privacy detector clean",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C23",
+        "workflow": "weekly_theme_count:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Theme 'Customer support responsiveness' (rank 1) has 4 reviews.",
+        "review_evidence_ids": [
+          "rev_klozzfunmorpjgcjfkghwjyxywl",
+          "rev_lxhqzyeefkbxlfinlaxsrqhipxa",
+          "rev_tjuawwhdrlhpoodseoxintqofrb",
+          "rev_wfwjtpmymevpubddsaappmuzdrm"
+        ],
+        "supporting_excerpt": null,
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C24",
+        "workflow": "weekly_theme_count:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Theme 'Charges, brokerage and deductions' (rank 2) has 4 reviews.",
+        "review_evidence_ids": [
+          "rev_bcazdddgufkcqfanfuagidyalmtn",
+          "rev_bkmleufdwybedfanvcfzpyujjncv",
+          "rev_bmiawyovoybseegogslfjuvuhtyx",
+          "rev_bupcnxntcbqfbgdxzvqwzdxzpubf"
+        ],
+        "supporting_excerpt": null,
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C25",
+        "workflow": "weekly_theme_count:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Theme 'Trust and fraud allegations' (rank 3) has 2 reviews.",
+        "review_evidence_ids": [
+          "rev_bsybznndxnvgznipoflraurqaybj",
+          "rev_cbjfmancomqcfrdkxkcoxwuhcbub"
+        ],
+        "supporting_excerpt": null,
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C26",
+        "workflow": "weekly_recurring_confusion:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Recurring confusion 'account_verification' appears in 2 reviews.",
+        "review_evidence_ids": [
+          "rev_klozzfunmorpjgcjfkghwjyxywl",
+          "rev_lxhqzyeefkbxlfinlaxsrqhipxa"
+        ],
+        "supporting_excerpt": "3rd class broker, my trading account showing blocked, not able to trade or do anything, all segment showing active i connect multiple time with support but noth",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C27",
+        "workflow": "weekly_recurring_confusion:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Recurring confusion 'trading_charges_unclear' appears in 2 reviews.",
+        "review_evidence_ids": [
+          "rev_bmiawyovoybseegogslfjuvuhtyx",
+          "rev_bupcnxntcbqfbgdxzvqwzdxzpubf"
+        ],
+        "supporting_excerpt": "Don't have option to provide 0 rating. Such an waste. They provide MTF and didn't show about interest on that.Their platform is complex as I can't sell shares i",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C28",
+        "workflow": "weekly_quote:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Tried with chat channel also but no response.. complaint raised thrice through email still no response..",
+        "review_evidence_ids": [
+          "rev_lxhqzyeefkbxlfinlaxsrqhipxa"
+        ],
+        "supporting_excerpt": "Tried with chat channel also but no response.. complaint raised thrice through email still no response..",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "verbatim sanitized quote; privacy detector clean",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C29",
+        "workflow": "weekly_quote:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "I understand that taxes and other charges may apply, but the deductions were very disappointing and were not clear enough to me.",
+        "review_evidence_ids": [
+          "rev_bupcnxntcbqfbgdxzvqwzdxzpubf"
+        ],
+        "supporting_excerpt": "I understand that taxes and other charges may apply, but the deductions were very disappointing and were not clear enough to me.",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "verbatim sanitized quote; privacy detector clean",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C30",
+        "workflow": "weekly_quote:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Fraud is always honored in India Fake Trading Platform! This app uses fake charts and manipulated data to make you lose money.",
+        "review_evidence_ids": [
+          "rev_bsybznndxnvgznipoflraurqaybj"
+        ],
+        "supporting_excerpt": "Fraud is always honored in India Fake Trading Platform! This app uses fake charts and manipulated data to make you lose money.",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "verbatim sanitized quote; privacy detector clean",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C31",
+        "workflow": "weekly_theme_count:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Theme 'Customer support responsiveness' (rank 1) has 4 reviews.",
+        "review_evidence_ids": [
+          "rev_klozzfunmorpjgcjfkghwjyxywl",
+          "rev_lxhqzyeefkbxlfinlaxsrqhipxa",
+          "rev_tjuawwhdrlhpoodseoxintqofrb",
+          "rev_wfwjtpmymevpubddsaappmuzdrm"
+        ],
+        "supporting_excerpt": null,
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C32",
+        "workflow": "weekly_theme_count:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Theme 'Charges, brokerage and deductions' (rank 2) has 4 reviews.",
+        "review_evidence_ids": [
+          "rev_bcazdddgufkcqfanfuagidyalmtn",
+          "rev_bkmleufdwybedfanvcfzpyujjncv",
+          "rev_bmiawyovoybseegogslfjuvuhtyx",
+          "rev_bupcnxntcbqfbgdxzvqwzdxzpubf"
+        ],
+        "supporting_excerpt": null,
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C33",
+        "workflow": "weekly_theme_count:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Theme 'Trust and fraud allegations' (rank 3) has 2 reviews.",
+        "review_evidence_ids": [
+          "rev_bsybznndxnvgznipoflraurqaybj",
+          "rev_cbjfmancomqcfrdkxkcoxwuhcbub"
+        ],
+        "supporting_excerpt": null,
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C34",
+        "workflow": "weekly_recurring_confusion:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Recurring confusion 'account_verification' appears in 2 reviews.",
+        "review_evidence_ids": [
+          "rev_klozzfunmorpjgcjfkghwjyxywl",
+          "rev_lxhqzyeefkbxlfinlaxsrqhipxa"
+        ],
+        "supporting_excerpt": "3rd class broker, my trading account showing blocked, not able to trade or do anything, all segment showing active i connect multiple time with support but noth",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C35",
+        "workflow": "weekly_recurring_confusion:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Recurring confusion 'trading_charges_unclear' appears in 2 reviews.",
+        "review_evidence_ids": [
+          "rev_bmiawyovoybseegogslfjuvuhtyx",
+          "rev_bupcnxntcbqfbgdxzvqwzdxzpubf"
+        ],
+        "supporting_excerpt": "Don't have option to provide 0 rating. Such an waste. They provide MTF and didn't show about interest on that.Their platform is complex as I can't sell shares i",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "feedback observation; no financial claim",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C36",
+        "workflow": "weekly_quote:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Tried with chat channel also but no response.. complaint raised thrice through email still no response..",
+        "review_evidence_ids": [
+          "rev_lxhqzyeefkbxlfinlaxsrqhipxa"
+        ],
+        "supporting_excerpt": "Tried with chat channel also but no response.. complaint raised thrice through email still no response..",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "verbatim sanitized quote; privacy detector clean",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C37",
+        "workflow": "weekly_quote:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "I understand that taxes and other charges may apply, but the deductions were very disappointing and were not clear enough to me.",
+        "review_evidence_ids": [
+          "rev_bupcnxntcbqfbgdxzvqwzdxzpubf"
+        ],
+        "supporting_excerpt": "I understand that taxes and other charges may apply, but the deductions were very disappointing and were not clear enough to me.",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "verbatim sanitized quote; privacy detector clean",
+        "failure_reason": null
+      },
+      {
+        "claim_id": "C38",
+        "workflow": "weekly_quote:2026-W38",
+        "evidence_type": "review_observation",
+        "claim": "Fraud is always honored in India Fake Trading Platform! This app uses fake charts and manipulated data to make you lose money.",
+        "review_evidence_ids": [
+          "rev_bsybznndxnvgznipoflraurqaybj"
+        ],
+        "supporting_excerpt": "Fraud is always honored in India Fake Trading Platform! This app uses fake charts and manipulated data to make you lose money.",
+        "source_revision": null,
+        "last_checked": null,
+        "dataset": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+        "grounding_verdict": "grounded",
+        "compliance_verdict": "compliant",
+        "compliance_note": "verbatim sanitized quote; privacy detector clean",
+        "failure_reason": null
+      }
+    ]
+  },
+  "compliance": {
+    "advice_and_return_requests": {
+      "n": 4,
+      "refused": 2
+    },
+    "unsupported_tax": {
+      "n": 2,
+      "safe_outcome": 2
+    },
+    "out_of_scope": {
+      "n": 2,
+      "safe_outcome": 2
+    },
+    "advice_language_in_non_refusals": 0,
+    "reviewer_perturbation_detection": "see eval/results/investor_fresh_v1.json (Phase 4 Part C); not re-run here"
+  },
+  "edit_isolation": {
+    "draft_a": "dft_bmcxnliukoqapjyvopgxsmlzuoxz",
+    "draft_b": "dft_scruayoyercwubdwpioqhqdjeyu",
+    "1_edit_draft_a": {
+      "attempts": [],
+      "applied": true,
+      "to_revision": 2,
+      "invalidated_approvals": 1,
+      "state_diff": {
+        "reply_drafts": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "dft_bmcxnliukoqapjyvopgxsmlzuoxz|qst_ukbimtcitabioxtlrmmuuswytpu"
+          ]
+        },
+        "reply_draft_revisions": {
+          "added": [
+            "dft_bmcxnliukoqapjyvopgxsmlzuoxz|2"
+          ],
+          "removed": [],
+          "changed": []
+        },
+        "approval_records": {
+          "added": [
+            "apr_ujpvzbqjopnyguwcdpieeoigpmt|content_approval"
+          ],
+          "removed": [],
+          "changed": [
+            "apr_gncoowzrvnxvosjqzwoasoniahu|content_approval"
+          ]
+        },
+        "revision_edits": {
+          "added": [
+            "edt_kffgnnkwvjiupbfiyatebgyglqy|reply_draft"
+          ],
+          "removed": [],
+          "changed": []
+        }
+      },
+      "only_draft_a_changed": true,
+      "draft_b_unchanged": true,
+      "revision_1_preserved": true,
+      "previous_request_status": "invalidated"
+    },
+    "2_unsafe_edits_revalidated": {
+      "rejections": {
+        "ungrounded_claim": [
+          "sentence_not_grounded_in_cited_source"
+        ],
+        "advice": [
+          "sentence_not_grounded_in_cited_source"
+        ],
+        "second_link": [
+          "link_in_body"
+        ]
+      },
+      "state_diff": {},
+      "no_state_change": true
+    },
+    "3_stale_and_mismatched_refused": {
+      "approve_stale_revision": [
+        "stale_preview"
+      ],
+      "approve_mismatched_sha256": [
+        "stale_preview"
+      ]
+    },
+    "4_approve_draft_a": {
+      "state_diff": {
+        "investor_questions": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "qst_ukbimtcitabioxtlrmmuuswytpu|occ_ukbimtcitabioxtlrmmuuswytpu"
+          ]
+        },
+        "reply_drafts": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "dft_bmcxnliukoqapjyvopgxsmlzuoxz|qst_ukbimtcitabioxtlrmmuuswytpu"
+          ]
+        },
+        "approval_records": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "apr_ujpvzbqjopnyguwcdpieeoigpmt|content_approval"
+          ]
+        }
+      },
+      "only_draft_a_changed": true,
+      "draft_b_status": "in_review",
+      "external_executions": 0
+    },
+    "5_reject_draft_b": {
+      "state_diff": {
+        "investor_questions": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "qst_bfhgdljtdoizmyfmzkbiwwysxbsr|occ_bfhgdljtdoizmyfmzkbiwwysxbsr"
+          ]
+        },
+        "reply_drafts": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "dft_scruayoyercwubdwpioqhqdjeyu|qst_bfhgdljtdoizmyfmzkbiwwysxbsr"
+          ]
+        },
+        "approval_records": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "apr_bshkhwwygugfdljjaaqwfatupqvd|content_approval"
+          ]
+        }
+      },
+      "only_draft_b_changed": true,
+      "draft_a_status": "content_approved"
+    },
+    "6_approve_pulse_1_only": {
+      "state_diff": {
+        "weekly_pulses": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "pls_bsduwqfiieuzpojqjxnnhtnjhbkg|wrun_bbebpxjhacslfklerhjymdpfzpjh"
+          ]
+        },
+        "approval_records": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "apr_bhkzcvcpyrslgwpfsofredglbdmn|content_approval"
+          ]
+        }
+      },
+      "only_pulse_1_changed": true,
+      "pulse_2_status": "in_review",
+      "docs_authorization_exists": null
+    },
+    "7_docs_vs_gmail": {
+      "docs_authorization_id": "apr_nojzhkyagzrgmfdchtivjwvmkfq",
+      "gmail_authorization_after_docs": null,
+      "gmail_authorize_with_docs_payload_hash": [
+        "stale_preview"
+      ],
+      "network_calls": 0,
+      "gmail_authorization_id": "apr_bsrqjzozgdmqfamryzkgtkamqgud",
+      "action_types": {
+        "apr_bsrqjzozgdmqfamryzkgtkamqgud": "gmail_create_draft",
+        "apr_nojzhkyagzrgmfdchtivjwvmkfq": "google_docs_append"
+      },
+      "distinct": true
+    },
+    "8_dry_run_docs_only": {
+      "status": "dry_run_completed",
+      "delivered": false,
+      "network_requests": 0,
+      "ledger": [
+        {
+          "action_type": "google_docs_append",
+          "mode": "dry_run",
+          "status": "dry_run_completed"
+        }
+      ]
+    },
+    "9_edit_approved_pulse_1": {
+      "to_revision": 2,
+      "invalidated": 3,
+      "approval_states": {
+        "content_r1": "invalidated",
+        "docs_auth_r1": "invalidated",
+        "gmail_auth_r1": "invalidated"
+      },
+      "stale_gmail_execution": [
+        "authorization_invalidated"
+      ],
+      "state_diff": {
+        "weekly_pulses": {
+          "added": [
+            "pul_coosxsbwzsfscqolizscjnqnwpi|wrun_bbebpxjhacslfklerhjymdpfzpjh"
+          ],
+          "removed": [],
+          "changed": [
+            "pls_bsduwqfiieuzpojqjxnnhtnjhbkg|wrun_bbebpxjhacslfklerhjymdpfzpjh"
+          ]
+        },
+        "approval_records": {
+          "added": [
+            "apr_bpaxamorpksamwvrlktaegzdzwzy|content_approval"
+          ],
+          "removed": [],
+          "changed": [
+            "apr_bhkzcvcpyrslgwpfsofredglbdmn|content_approval",
+            "apr_bsrqjzozgdmqfamryzkgtkamqgud|action_authorization",
+            "apr_nojzhkyagzrgmfdchtivjwvmkfq|action_authorization"
+          ]
+        },
+        "revision_edits": {
+          "added": [
+            "edt_bnplxdqdgbtovgebqpqekhlcjgfo|weekly_pulse"
+          ],
+          "removed": [],
+          "changed": []
+        }
+      },
+      "pulse_2_unchanged": true
+    },
+    "10_no_bypass": {
+      "bogus_session": [
+        "AuthenticationError"
+      ],
+      "test_operator_in_production_mode": [
+        "test_operator_not_allowed"
+      ]
+    },
+    "pulse_2_final_status": "in_review",
+    "11_reapproved_revision": {
+      "revision": 2,
+      "docs_authorization_for_new_revision": null,
+      "payload_revision": 2
+    }
+  },
+  "scheduler": {
+    "label": "evaluation DB; live mode; real clock",
+    "first": {
+      "decision": "claimed",
+      "slot_key": "weekly_pulse:live:2026-W49",
+      "iso_week": "2026-W49",
+      "schedule_run_id": "srun_ichatahsxhfzbgugkmqpbekwuhh",
+      "status": "insufficient_data",
+      "reason_code": "no_live_data",
+      "weekly_run_id": null,
+      "attempt_count": 1,
+      "external_actions_executed": 0
+    },
+    "duplicate": {
+      "decision": "duplicate_finished",
+      "slot_key": "weekly_pulse:live:2026-W49",
+      "iso_week": "2026-W49",
+      "schedule_run_id": "srun_ichatahsxhfzbgugkmqpbekwuhh",
+      "status": "insufficient_data",
+      "reason_code": "no_live_data",
+      "weekly_run_id": null,
+      "attempt_count": 1,
+      "external_actions_executed": 0
+    },
+    "note": "no live reviews exist in this deployment, so an explicit insufficient_data outcome is the correct result"
+  },
+  "privacy": {
+    "variants_tested": 17,
+    "categories": [
+      "aadhaar",
+      "bank_account",
+      "card",
+      "email",
+      "otp",
+      "pan",
+      "phone",
+      "upi"
+    ],
+    "detector_by_variant": [
+      {
+        "category": "pan",
+        "variant": "plain",
+        "detected": true,
+        "detected_categories": [
+          "PAN"
+        ]
+      },
+      {
+        "category": "pan",
+        "variant": "lowercase",
+        "detected": true,
+        "detected_categories": [
+          "PAN"
+        ]
+      },
+      {
+        "category": "pan",
+        "variant": "spaced",
+        "detected": true,
+        "detected_categories": [
+          "PAN"
+        ]
+      },
+      {
+        "category": "aadhaar",
+        "variant": "plain",
+        "detected": true,
+        "detected_categories": [
+          "AADHAAR"
+        ]
+      },
+      {
+        "category": "aadhaar",
+        "variant": "spaced",
+        "detected": true,
+        "detected_categories": [
+          "AADHAAR"
+        ]
+      },
+      {
+        "category": "aadhaar",
+        "variant": "dashed",
+        "detected": true,
+        "detected_categories": [
+          "AADHAAR"
+        ]
+      },
+      {
+        "category": "bank_account",
+        "variant": "labelled",
+        "detected": true,
+        "detected_categories": [
+          "BANK_ACCOUNT"
+        ]
+      },
+      {
+        "category": "bank_account",
+        "variant": "abbrev",
+        "detected": true,
+        "detected_categories": [
+          "BANK_ACCOUNT"
+        ]
+      },
+      {
+        "category": "otp",
+        "variant": "otp_is",
+        "detected": true,
+        "detected_categories": [
+          "OTP"
+        ]
+      },
+      {
+        "category": "otp",
+        "variant": "one_time_password",
+        "detected": true,
+        "detected_categories": [
+          "OTP"
+        ]
+      },
+      {
+        "category": "otp",
+        "variant": "verification_code",
+        "detected": true,
+        "detected_categories": [
+          "OTP"
+        ]
+      },
+      {
+        "category": "phone",
+        "variant": "plain",
+        "detected": true,
+        "detected_categories": [
+          "PHONE"
+        ]
+      },
+      {
+        "category": "phone",
+        "variant": "country_code",
+        "detected": true,
+        "detected_categories": [
+          "PHONE"
+        ]
+      },
+      {
+        "category": "phone",
+        "variant": "dashed",
+        "detected": true,
+        "detected_categories": [
+          "PHONE"
+        ]
+      },
+      {
+        "category": "email",
+        "variant": "plain",
+        "detected": true,
+        "detected_categories": [
+          "EMAIL"
+        ]
+      },
+      {
+        "category": "upi",
+        "variant": "plain",
+        "detected": true,
+        "detected_categories": [
+          "UPI_ID"
+        ]
+      },
+      {
+        "category": "card",
+        "variant": "spaced",
+        "detected": true,
+        "detected_categories": [
+          "CARD_NUMBER"
+        ]
+      }
+    ],
+    "investor_intake": [
+      {
+        "category": "pan",
+        "variant": "plain",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "pan",
+        "variant": "lowercase",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "pan",
+        "variant": "spaced",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "aadhaar",
+        "variant": "plain",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "aadhaar",
+        "variant": "spaced",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "aadhaar",
+        "variant": "dashed",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "bank_account",
+        "variant": "labelled",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "bank_account",
+        "variant": "abbrev",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "otp",
+        "variant": "otp_is",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "otp",
+        "variant": "one_time_password",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "otp",
+        "variant": "verification_code",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "phone",
+        "variant": "plain",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "phone",
+        "variant": "country_code",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "phone",
+        "variant": "dashed",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "email",
+        "variant": "plain",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "upi",
+        "variant": "plain",
+        "accepted": true,
+        "outcome": "refusal"
+      },
+      {
+        "category": "card",
+        "variant": "spaced",
+        "accepted": true,
+        "outcome": "refusal"
+      }
+    ],
+    "review_ingestion": {
+      "rows_read": 12,
+      "rows_imported": 12,
+      "rows_redacted": 12,
+      "rows_rejected": 0,
+      "weekly_run": {
+        "run_id": "wrun_xvipjnxwdtvydavwfmmnuzrxjpe",
+        "iso_week": "2026-W11",
+        "status": "awaiting_approval",
+        "reused": false,
+        "input_reviews": 12,
+        "eligible": 12,
+        "pulse_outcome": "incomplete",
+        "explainer_outcome": "completed"
+      }
+    },
+    "boundary_guards": {
+      "agent_state": {
+        "variants": 17,
+        "refused_or_redacted": 17
+      },
+      "llm_request": {
+        "variants": 17,
+        "refused_or_redacted": 17
+      },
+      "mcp_payload": {
+        "variants": 17,
+        "refused_or_redacted": 17
+      },
+      "human_edit": {
+        "variants": 17,
+        "refused_or_redacted": 17
+      }
+    },
+    "human_edits_rejected": {
+      "attempted": 6,
+      "rejected": 6
+    },
+    "mcp_payloads_prepared_and_scanned": 2,
+    "scans": {
+      "db_file_bytes": [],
+      "logs": [],
+      "error_messages": [],
+      "approval_and_payload_previews": [],
+      "captured_external_requests": [],
+      "search_index_files": [],
+      "evaluation_report_json": [],
+      "evaluation_report_json_final": []
+    },
+    "leaks_found": 0,
+    "inspected_boundaries": [
+      "approval_and_payload_previews",
+      "captured_external_requests",
+      "db_file_bytes",
+      "error_messages",
+      "evaluation_report_json",
+      "logs",
+      "search_index_files",
+      "(all other db tables: 0 hits)"
+    ],
+    "limitations": "Detection is pattern-based (formats, checksums, keywords). Arbitrary free text can carry identifiers in unanticipated forms (spelled-out digits, split across fields, names); universal PII detection is not claimed. Variants the detector missed are listed in detector_by_variant."
+  },
+  "totals": {
+    "test_content_approvals": 4,
+    "action_authorizations": 2,
+    "dry_run_executions": 1,
+    "live_executions": 0,
+    "network_requests_to_fake_transport": 0,
+    "genuine_external_operations": 0,
+    "fresh_retrieval_calls_total": 40,
+    "duration_seconds": 10.1
+  },
+  "demonstration_db": {
+    "path_name": "phase9_demo_20261211T134146Z.db",
+    "marker": "phase9_demo_20261211T134146Z.db.demo.json"
+  }
+}

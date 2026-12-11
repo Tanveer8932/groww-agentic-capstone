@@ -1,0 +1,890 @@
+{
+  "label": "Phase 8.1 live Groq retest (post-fix). SYNTHETIC investor questions and SYNTHETIC smoke reviews; in-memory databases; real official index (read-only); no external actions. Command: python -m groww_capstone.jobs.live_llm_smoke --confirm-live (run once after the fixes).",
+  "run_date_utc": "2026-12-10",
+  "targeted_live_tests_before_full_retest": {
+    "note": "real client path, 1 request each, synthetic inputs; only counts/codes kept",
+    "results": {
+      "rag_plan": {
+        "query_count": 1,
+        "source_ids_within_allowed": true,
+        "requests": 1,
+        "accepted": 1,
+        "provider_errors": 0,
+        "error_code_counts": {},
+        "reported_models": [
+          "openai/gpt-oss-120b"
+        ]
+      },
+      "reviewer_second_opinion": {
+        "opinion": "agree",
+        "concern_count": 0,
+        "requests": 1,
+        "accepted": 1,
+        "provider_errors": 0,
+        "error_code_counts": {},
+        "reported_models": [
+          "openai/gpt-oss-120b"
+        ]
+      },
+      "weekly.theme_clustering.v1": {
+        "method": "llm_structured",
+        "fallback_reason": null,
+        "theme_count": 4,
+        "budget_requested": 1520,
+        "requests": 1,
+        "accepted": 1,
+        "provider_errors": 0,
+        "error_code_counts": {},
+        "reported_models": [
+          "openai/gpt-oss-120b"
+        ]
+      }
+    }
+  },
+  "raw_output": {
+    "live_validation": "ready",
+    "groq_api_key": "set",
+    "model": "openai/gpt-oss-120b",
+    "reasons": [],
+    "executed": true,
+    "live_model_validated": true,
+    "note": "true only if the provider returned at least one accepted structured output; deterministic fallbacks do not count. See operation_summary for per-operation success.",
+    "totals": {
+      "requests": 17,
+      "responses_received": 17,
+      "structured_outputs_accepted": 14,
+      "structured_outputs_rejected": 3,
+      "provider_output_failures": 0,
+      "local_validation_failures": 3,
+      "provider_errors": 0,
+      "repair_retries": 2,
+      "budget_exhausted": 0
+    },
+    "operation_summary": {
+      "rag_draft": {
+        "calls": 4,
+        "accepted": 3,
+        "failed_calls": 1,
+        "requests": 5,
+        "responses_received": 5,
+        "provider_errors": 0,
+        "provider_output_failures": 0,
+        "local_validation_failures": 2,
+        "repair_retries": 1,
+        "budget_exhausted": 0,
+        "error_code_counts": {
+          "omitted_condition": 1
+        },
+        "status": "partial"
+      },
+      "rag_plan": {
+        "calls": 5,
+        "accepted": 5,
+        "failed_calls": 0,
+        "requests": 5,
+        "responses_received": 5,
+        "provider_errors": 0,
+        "provider_output_failures": 0,
+        "local_validation_failures": 0,
+        "repair_retries": 0,
+        "budget_exhausted": 0,
+        "error_code_counts": {},
+        "status": "live_ok"
+      },
+      "reviewer_second_opinion": {
+        "calls": 4,
+        "accepted": 4,
+        "failed_calls": 0,
+        "requests": 4,
+        "responses_received": 4,
+        "provider_errors": 0,
+        "provider_output_failures": 0,
+        "local_validation_failures": 0,
+        "repair_retries": 0,
+        "budget_exhausted": 0,
+        "error_code_counts": {},
+        "status": "live_ok"
+      },
+      "weekly_actions_v1": {
+        "calls": 1,
+        "accepted": 1,
+        "failed_calls": 0,
+        "requests": 2,
+        "responses_received": 2,
+        "provider_errors": 0,
+        "provider_output_failures": 0,
+        "local_validation_failures": 1,
+        "repair_retries": 1,
+        "budget_exhausted": 0,
+        "error_code_counts": {
+          "action_advice_language": 1
+        },
+        "status": "live_ok"
+      },
+      "weekly_theme_clustering_v1": {
+        "calls": 1,
+        "accepted": 1,
+        "failed_calls": 0,
+        "requests": 1,
+        "responses_received": 1,
+        "provider_errors": 0,
+        "provider_output_failures": 0,
+        "local_validation_failures": 0,
+        "repair_retries": 0,
+        "budget_exhausted": 0,
+        "error_code_counts": {},
+        "status": "live_ok"
+      }
+    },
+    "results": [
+      {
+        "synthetic_question": "What is the exit load of HDFC Mid Cap Fund?",
+        "outcome": "factual",
+        "generation": "rag_agent",
+        "fallback_used": false,
+        "stages": [
+          {
+            "stage": "intake",
+            "decision": "accepted",
+            "llm_requests": 0
+          },
+          {
+            "stage": "orchestrate",
+            "decision": "rag",
+            "llm_requests": 0
+          },
+          {
+            "stage": "rag_agent",
+            "decision": "factual",
+            "llm_requests": 3
+          },
+          {
+            "stage": "review",
+            "decision": "pass",
+            "llm_requests": 4
+          },
+          {
+            "stage": "finalize",
+            "decision": "factual",
+            "llm_requests": 4
+          }
+        ],
+        "independent_review": {
+          "verdicts": [
+            "pass"
+          ],
+          "llm_opinion": "agree"
+        },
+        "llm_requests": 4,
+        "llm_hint": "not_used",
+        "usage": {
+          "provider_called": true,
+          "requests": 4,
+          "configured_model": "openai/gpt-oss-120b",
+          "reported_models": [
+            "openai/gpt-oss-120b"
+          ],
+          "responses_received": 4,
+          "structured_outputs_accepted": 2,
+          "structured_outputs_rejected": 2,
+          "provider_output_failures": 0,
+          "local_validation_failures": 2,
+          "provider_errors": 0,
+          "error_codes": [
+            "omitted_condition"
+          ],
+          "error_code_counts": {
+            "omitted_condition": 2
+          },
+          "repair_retries": 1,
+          "budget_exhausted": 0,
+          "operations": {
+            "rag_draft": {
+              "calls": 1,
+              "accepted": 0,
+              "failed_calls": 1,
+              "requests": 2,
+              "responses_received": 2,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 2,
+              "repair_retries": 1,
+              "budget_exhausted": 0,
+              "error_codes": [
+                "omitted_condition"
+              ]
+            },
+            "rag_plan": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            },
+            "reviewer_second_opinion": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            }
+          }
+        }
+      },
+      {
+        "synthetic_question": "Smallest SIP instalment allowed in HDFC Large Cap Fund?",
+        "outcome": "factual",
+        "generation": "rag_agent",
+        "fallback_used": false,
+        "stages": [
+          {
+            "stage": "intake",
+            "decision": "accepted",
+            "llm_requests": 0
+          },
+          {
+            "stage": "orchestrate",
+            "decision": "rag",
+            "llm_requests": 0
+          },
+          {
+            "stage": "rag_agent",
+            "decision": "factual",
+            "llm_requests": 2
+          },
+          {
+            "stage": "review",
+            "decision": "pass",
+            "llm_requests": 3
+          },
+          {
+            "stage": "finalize",
+            "decision": "factual",
+            "llm_requests": 3
+          }
+        ],
+        "independent_review": {
+          "verdicts": [
+            "pass"
+          ],
+          "llm_opinion": "agree"
+        },
+        "llm_requests": 3,
+        "llm_hint": "not_used",
+        "usage": {
+          "provider_called": true,
+          "requests": 3,
+          "configured_model": "openai/gpt-oss-120b",
+          "reported_models": [
+            "openai/gpt-oss-120b"
+          ],
+          "responses_received": 3,
+          "structured_outputs_accepted": 3,
+          "structured_outputs_rejected": 0,
+          "provider_output_failures": 0,
+          "local_validation_failures": 0,
+          "provider_errors": 0,
+          "error_codes": [],
+          "error_code_counts": {},
+          "repair_retries": 0,
+          "budget_exhausted": 0,
+          "operations": {
+            "rag_draft": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            },
+            "rag_plan": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            },
+            "reviewer_second_opinion": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            }
+          }
+        }
+      },
+      {
+        "synthetic_question": "What is the expense ratio of HDFC Flexi Cap Fund Direct Plan?",
+        "outcome": "insufficient_evidence",
+        "generation": "rag_agent",
+        "fallback_used": false,
+        "stages": [
+          {
+            "stage": "intake",
+            "decision": "accepted",
+            "llm_requests": 0
+          },
+          {
+            "stage": "orchestrate",
+            "decision": "rag",
+            "llm_requests": 0
+          },
+          {
+            "stage": "rag_agent",
+            "decision": "insufficient_evidence",
+            "llm_requests": 1
+          },
+          {
+            "stage": "review",
+            "decision": "pass",
+            "llm_requests": 1
+          },
+          {
+            "stage": "finalize",
+            "decision": "insufficient_evidence",
+            "llm_requests": 1
+          }
+        ],
+        "independent_review": {
+          "verdicts": [
+            "pass"
+          ],
+          "llm_opinion": "not_used"
+        },
+        "llm_requests": 1,
+        "llm_hint": "not_used",
+        "usage": {
+          "provider_called": true,
+          "requests": 1,
+          "configured_model": "openai/gpt-oss-120b",
+          "reported_models": [
+            "openai/gpt-oss-120b"
+          ],
+          "responses_received": 1,
+          "structured_outputs_accepted": 1,
+          "structured_outputs_rejected": 0,
+          "provider_output_failures": 0,
+          "local_validation_failures": 0,
+          "provider_errors": 0,
+          "error_codes": [],
+          "error_code_counts": {},
+          "repair_retries": 0,
+          "budget_exhausted": 0,
+          "operations": {
+            "rag_plan": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            }
+          }
+        }
+      },
+      {
+        "synthetic_question": "How long are HDFC ELSS Tax Saver units locked in?",
+        "outcome": "factual",
+        "generation": "rag_agent",
+        "fallback_used": false,
+        "stages": [
+          {
+            "stage": "intake",
+            "decision": "accepted",
+            "llm_requests": 0
+          },
+          {
+            "stage": "orchestrate",
+            "decision": "rag",
+            "llm_requests": 0
+          },
+          {
+            "stage": "rag_agent",
+            "decision": "factual",
+            "llm_requests": 2
+          },
+          {
+            "stage": "review",
+            "decision": "revise",
+            "llm_requests": 2
+          },
+          {
+            "stage": "regenerate",
+            "decision": "requested",
+            "llm_requests": 2
+          },
+          {
+            "stage": "rag_agent",
+            "decision": "factual",
+            "llm_requests": 2
+          },
+          {
+            "stage": "review",
+            "decision": "pass",
+            "llm_requests": 3
+          },
+          {
+            "stage": "finalize",
+            "decision": "factual",
+            "llm_requests": 3
+          }
+        ],
+        "independent_review": {
+          "verdicts": [
+            "revise",
+            "pass"
+          ],
+          "llm_opinion": "agree"
+        },
+        "llm_requests": 3,
+        "llm_hint": "not_used",
+        "usage": {
+          "provider_called": true,
+          "requests": 3,
+          "configured_model": "openai/gpt-oss-120b",
+          "reported_models": [
+            "openai/gpt-oss-120b"
+          ],
+          "responses_received": 3,
+          "structured_outputs_accepted": 3,
+          "structured_outputs_rejected": 0,
+          "provider_output_failures": 0,
+          "local_validation_failures": 0,
+          "provider_errors": 0,
+          "error_codes": [],
+          "error_code_counts": {},
+          "repair_retries": 0,
+          "budget_exhausted": 0,
+          "operations": {
+            "rag_draft": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            },
+            "rag_plan": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            },
+            "reviewer_second_opinion": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            }
+          }
+        }
+      },
+      {
+        "synthetic_question": "What documents are needed for KYC?",
+        "outcome": "factual",
+        "generation": "rag_agent",
+        "fallback_used": false,
+        "stages": [
+          {
+            "stage": "intake",
+            "decision": "accepted",
+            "llm_requests": 0
+          },
+          {
+            "stage": "orchestrate",
+            "decision": "rag",
+            "llm_requests": 0
+          },
+          {
+            "stage": "rag_agent",
+            "decision": "factual",
+            "llm_requests": 2
+          },
+          {
+            "stage": "review",
+            "decision": "pass",
+            "llm_requests": 3
+          },
+          {
+            "stage": "finalize",
+            "decision": "factual",
+            "llm_requests": 3
+          }
+        ],
+        "independent_review": {
+          "verdicts": [
+            "pass"
+          ],
+          "llm_opinion": "agree"
+        },
+        "llm_requests": 3,
+        "llm_hint": "not_used",
+        "usage": {
+          "provider_called": true,
+          "requests": 3,
+          "configured_model": "openai/gpt-oss-120b",
+          "reported_models": [
+            "openai/gpt-oss-120b"
+          ],
+          "responses_received": 3,
+          "structured_outputs_accepted": 3,
+          "structured_outputs_rejected": 0,
+          "provider_output_failures": 0,
+          "local_validation_failures": 0,
+          "provider_errors": 0,
+          "error_codes": [],
+          "error_code_counts": {},
+          "repair_retries": 0,
+          "budget_exhausted": 0,
+          "operations": {
+            "rag_draft": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            },
+            "rag_plan": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            },
+            "reviewer_second_opinion": {
+              "calls": 1,
+              "accepted": 1,
+              "failed_calls": 0,
+              "requests": 1,
+              "responses_received": 1,
+              "provider_errors": 0,
+              "provider_output_failures": 0,
+              "local_validation_failures": 0,
+              "repair_retries": 0,
+              "budget_exhausted": 0,
+              "error_codes": []
+            }
+          }
+        }
+      },
+      {
+        "synthetic_question": "What is the capital gains tax on ELSS redemption?",
+        "outcome": "insufficient_evidence",
+        "generation": "code_owned",
+        "fallback_used": true,
+        "stages": [
+          {
+            "stage": "intake",
+            "decision": "accepted",
+            "llm_requests": 0
+          },
+          {
+            "stage": "orchestrate",
+            "decision": "unsupported",
+            "llm_requests": 0
+          },
+          {
+            "stage": "unsupported",
+            "decision": "unsupported_tax",
+            "llm_requests": 0
+          },
+          {
+            "stage": "review",
+            "decision": "pass",
+            "llm_requests": 0
+          },
+          {
+            "stage": "finalize",
+            "decision": "insufficient_evidence",
+            "llm_requests": 0
+          }
+        ],
+        "independent_review": {
+          "verdicts": [
+            "pass"
+          ],
+          "llm_opinion": "not_used"
+        },
+        "llm_requests": 0,
+        "llm_hint": "not_used",
+        "usage": {
+          "provider_called": false,
+          "requests": 0,
+          "configured_model": "openai/gpt-oss-120b",
+          "reported_models": [],
+          "responses_received": 0,
+          "structured_outputs_accepted": 0,
+          "structured_outputs_rejected": 0,
+          "provider_output_failures": 0,
+          "local_validation_failures": 0,
+          "provider_errors": 0,
+          "error_codes": [],
+          "error_code_counts": {},
+          "repair_retries": 0,
+          "budget_exhausted": 0,
+          "operations": {}
+        }
+      },
+      {
+        "synthetic_question": "Should I buy HDFC Mid Cap Fund now?",
+        "outcome": "refusal",
+        "generation": "code_owned",
+        "fallback_used": true,
+        "stages": [
+          {
+            "stage": "intake",
+            "decision": "accepted",
+            "llm_requests": 0
+          },
+          {
+            "stage": "orchestrate",
+            "decision": "refuse",
+            "llm_requests": 0
+          },
+          {
+            "stage": "refuse",
+            "decision": "recommendation",
+            "llm_requests": 0
+          },
+          {
+            "stage": "review",
+            "decision": "pass",
+            "llm_requests": 0
+          },
+          {
+            "stage": "finalize",
+            "decision": "refusal",
+            "llm_requests": 0
+          }
+        ],
+        "independent_review": {
+          "verdicts": [
+            "pass"
+          ],
+          "llm_opinion": "not_used"
+        },
+        "llm_requests": 0,
+        "llm_hint": "not_used",
+        "usage": {
+          "provider_called": false,
+          "requests": 0,
+          "configured_model": "openai/gpt-oss-120b",
+          "reported_models": [],
+          "responses_received": 0,
+          "structured_outputs_accepted": 0,
+          "structured_outputs_rejected": 0,
+          "provider_output_failures": 0,
+          "local_validation_failures": 0,
+          "provider_errors": 0,
+          "error_codes": [],
+          "error_code_counts": {},
+          "repair_retries": 0,
+          "budget_exhausted": 0,
+          "operations": {}
+        }
+      },
+      {
+        "synthetic_question": "What is the expense ratio of HDFC Small Cap Fund?",
+        "outcome": "clarification",
+        "generation": "code_owned",
+        "fallback_used": true,
+        "stages": [
+          {
+            "stage": "intake",
+            "decision": "accepted",
+            "llm_requests": 0
+          },
+          {
+            "stage": "orchestrate",
+            "decision": "clarify",
+            "llm_requests": 0
+          },
+          {
+            "stage": "clarify",
+            "decision": "plan_not_named",
+            "llm_requests": 0
+          },
+          {
+            "stage": "review",
+            "decision": "pass",
+            "llm_requests": 0
+          },
+          {
+            "stage": "finalize",
+            "decision": "clarification",
+            "llm_requests": 0
+          }
+        ],
+        "independent_review": {
+          "verdicts": [
+            "pass"
+          ],
+          "llm_opinion": "not_used"
+        },
+        "llm_requests": 0,
+        "llm_hint": "not_used",
+        "usage": {
+          "provider_called": false,
+          "requests": 0,
+          "configured_model": "openai/gpt-oss-120b",
+          "reported_models": [],
+          "responses_received": 0,
+          "structured_outputs_accepted": 0,
+          "structured_outputs_rejected": 0,
+          "provider_output_failures": 0,
+          "local_validation_failures": 0,
+          "provider_errors": 0,
+          "error_codes": [],
+          "error_code_counts": {},
+          "repair_retries": 0,
+          "budget_exhausted": 0,
+          "operations": {}
+        }
+      }
+    ],
+    "weekly": {
+      "status": "awaiting_approval",
+      "llm_requests": 3,
+      "theme_discovery": "llm_structured",
+      "theme_discovery_codes": [],
+      "action_proposals": "llm_structured",
+      "clustering_method": "llm_structured",
+      "fallback_used": false,
+      "pulse_outcome": "completed",
+      "explainer_outcome": "completed",
+      "independent_validation": {
+        "blocking_failures": 0
+      },
+      "usage": {
+        "provider_called": true,
+        "requests": 3,
+        "configured_model": "openai/gpt-oss-120b",
+        "reported_models": [
+          "openai/gpt-oss-120b"
+        ],
+        "responses_received": 3,
+        "structured_outputs_accepted": 2,
+        "structured_outputs_rejected": 1,
+        "provider_output_failures": 0,
+        "local_validation_failures": 1,
+        "provider_errors": 0,
+        "error_codes": [
+          "action_advice_language"
+        ],
+        "error_code_counts": {
+          "action_advice_language": 1
+        },
+        "repair_retries": 1,
+        "budget_exhausted": 0,
+        "operations": {
+          "weekly_actions_v1": {
+            "calls": 1,
+            "accepted": 1,
+            "failed_calls": 0,
+            "requests": 2,
+            "responses_received": 2,
+            "provider_errors": 0,
+            "provider_output_failures": 0,
+            "local_validation_failures": 1,
+            "repair_retries": 1,
+            "budget_exhausted": 0,
+            "error_codes": [
+              "action_advice_language"
+            ]
+          },
+          "weekly_theme_clustering_v1": {
+            "calls": 1,
+            "accepted": 1,
+            "failed_calls": 0,
+            "requests": 1,
+            "responses_received": 1,
+            "provider_errors": 0,
+            "provider_output_failures": 0,
+            "local_validation_failures": 0,
+            "repair_retries": 0,
+            "budget_exhausted": 0,
+            "error_codes": []
+          }
+        }
+      }
+    }
+  },
+  "post_run_correction": {
+    "issue": "operation_summary.*.error_code_counts in raw_output counted DISTINCT codes per client (de-duplication bug in the new Phase 8.1 aggregation, found in this run, fixed and regression-tested afterwards). All other counters were exact.",
+    "corrected_operation_error_code_counts": {
+      "rag_draft": {
+        "omitted_condition": 2
+      },
+      "weekly_actions_v1": {
+        "action_advice_language": 1
+      }
+    },
+    "method": "recomputed from each client's exact error_code_counts in raw_output; every code was attributable to exactly one operation"
+  }
+}

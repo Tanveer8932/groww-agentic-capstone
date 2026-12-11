@@ -1,0 +1,931 @@
+{
+ "snapshot_format": 1,
+ "source_id": "hdfc-mid-cap-direct",
+ "revision": 1,
+ "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+ "title": "HDFC Mid Cap Fund - Direct Plan (scheme page)",
+ "publisher": "HDFC Mutual Fund",
+ "category": "scheme_page",
+ "corpus_origin": "reconstructed_replacement",
+ "scheme_id": "hdfc-mid-cap",
+ "scheme_name": "HDFC Mid Cap Fund",
+ "plan_type": "direct",
+ "extractor_version": "extract-1",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "interactive_form_content_not_extracted",
+  "link_text_dropped",
+  "performance_content"
+ ],
+ "excluded_counts": {
+  "performance_content": 3
+ },
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "first_fetched_at": "2026-12-06T16:14:28.161350Z",
+ "raw_sha256": "853bbe0ee96445eb5fa4b8ebcc0441d310e4b27c58c3af1830b219e42841f25c",
+ "canonical_text": "HDFC Mid Cap Fund\nAbout HDFC Mid Cap Fund\nAn open ended equity scheme predominantly investing in mid cap stocks.\nThe Scheme shall follow a predominantly Mid cap strategy with a minimum exposure of 65% to Mid-Cap stocks. The Scheme may also seek participation in other equity and equity related securities to achieve optimal portfolio construction.\nThe aim of equity strategy will be to predominantly build a portfolio of mid-cap companies which have: a) reasonable growth prospects b) sound financial strength c) sustainable business models d) acceptable valuation that offers potential for capital appreciation.\nReturns\n19.30%\nInception Date\n01/01/2013\nMin SIP\n₹ 100\nWealth Creation\n3 Years and above\nEntry Load\nAn entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.\nTER\nThe Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.\nIncluding Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio\n0.73\nLock in\nA lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.\nNAV NA\nNet Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.\nNA\nAUM (30/11/2026)\nAssets Under Management (AUM) is the total market value of all assets that a Mutual Fund manages on behalf of its investors.\n₹109,847.79 Cr.\nBenchmark\nA benchmark is a standard market index used to compare a Fund’s performance. It helps investors know whether the Fund is performing better, worse, or similar to the market.\nNIFTY Midcap 150 Index (Total Returns Index)\nBenchmark Performance\nScheme Returns (%)\nScheme Returns (Rs.)\nBenchmark (Rs.)#\nAdditional Benchmark (Rs.)##\nPortfolio Allocation & Top Holdings\nAs on 31 Oct 2026\nExit Load\n● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment\nProduct Suitability\nThis product is suitable for investors who are seeking~ • to generate long-term capital appreciation/income • investments predominantly in Mid-Cap companies ~Investors should consult their financial advisers if in doubt about whether the product is suitable for them.\nFAQs\nYes, SIP as well as Lump Sum investments are permitted with the minimum application amount being ₹100. Any additional purchase must have a minimum amount of ₹100. The SIP and Lumpsum are available in direct and regular plan with both Growth and IDCW option.\nInvestors can apply for their transactions requests either offline or electronically using the relevant application / transaction request forms available on our website or at any of our Officials Points of Acceptance.\nThe application form/transaction slip for subscription/ redemption/ switches can be submitted at our Official Points of Acceptances whose addresses are available on the website of the AMC. These include:\nAMC / RTA’s branches i.e. Investor Services Centres*\nHDFC MF website and App/ RTA website for Investors to transact\nMFSS/BSE StAR MF/NMF II platforms of the Stock Exchanges(s)\nAuthorized Points of Service of MF Utilities India Private Limited (MFUI)\nChannel partners/ Distributors/ RIAs/ Portfolio Managers/Execution Only Platforms (EOPs) who have tied up with the AMC\nMF Central\n*Note: Business Centres i.e. Sales offices of HDFC AMC are not Official Points of Acceptance of transactions. The above list is indicative. For further details, including cut-off timing and applicability of NAV, refer Section II. Please refer Scheme Documents above for more details",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "HDFC Mid Cap Fund"
+   ],
+   "text": "HDFC Mid Cap Fund",
+   "start": 0,
+   "end": 17,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund"
+   ],
+   "text": "About HDFC Mid Cap Fund",
+   "start": 18,
+   "end": 41,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund"
+   ],
+   "text": "An open ended equity scheme predominantly investing in mid cap stocks.",
+   "start": 42,
+   "end": 112,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund"
+   ],
+   "text": "The Scheme shall follow a predominantly Mid cap strategy with a minimum exposure of 65% to Mid-Cap stocks. The Scheme may also seek participation in other equity and equity related securities to achieve optimal portfolio construction.",
+   "start": 113,
+   "end": 347,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund"
+   ],
+   "text": "The aim of equity strategy will be to predominantly build a portfolio of mid-cap companies which have: a) reasonable growth prospects b) sound financial strength c) sustainable business models d) acceptable valuation that offers potential for capital appreciation.",
+   "start": 348,
+   "end": 612,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Returns"
+   ],
+   "text": "Returns",
+   "start": 613,
+   "end": 620,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Returns"
+   ],
+   "text": "19.30%",
+   "start": 621,
+   "end": 627,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Inception Date"
+   ],
+   "text": "Inception Date",
+   "start": 628,
+   "end": 642,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Inception Date"
+   ],
+   "text": "01/01/2013",
+   "start": 643,
+   "end": 653,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Min SIP"
+   ],
+   "text": "Min SIP",
+   "start": 654,
+   "end": 661,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Min SIP"
+   ],
+   "text": "₹ 100",
+   "start": 662,
+   "end": 667,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Wealth Creation"
+   ],
+   "text": "Wealth Creation",
+   "start": 668,
+   "end": 683,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Wealth Creation"
+   ],
+   "text": "3 Years and above",
+   "start": 684,
+   "end": 701,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Entry Load"
+   ],
+   "text": "Entry Load",
+   "start": 702,
+   "end": 712,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Entry Load"
+   ],
+   "text": "An entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.",
+   "start": 713,
+   "end": 975,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "TER"
+   ],
+   "text": "TER",
+   "start": 976,
+   "end": 979,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "TER"
+   ],
+   "text": "The Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.",
+   "start": 980,
+   "end": 1234,
+   "topics": [
+    "expense_ratio",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "TER"
+   ],
+   "text": "Including Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio",
+   "start": 1235,
+   "end": 1361,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "TER"
+   ],
+   "text": "0.73",
+   "start": 1362,
+   "end": 1366,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Lock in"
+   ],
+   "text": "Lock in",
+   "start": 1367,
+   "end": 1374,
+   "topics": [
+    "lock_in"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Lock in"
+   ],
+   "text": "A lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.",
+   "start": 1375,
+   "end": 1574,
+   "topics": [
+    "lock_in",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "NAV NA"
+   ],
+   "text": "NAV NA",
+   "start": 1575,
+   "end": 1581,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "NAV NA"
+   ],
+   "text": "Net Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.",
+   "start": 1582,
+   "end": 1748,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "NA"
+   ],
+   "text": "NA",
+   "start": 1749,
+   "end": 1751,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "NA"
+   ],
+   "text": "AUM (30/11/2026)",
+   "start": 1752,
+   "end": 1768,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "NA"
+   ],
+   "text": "Assets Under Management (AUM) is the total market value of all assets that a Mutual Fund manages on behalf of its investors.",
+   "start": 1769,
+   "end": 1893,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "NA"
+   ],
+   "text": "₹109,847.79 Cr.",
+   "start": 1894,
+   "end": 1909,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Benchmark"
+   ],
+   "text": "Benchmark",
+   "start": 1910,
+   "end": 1919,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Benchmark"
+   ],
+   "text": "A benchmark is a standard market index used to compare a Fund’s performance. It helps investors know whether the Fund is performing better, worse, or similar to the market.",
+   "start": 1920,
+   "end": 2092,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "About HDFC Mid Cap Fund",
+    "Benchmark"
+   ],
+   "text": "NIFTY Midcap 150 Index (Total Returns Index)",
+   "start": 2093,
+   "end": 2137,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Benchmark Performance",
+   "start": 2138,
+   "end": 2159,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Scheme Returns (%)",
+   "start": 2160,
+   "end": 2178,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Scheme Returns (Rs.)",
+   "start": 2179,
+   "end": 2199,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Benchmark (Rs.)#",
+   "start": 2200,
+   "end": 2216,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Additional Benchmark (Rs.)##",
+   "start": 2217,
+   "end": 2245,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Portfolio Allocation & Top Holdings"
+   ],
+   "text": "Portfolio Allocation & Top Holdings",
+   "start": 2246,
+   "end": 2281,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Portfolio Allocation & Top Holdings"
+   ],
+   "text": "As on 31 Oct 2026",
+   "start": 2282,
+   "end": 2299,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Exit Load"
+   ],
+   "text": "Exit Load",
+   "start": 2300,
+   "end": 2309,
+   "topics": [
+    "exit_load"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Exit Load"
+   ],
+   "text": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment",
+   "start": 2310,
+   "end": 2665,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Product Suitability"
+   ],
+   "text": "Product Suitability",
+   "start": 2666,
+   "end": 2685,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "Product Suitability"
+   ],
+   "text": "This product is suitable for investors who are seeking~ • to generate long-term capital appreciation/income • investments predominantly in Mid-Cap companies ~Investors should consult their financial advisers if in doubt about whether the product is suitable for them.",
+   "start": 2686,
+   "end": 2953,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "FAQs",
+   "start": 2954,
+   "end": 2958,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "Yes, SIP as well as Lump Sum investments are permitted with the minimum application amount being ₹100. Any additional purchase must have a minimum amount of ₹100. The SIP and Lumpsum are available in direct and regular plan with both Growth and IDCW option.",
+   "start": 2959,
+   "end": 3216,
+   "topics": [
+    "minimum_investment",
+    "plan_identity"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "Investors can apply for their transactions requests either offline or electronically using the relevant application / transaction request forms available on our website or at any of our Officials Points of Acceptance.",
+   "start": 3217,
+   "end": 3434,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "The application form/transaction slip for subscription/ redemption/ switches can be submitted at our Official Points of Acceptances whose addresses are available on the website of the AMC. These include:",
+   "start": 3435,
+   "end": 3638,
+   "topics": [
+    "redemption"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "AMC / RTA’s branches i.e. Investor Services Centres*",
+   "start": 3639,
+   "end": 3691,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "HDFC MF website and App/ RTA website for Investors to transact",
+   "start": 3692,
+   "end": 3754,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "MFSS/BSE StAR MF/NMF II platforms of the Stock Exchanges(s)",
+   "start": 3755,
+   "end": 3814,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "Authorized Points of Service of MF Utilities India Private Limited (MFUI)",
+   "start": 3815,
+   "end": 3888,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "Channel partners/ Distributors/ RIAs/ Portfolio Managers/Execution Only Platforms (EOPs) who have tied up with the AMC",
+   "start": 3889,
+   "end": 4007,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "MF Central",
+   "start": 4008,
+   "end": 4018,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Mid Cap Fund",
+    "FAQs"
+   ],
+   "text": "*Note: Business Centres i.e. Sales offices of HDFC AMC are not Official Points of Acceptance of transactions. The above list is indicative. For further details, including cut-off timing and applicability of NAV, refer Section II. Please refer Scheme Documents above for more details",
+   "start": 4019,
+   "end": 4301,
+   "topics": [
+    "redemption",
+    "nav"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "scheme_category",
+   "value": "65",
+   "unit": "percent",
+   "excerpt": "The Scheme shall follow a predominantly Mid cap strategy with a minimum exposure of 65% to Mid-Cap stocks.",
+   "section": "About HDFC Mid Cap Fund",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 113,
+   "end": 219
+  },
+  {
+   "topic": "general",
+   "value": "19.30",
+   "unit": "percent",
+   "excerpt": "19.30%",
+   "section": "Returns",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 621,
+   "end": 627
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "₹ 100",
+   "section": "Min SIP",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 662,
+   "end": 667
+  },
+  {
+   "topic": "general",
+   "value": "3",
+   "unit": "years",
+   "excerpt": "3 Years and above",
+   "section": "Wealth Creation",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 684,
+   "end": 701
+  },
+  {
+   "topic": "general",
+   "value": "109,847.79",
+   "unit": "inr_cr",
+   "excerpt": "₹109,847.79 Cr.",
+   "section": "NA",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 1894,
+   "end": 1909
+  },
+  {
+   "topic": "exit_load",
+   "value": "1.00",
+   "unit": "percent",
+   "excerpt": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 2310,
+   "end": 2571
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 2310,
+   "end": 2571
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 2310,
+   "end": 2571
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "Yes, SIP as well as Lump Sum investments are permitted with the minimum application amount being ₹100.",
+   "section": "FAQs",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 2959,
+   "end": 3061
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "Any additional purchase must have a minimum amount of ₹100.",
+   "section": "FAQs",
+   "scheme_id": "hdfc-mid-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 3062,
+   "end": 3121
+  }
+ ],
+ "content_sha256": "42e99f40d7a5f3421fbff1e78c8977e26f429d2e4713323034890be7dca5e09c"
+}

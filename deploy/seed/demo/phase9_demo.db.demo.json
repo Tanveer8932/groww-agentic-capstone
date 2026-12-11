@@ -1,0 +1,7 @@
+{
+  "kind": "phase9_demonstration",
+  "created_at": "2026-12-11T13:41:57.023992Z",
+  "label": "ISOLATED PHASE 9 DEMONSTRATION DATABASE — historical reviews (historical, not current); SYNTHETIC investor questions and synthetic review fixtures; TEST approvals by an authenticated evaluation operator; dry-run execution records only (no live or mocked-live delivery). Not the runtime database.",
+  "source_evaluation_db": "phase9_eval_20261211T134146Z.db",
+  "deployment_seed_of": "phase9_demo_20261211T134146Z.db"
+}

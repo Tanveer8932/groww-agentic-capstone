@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "groww-agentic-capstone"
+version = "0.4.0"
+description = "Privacy-first, human-approved investor response and weekly feedback loops for Groww."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "Proprietary - capstone submission" }
+dependencies = [
+    # Phase 2 foundation (installed)
+    "pydantic>=2.12,<3",
+    "pydantic-settings>=2.16,<3",
+    "pyyaml>=6.0,<7",
+    "streamlit>=1.67,<2",
+    "tzdata>=2024.1",  # IANA zones (Asia/Kolkata) on Windows
+]
+
+[project.optional-dependencies]
+# Phase 3 (INSTALLED and verified 2026-12-06; `pip check` clean). Pins match the reference lockfiles.
+rag = [
+    "langgraph==1.2.22",     # dubai-ai-travel-planner lock (py312)
+    "langchain-core==1.8.1", # dubai-ai-travel-planner lock (py312)
+    "groq==1.7.0",           # intended provider; NO live calls are made in Phase 3
+    "httpx>=0.27,<1",        # official-source fetcher (0.29.0 installed)
+    "fastembed==0.8.1",      # Nutrition Assistant backend (BAAI/bge-small-en-v1.5)
+    "numpy>=2.5,<2.6",       # 2.5.5 installed
+    "onnxruntime==1.30.0",   # FastEmbed runtime
+    "pypdf==6.10.2",         # Phase 4: bounded, section-scoped PDF text extraction (pure Python)
+]
+# Later phases; NOT installed yet.
+agents = [
+    "langgraph-checkpoint-sqlite==3.1.3", # Phase 4 checkpointing (dubai-ai-travel-planner lock)
+    "mcp>=1.9,<2",                        # Phase 7 MCP client (groww-review-agent)
+]
+dev = [
+    "pytest>=9.0,<10",
+]
+
+[project.scripts]
+groww-capstone-init-db = "groww_capstone.jobs.init_db:main"
+groww-capstone-import-reviews = "groww_capstone.jobs.import_reviews:main"
+groww-capstone-sources = "groww_capstone.jobs.sources:main"
+groww-capstone-index = "groww_capstone.jobs.index:main"
+groww-capstone-rag-smoke = "groww_capstone.jobs.rag_smoke:main"
+groww-capstone-investor-queue = "groww_capstone.jobs.investor_queue:main"
+groww-capstone-remediate-review-ids = "groww_capstone.jobs.remediate_review_ids:main"
+groww-capstone-live-llm-smoke = "groww_capstone.jobs.live_llm_smoke:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/groww_capstone"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "live: calls real external services; never run by default (later phases).",
+]
+filterwarnings = ["error::pytest.PytestUnraisableExceptionWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "app"]

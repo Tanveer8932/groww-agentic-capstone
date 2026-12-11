@@ -1,0 +1,224 @@
+{
+  "label": "REAL historical Google Play reviews (historical; not current) · official evidence from the registered reconstructed corpus · OFFLINE deterministic agents (no live LLM) · no external actions",
+  "weeks": {
+    "2026-W35": {
+      "run_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "reused_existing_run": true,
+      "selected_period": "Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data",
+      "input_review_count": 25,
+      "eligible_review_count": 25,
+      "theme_count": 5,
+      "themes": [
+        {
+          "rank": 1,
+          "label": "App updates, navigation and responsiveness",
+          "review_count": 6,
+          "low_rating_count": 3
+        },
+        {
+          "rank": 2,
+          "label": "Charts and trading tools",
+          "review_count": 6,
+          "low_rating_count": 1
+        },
+        {
+          "rank": 3,
+          "label": "Customer support responsiveness",
+          "review_count": 4,
+          "low_rating_count": 4
+        },
+        {
+          "rank": 4,
+          "label": "Payments and withdrawals",
+          "review_count": 3,
+          "low_rating_count": 3
+        },
+        {
+          "rank": 5,
+          "label": "Investment product feature requests",
+          "review_count": 3,
+          "low_rating_count": 2
+        }
+      ],
+      "top_three_counts": [
+        6,
+        6,
+        4
+      ],
+      "unclassified_review_count": 3,
+      "counts_equal_persisted_assignments": true,
+      "quote_count": 3,
+      "quote_traceability": [
+        {
+          "review_id": "rev_fobrzklhockwzyznfvcpnruetmh",
+          "verbatim_substring": true,
+          "stored_hash_matches": true,
+          "quote_eligible": true,
+          "primary_member_of_theme": true
+        },
+        {
+          "review_id": "rev_bsvqxnumjlbfocdbllgzferqogfl",
+          "verbatim_substring": true,
+          "stored_hash_matches": true,
+          "quote_eligible": true,
+          "primary_member_of_theme": true
+        },
+        {
+          "review_id": "rev_byinqkkeeuwmcljszybjkpslactd",
+          "verbatim_substring": true,
+          "stored_hash_matches": true,
+          "quote_eligible": true,
+          "primary_member_of_theme": true
+        }
+      ],
+      "action_count": 3,
+      "actions_traceable": true,
+      "pulse_word_count": 207,
+      "recurring_confusions": [
+        {
+          "category": "withdrawal_availability",
+          "review_count": 2,
+          "factual_topic": null,
+          "kinds": {
+            "user_experience": 2
+          },
+          "evidence_sufficient": false
+        }
+      ],
+      "explainer_topic": "general.withdrawal_availability",
+      "explainer_outcome": "blocked",
+      "explainer_reason_codes": [
+        "missing_official_sources",
+        "no_registered_source_for_trading_withdrawals"
+      ],
+      "explainer_bullet_count": 0,
+      "official_citation_count": 0,
+      "selected_confusion": "withdrawal_availability",
+      "reviewer_blocking_findings": [],
+      "grounding_validation": "pass",
+      "terminal_status": "awaiting_approval",
+      "clustering_method": "deterministic_lexicon",
+      "llm_requests": 0,
+      "external_actions": {
+        "run_external_actions": 0,
+        "approval_records": 0,
+        "execution_ledger": 0
+      },
+      "pulse_body_markdown": "# Groww Weekly Review Pulse: 2026-W35\n\n**Historical dataset: ISO week 2026-W35 (2026-08-24 to 2026-08-30, IST); not current data.**\nEligible reviews analysed: 25 (public Google Play reviews, anonymised).\n\n## Top themes\n1. App updates, navigation and responsiveness: 6 reviews\n2. Charts and trading tools: 6 reviews\n3. Customer support responsiveness: 4 reviews\nThemes found: 5; unclassified reviews: 3.\n\n## Recurring confusion\nWithdrawal availability unclear: 2 reviews (user-reported, not verified).\n\n## What users say\n- …\"don't force your new updates on users, keep the interface as clean as possible.\"… (App updates, navigation and responsiveness)\n- …\"I'm talking about Trade directly from charts i.e., like Dhan you can simply drag drop SL and target levels.\"… (Charts and trading tools)\n- \"please don't download this app , because they have worst support system.\"… (Customer support responsiveness)\n\n## Proposed actions (proposals, not commitments)\n1. Audit the latest update for hidden navigation buttons and unwanted new controls; let users opt out of new interface elements.\n2. Evaluate letting mobile users set and adjust stop-loss and target levels directly on charts.\n3. Investigate support wait times and unanswered calls or chats; show ticket status and a clear escalation path.\n\n## Recurring investor questions\nNot yet connected (investor-question integration is a later phase).\n\n## Data notes\n- Historical sample; not current data.\n- Themes: deterministic lexicon clustering (offline).\n"
+    },
+    "2026-W38": {
+      "run_id": "wrun_qwiihpnlayvswlyrenszndkfyqa",
+      "reused_existing_run": true,
+      "selected_period": "Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data",
+      "input_review_count": 15,
+      "eligible_review_count": 15,
+      "theme_count": 5,
+      "themes": [
+        {
+          "rank": 1,
+          "label": "Customer support responsiveness",
+          "review_count": 4,
+          "low_rating_count": 4
+        },
+        {
+          "rank": 2,
+          "label": "Charges, brokerage and deductions",
+          "review_count": 4,
+          "low_rating_count": 2
+        },
+        {
+          "rank": 3,
+          "label": "Trust and fraud allegations",
+          "review_count": 2,
+          "low_rating_count": 2
+        },
+        {
+          "rank": 4,
+          "label": "App updates, navigation and responsiveness",
+          "review_count": 2,
+          "low_rating_count": 1
+        },
+        {
+          "rank": 5,
+          "label": "Account access, KYC and verification",
+          "review_count": 2,
+          "low_rating_count": 0
+        }
+      ],
+      "top_three_counts": [
+        4,
+        4,
+        2
+      ],
+      "unclassified_review_count": 1,
+      "counts_equal_persisted_assignments": true,
+      "quote_count": 3,
+      "quote_traceability": [
+        {
+          "review_id": "rev_lxhqzyeefkbxlfinlaxsrqhipxa",
+          "verbatim_substring": true,
+          "stored_hash_matches": true,
+          "quote_eligible": true,
+          "primary_member_of_theme": true
+        },
+        {
+          "review_id": "rev_bupcnxntcbqfbgdxzvqwzdxzpubf",
+          "verbatim_substring": true,
+          "stored_hash_matches": true,
+          "quote_eligible": true,
+          "primary_member_of_theme": true
+        },
+        {
+          "review_id": "rev_bsybznndxnvgznipoflraurqaybj",
+          "verbatim_substring": true,
+          "stored_hash_matches": true,
+          "quote_eligible": true,
+          "primary_member_of_theme": true
+        }
+      ],
+      "action_count": 3,
+      "actions_traceable": true,
+      "pulse_word_count": 222,
+      "recurring_confusions": [
+        {
+          "category": "account_verification",
+          "review_count": 2,
+          "factual_topic": null,
+          "kinds": {
+            "user_experience": 2
+          },
+          "evidence_sufficient": false
+        },
+        {
+          "category": "trading_charges_unclear",
+          "review_count": 2,
+          "factual_topic": null,
+          "kinds": {
+            "user_experience": 2
+          },
+          "evidence_sufficient": false
+        }
+      ],
+      "explainer_topic": "general.trading_charges_unclear",
+      "explainer_outcome": "blocked",
+      "explainer_reason_codes": [
+        "missing_official_sources",
+        "no_registered_source_for_trading_charges"
+      ],
+      "explainer_bullet_count": 0,
+      "official_citation_count": 0,
+      "selected_confusion": "trading_charges_unclear",
+      "reviewer_blocking_findings": [],
+      "grounding_validation": "pass",
+      "terminal_status": "awaiting_approval",
+      "clustering_method": "deterministic_lexicon",
+      "llm_requests": 0,
+      "external_actions": {
+        "run_external_actions": 0,
+        "approval_records": 0,
+        "execution_ledger": 0
+      },
+      "pulse_body_markdown": "# Groww Weekly Review Pulse: 2026-W38\n\n**Historical dataset: ISO week 2026-W38 (2026-09-14 to 2026-09-20, IST); not current data.**\nEligible reviews analysed: 15 (public Google Play reviews, anonymised).\n\n## Top themes\n1. Customer support responsiveness: 4 reviews\n2. Charges, brokerage and deductions: 4 reviews\n3. Trust and fraud allegations: 2 reviews\nThemes found: 5; unclassified reviews: 1.\n\n## Recurring confusion\nCharges and deductions unclear: 2 reviews (user-reported, not verified).\n\n## What users say\n- …\"Tried with chat channel also but no response.. complaint raised thrice through email still no response..\"… (Customer support responsiveness)\n- …\"I understand that taxes and other charges may apply, but the deductions were very disappointing and were not clear enough to me.\"… (Charges, brokerage and deductions)\n- …\"Fraud is always honored in India Fake Trading Platform! This app uses fake charts and manipulated data to make you lose money.\"… (Trust and fraud allegations)\n\n## Proposed actions (proposals, not commitments)\n1. Investigate support wait times and unanswered calls or chats; show ticket status and a clear escalation path.\n2. Show an itemised breakdown of brokerage, taxes, interest and other deductions before and after each trade.\n3. Route fraud and fake-price allegations to the trust and safety team for investigation; treat them as unverified claims.\n\n## Recurring investor questions\nNot yet connected (investor-question integration is a later phase).\n\n## Data notes\n- Historical sample; not current data.\n- Themes: deterministic lexicon clustering (offline).\n"
+    }
+  }
+}

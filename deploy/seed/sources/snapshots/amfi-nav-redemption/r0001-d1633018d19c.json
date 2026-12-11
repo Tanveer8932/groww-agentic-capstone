@@ -1,0 +1,526 @@
+{
+ "snapshot_format": 1,
+ "source_id": "amfi-nav-redemption",
+ "revision": 1,
+ "official_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=NetAssetValueNAV",
+ "title": "AMFI - Net Asset Value (NAV) and Redemption Price",
+ "publisher": "Association of Mutual Funds in India (AMFI)",
+ "category": "investor_education",
+ "corpus_origin": "additional_educational",
+ "scheme_id": null,
+ "scheme_name": null,
+ "plan_type": "not_applicable",
+ "extractor_version": "extract-1",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "link_text_dropped"
+ ],
+ "excluded_counts": {},
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "first_fetched_at": "2026-12-06T16:14:42.961926Z",
+ "raw_sha256": "7e0bb12fd15c89616871ce1442647a015a2b747c7c1fa20bd738d133cef370ab",
+ "canonical_text": "NET ASSET VALUE (NAV)\nWHAT IS NAV?\nNAV stands for Net Asset Value. The performance of a mutual fund scheme is denoted by its NAV per unit.\nNAV per unit is the market value of securities of a scheme divided by the total number of units of the scheme on a given date. For example, if the market value of securities of a mutual fund scheme is ₹200 lakh and the mutual fund has issued 10 lakh units of ₹ 10 each to the investors, then the NAV per unit of the fund is ₹ 20 (i.e., ₹200 lakh/10 lakh).\nSince market value of securities changes every day, NAV of a scheme also varies on day-to-day basis.\nNAVs of mutual fund schemes are published on respective mutual funds’ websites as well as AMFI’s website daily.\nFor details on Disclosure of NAV of Mutual fund schemes, please click here\nUnlike stocks, where the price is driven by the stock market and changes from minute-to-minute, NAVs of mutual fund schemes are declared at the end of each trading day after markets are closed, in accordance with SEBI Mutual Fund Regulations. Further, Units of mutual fund schemes under all scheme (except Liquid & Overnight funds) are allotted only at prospective NAV, i.e., the NAV that would be declared at the end of the day, based on the closing market value of the securities held in the respective schemes.\nA mutual fund may accept applications even after the cut-off time, but you will get the NAV of the next business day. Further, the cut-off time rules apply for redemptions too.\nWHAT IS SALE AND REPURCHASE PRICE?\nSale Price\nSale Price is the price payable per unit by an investor for purchase of units (subscription) and/or switch-in from other schemes of a mutual fund.\nSEBI vide circular no. SEBI / IMD / CIR No. 4 / 168230 / 09 dated June 30, 2009 has abolished Entry Load for all mutual fund schemes.\nHence, during the New Fund Offer (NFO), the Sale Price per unit is at Face Value per unit specified in the respective Scheme Information Document (SID) and Key Information Memorandum (KIM)\nDuring the ‘Ongoing Offer’ period (i.e., the date from which the scheme re-opens for subscriptions/redemptions after the closure of the NFO period.), the units may be purchased at NAV i.e., the Sale Price per unit is equivalent to applicable NAV on the date of subscription\nRepurchase/Redemption Price\nThe Repurchase/Redemption Price is the price per Unit at which a Mutual Fund would ‘repurchase’ the units (i.e., buys back units from the investor) upon redemption of units or switch-outs of units to other schemes/plans of the Mutual Fund by the investors, and includes Exit Load, if / wherever applicable.\nRedemption price is calculated as follows:\nRedemption Price = Applicable NAV*(1- Exit Load, if any) For Example: If the Applicable NAV is ₹10 and Exit Load is 2%, then the Redemption Price will be = ₹10* (1-0.02) = ₹9.80\nIt may be noted that an AMC / Trustee has the right to modify existing Exit Load structure and/or to introduce Exit Loads subject to a maximum limit prescribed under the Regulations.\nAny change in Load structure will be effective on prospective basis and will not affect the existing mutual fund units in any manner.\nAs per SEBI (Mutual Funds) Regulations, 1996, in respect of Open-Ended Schemes, Repurchase Price (commonly referred to as Redemption price) shall not be lower than 95% of NAV.\nIt may be noted that units of Closed Ended Schemes cannot be Repurchased prematurely.\nFAQS on applicability of NAV based on realisation of funds\nNEW RULE ON APPLICABLE NAV EFFECTIVE FROM 1-FEB-2021 UNDER ALL MUTUAL FUND SCHEMES. (OTHER THAN LIQUID FUNDS AND OVERNIGHT FUNDS) Please click here",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "NET ASSET VALUE (NAV)"
+   ],
+   "text": "NET ASSET VALUE (NAV)",
+   "start": 0,
+   "end": 21,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS NAV?"
+   ],
+   "text": "WHAT IS NAV?",
+   "start": 22,
+   "end": 34,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS NAV?"
+   ],
+   "text": "NAV stands for Net Asset Value. The performance of a mutual fund scheme is denoted by its NAV per unit.",
+   "start": 35,
+   "end": 138,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS NAV?"
+   ],
+   "text": "NAV per unit is the market value of securities of a scheme divided by the total number of units of the scheme on a given date. For example, if the market value of securities of a mutual fund scheme is ₹200 lakh and the mutual fund has issued 10 lakh units of ₹ 10 each to the investors, then the NAV per unit of the fund is ₹ 20 (i.e., ₹200 lakh/10 lakh).",
+   "start": 139,
+   "end": 494,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS NAV?"
+   ],
+   "text": "Since market value of securities changes every day, NAV of a scheme also varies on day-to-day basis.",
+   "start": 495,
+   "end": 595,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS NAV?"
+   ],
+   "text": "NAVs of mutual fund schemes are published on respective mutual funds’ websites as well as AMFI’s website daily.",
+   "start": 596,
+   "end": 707,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS NAV?"
+   ],
+   "text": "For details on Disclosure of NAV of Mutual fund schemes, please click here",
+   "start": 708,
+   "end": 782,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS NAV?"
+   ],
+   "text": "Unlike stocks, where the price is driven by the stock market and changes from minute-to-minute, NAVs of mutual fund schemes are declared at the end of each trading day after markets are closed, in accordance with SEBI Mutual Fund Regulations. Further, Units of mutual fund schemes under all scheme (except Liquid & Overnight funds) are allotted only at prospective NAV, i.e., the NAV that would be declared at the end of the day, based on the closing market value of the securities held in the respective schemes.",
+   "start": 783,
+   "end": 1296,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS NAV?"
+   ],
+   "text": "A mutual fund may accept applications even after the cut-off time, but you will get the NAV of the next business day. Further, the cut-off time rules apply for redemptions too.",
+   "start": 1297,
+   "end": 1473,
+   "topics": [
+    "redemption",
+    "nav"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?"
+   ],
+   "text": "WHAT IS SALE AND REPURCHASE PRICE?",
+   "start": 1474,
+   "end": 1508,
+   "topics": [
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Sale Price"
+   ],
+   "text": "Sale Price",
+   "start": 1509,
+   "end": 1519,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Sale Price"
+   ],
+   "text": "Sale Price is the price payable per unit by an investor for purchase of units (subscription) and/or switch-in from other schemes of a mutual fund.",
+   "start": 1520,
+   "end": 1666,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Sale Price"
+   ],
+   "text": "SEBI vide circular no. SEBI / IMD / CIR No. 4 / 168230 / 09 dated June 30, 2009 has abolished Entry Load for all mutual fund schemes.",
+   "start": 1667,
+   "end": 1800,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Sale Price"
+   ],
+   "text": "Hence, during the New Fund Offer (NFO), the Sale Price per unit is at Face Value per unit specified in the respective Scheme Information Document (SID) and Key Information Memorandum (KIM)",
+   "start": 1801,
+   "end": 1989,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Sale Price"
+   ],
+   "text": "During the ‘Ongoing Offer’ period (i.e., the date from which the scheme re-opens for subscriptions/redemptions after the closure of the NFO period.), the units may be purchased at NAV i.e., the Sale Price per unit is equivalent to applicable NAV on the date of subscription",
+   "start": 1990,
+   "end": 2263,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Repurchase/Redemption Price"
+   ],
+   "text": "Repurchase/Redemption Price",
+   "start": 2264,
+   "end": 2291,
+   "topics": [
+    "redemption"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Repurchase/Redemption Price"
+   ],
+   "text": "The Repurchase/Redemption Price is the price per Unit at which a Mutual Fund would ‘repurchase’ the units (i.e., buys back units from the investor) upon redemption of units or switch-outs of units to other schemes/plans of the Mutual Fund by the investors, and includes Exit Load, if / wherever applicable.",
+   "start": 2292,
+   "end": 2598,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Repurchase/Redemption Price"
+   ],
+   "text": "Redemption price is calculated as follows:",
+   "start": 2599,
+   "end": 2641,
+   "topics": [
+    "redemption"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Repurchase/Redemption Price"
+   ],
+   "text": "Redemption Price = Applicable NAV*(1- Exit Load, if any) For Example: If the Applicable NAV is ₹10 and Exit Load is 2%, then the Redemption Price will be = ₹10* (1-0.02) = ₹9.80",
+   "start": 2642,
+   "end": 2819,
+   "topics": [
+    "exit_load",
+    "redemption",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Repurchase/Redemption Price"
+   ],
+   "text": "It may be noted that an AMC / Trustee has the right to modify existing Exit Load structure and/or to introduce Exit Loads subject to a maximum limit prescribed under the Regulations.",
+   "start": 2820,
+   "end": 3002,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Repurchase/Redemption Price"
+   ],
+   "text": "Any change in Load structure will be effective on prospective basis and will not affect the existing mutual fund units in any manner.",
+   "start": 3003,
+   "end": 3136,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Repurchase/Redemption Price"
+   ],
+   "text": "As per SEBI (Mutual Funds) Regulations, 1996, in respect of Open-Ended Schemes, Repurchase Price (commonly referred to as Redemption price) shall not be lower than 95% of NAV.",
+   "start": 3137,
+   "end": 3312,
+   "topics": [
+    "redemption",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "WHAT IS SALE AND REPURCHASE PRICE?",
+    "Repurchase/Redemption Price"
+   ],
+   "text": "It may be noted that units of Closed Ended Schemes cannot be Repurchased prematurely.",
+   "start": 3313,
+   "end": 3398,
+   "topics": [
+    "redemption",
+    "scheme_restriction"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "FAQS on applicability of NAV based on realisation of funds"
+   ],
+   "text": "FAQS on applicability of NAV based on realisation of funds",
+   "start": 3399,
+   "end": 3457,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "NET ASSET VALUE (NAV)",
+    "FAQS on applicability of NAV based on realisation of funds"
+   ],
+   "text": "NEW RULE ON APPLICABLE NAV EFFECTIVE FROM 1-FEB-2021 UNDER ALL MUTUAL FUND SCHEMES. (OTHER THAN LIQUID FUNDS AND OVERNIGHT FUNDS) Please click here",
+   "start": 3458,
+   "end": 3605,
+   "topics": [
+    "nav"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "nav",
+   "value": "200",
+   "unit": "inr_lakh",
+   "excerpt": "For example, if the market value of securities of a mutual fund scheme is ₹200 lakh and the mutual fund has issued 10 lakh units of ₹ 10 each to the investors, then the NAV per unit of the fund is ₹ 20 (i.e., ₹200 lakh/10 lakh).",
+   "section": "WHAT IS NAV?",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": true,
+   "has_conditions": true,
+   "start": 266,
+   "end": 494
+  },
+  {
+   "topic": "nav",
+   "value": "10",
+   "unit": "inr",
+   "excerpt": "For example, if the market value of securities of a mutual fund scheme is ₹200 lakh and the mutual fund has issued 10 lakh units of ₹ 10 each to the investors, then the NAV per unit of the fund is ₹ 20 (i.e., ₹200 lakh/10 lakh).",
+   "section": "WHAT IS NAV?",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": true,
+   "has_conditions": true,
+   "start": 266,
+   "end": 494
+  },
+  {
+   "topic": "nav",
+   "value": "20",
+   "unit": "inr",
+   "excerpt": "For example, if the market value of securities of a mutual fund scheme is ₹200 lakh and the mutual fund has issued 10 lakh units of ₹ 10 each to the investors, then the NAV per unit of the fund is ₹ 20 (i.e., ₹200 lakh/10 lakh).",
+   "section": "WHAT IS NAV?",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": true,
+   "has_conditions": true,
+   "start": 266,
+   "end": 494
+  },
+  {
+   "topic": "nav",
+   "value": "200",
+   "unit": "inr_lakh",
+   "excerpt": "For example, if the market value of securities of a mutual fund scheme is ₹200 lakh and the mutual fund has issued 10 lakh units of ₹ 10 each to the investors, then the NAV per unit of the fund is ₹ 20 (i.e., ₹200 lakh/10 lakh).",
+   "section": "WHAT IS NAV?",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": true,
+   "has_conditions": true,
+   "start": 266,
+   "end": 494
+  },
+  {
+   "topic": "exit_load",
+   "value": "10",
+   "unit": "inr",
+   "excerpt": "Redemption Price = Applicable NAV*(1- Exit Load, if any) For Example: If the Applicable NAV is ₹10 and Exit Load is 2%, then the Redemption Price will be = ₹10* (1-0.02) = ₹9.80",
+   "section": "Repurchase/Redemption Price",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": true,
+   "has_conditions": true,
+   "start": 2642,
+   "end": 2819
+  },
+  {
+   "topic": "exit_load",
+   "value": "2",
+   "unit": "percent",
+   "excerpt": "Redemption Price = Applicable NAV*(1- Exit Load, if any) For Example: If the Applicable NAV is ₹10 and Exit Load is 2%, then the Redemption Price will be = ₹10* (1-0.02) = ₹9.80",
+   "section": "Repurchase/Redemption Price",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": true,
+   "has_conditions": true,
+   "start": 2642,
+   "end": 2819
+  },
+  {
+   "topic": "exit_load",
+   "value": "10",
+   "unit": "inr",
+   "excerpt": "Redemption Price = Applicable NAV*(1- Exit Load, if any) For Example: If the Applicable NAV is ₹10 and Exit Load is 2%, then the Redemption Price will be = ₹10* (1-0.02) = ₹9.80",
+   "section": "Repurchase/Redemption Price",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": true,
+   "has_conditions": true,
+   "start": 2642,
+   "end": 2819
+  },
+  {
+   "topic": "exit_load",
+   "value": "9.80",
+   "unit": "inr",
+   "excerpt": "Redemption Price = Applicable NAV*(1- Exit Load, if any) For Example: If the Applicable NAV is ₹10 and Exit Load is 2%, then the Redemption Price will be = ₹10* (1-0.02) = ₹9.80",
+   "section": "Repurchase/Redemption Price",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": true,
+   "has_conditions": true,
+   "start": 2642,
+   "end": 2819
+  },
+  {
+   "topic": "redemption",
+   "value": "95",
+   "unit": "percent",
+   "excerpt": "As per SEBI (Mutual Funds) Regulations, 1996, in respect of Open-Ended Schemes, Repurchase Price (commonly referred to as Redemption price) shall not be lower than 95% of NAV.",
+   "section": "Repurchase/Redemption Price",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 3137,
+   "end": 3312
+  }
+ ],
+ "content_sha256": "d1633018d19c990e2e55eb2c0e2d52a3c026465b766ecfe6102f32375013fa13"
+}

@@ -1,0 +1,362 @@
+{
+  "label": "ISOLATED PHASE 7 DEMONSTRATION — real historical reviews (historical, not current), real verified official corpus and index; SYNTHETIC investor questions; TEST approvals by an authenticated test operator (not production human approvals); dry-run and MOCKED MCP delivery through an in-process fake transport. Genuine external operations: 0.",
+  "generated_at": "2026-12-07T17:44:36+00:00",
+  "week": "2026-W38",
+  "evaluation_db": "phase7_demo_20261207T174435Z.db",
+  "copied_from_runtime_read_only": {
+    "sources": 16,
+    "source_revisions": 30,
+    "review_imports": 2,
+    "reviews": 73
+  },
+  "operator": {
+    "approver_id": "test-operator:demo-reviewer",
+    "kind": "test_operator",
+    "authentication": "PBKDF2 test credential + server-side session"
+  },
+  "steps": {
+    "1_five_questions_trigger_recurring_entry": {
+      "asked": 5,
+      "kinds": [
+        "factual",
+        "factual",
+        "factual",
+        "factual",
+        "factual"
+      ],
+      "recurring": [
+        {
+          "label": "KYC documents (general)",
+          "count": 5
+        }
+      ]
+    },
+    "2_pulse_word_limit": {
+      "word_count": 229,
+      "limit": 250,
+      "status": "in_review",
+      "quotes": 3,
+      "actions": 3
+    },
+    "3_explainer_structure": {
+      "bullets": 4,
+      "official_links": 2,
+      "sources": [
+        {
+          "source_id": "sebi-kyc",
+          "url": "https://investor.sebi.gov.in/kyc.html",
+          "revision": 1
+        },
+        {
+          "source_id": "amfi-kyc",
+          "url": "https://www.amfiindia.com/kyc",
+          "revision": 1
+        }
+      ]
+    },
+    "4_explainer_initially_pending": {
+      "status": "in_review",
+      "blockers": [],
+      "reuse_before_approval": "explainer_pending"
+    },
+    "5_test_approval_via_service": {
+      "approval_id": "apr_bxbqjruyzgmokhvwkgompmwgmofn",
+      "approver_id": "test-operator:demo-reviewer",
+      "kind": "test_operator",
+      "decided_via": "approval_service:v1",
+      "bound_revision": 1,
+      "bound_sha256_matches": true,
+      "label": "TEST approval (authenticated test operator), not a production approval"
+    },
+    "6_reuse_zero_fresh_retrieval": {
+      "generation": "canonical_reuse",
+      "fresh_retrieval_calls": 0,
+      "reuse_decision": "accepted",
+      "reuse_reason": "approved_current_applicable"
+    },
+    "7_one_official_citation": {
+      "visible_citations": 1,
+      "citation_url": "https://investor.sebi.gov.in/kyc.html",
+      "sentences": 1
+    },
+    "8_independent_review": {
+      "verdicts": [
+        "pass"
+      ],
+      "draft_status": "in_review",
+      "awaits_its_own_approval": true
+    },
+    "9_scenario_a_edit_draft_a": {
+      "attempts": [],
+      "applied": true,
+      "to_revision": 2,
+      "invalidated_approvals": 1,
+      "db_diff": {
+        "reply_drafts": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "dft_bvjilnozzjxwmnkgwdwurrmmgbhr|qst_brlbxkibbhhuxijhqmzhhodqfwxc"
+          ]
+        },
+        "reply_draft_revisions": {
+          "added": [
+            "dft_bvjilnozzjxwmnkgwdwurrmmgbhr|2"
+          ],
+          "removed": [],
+          "changed": []
+        },
+        "approval_records": {
+          "added": [
+            "apr_wupbiyedwqmnixguxygawqyomdz|content_approval"
+          ],
+          "removed": [],
+          "changed": [
+            "apr_bdjvfautqhroezauahbyflqjmpsa|content_approval"
+          ]
+        },
+        "revision_edits": {
+          "added": [
+            "edt_bqjqixbnzwuadkuosqltcpwkfkpl|reply_draft"
+          ],
+          "removed": [],
+          "changed": []
+        }
+      },
+      "only_draft_a_changed": true,
+      "draft_b_unchanged": true,
+      "unsafe_edits_rejected": {
+        "ungrounded": [
+          "sentence_not_grounded_in_cited_source"
+        ],
+        "advice": [
+          "sentence_not_grounded_in_cited_source"
+        ]
+      }
+    },
+    "10_scenarios_b_c_decisions_isolated": {
+      "approve_draft_a": {
+        "db_diff": {
+          "investor_questions": {
+            "added": [],
+            "removed": [],
+            "changed": [
+              "qst_brlbxkibbhhuxijhqmzhhodqfwxc|occ_brlbxkibbhhuxijhqmzhhodqfwxc"
+            ]
+          },
+          "reply_drafts": {
+            "added": [],
+            "removed": [],
+            "changed": [
+              "dft_bvjilnozzjxwmnkgwdwurrmmgbhr|qst_brlbxkibbhhuxijhqmzhhodqfwxc"
+            ]
+          },
+          "approval_records": {
+            "added": [],
+            "removed": [],
+            "changed": [
+              "apr_wupbiyedwqmnixguxygawqyomdz|content_approval"
+            ]
+          }
+        },
+        "only_draft_a_changed": true,
+        "external_calls": 0
+      },
+      "reject_draft_b": {
+        "db_diff": {
+          "investor_questions": {
+            "added": [],
+            "removed": [],
+            "changed": [
+              "qst_bxmrygxqwwhiwmdtlpaaroeavwlu|occ_bxmrygxqwwhiwmdtlpaaroeavwlu"
+            ]
+          },
+          "reply_drafts": {
+            "added": [],
+            "removed": [],
+            "changed": [
+              "dft_ygtnduqeeoohmebsuqktbbyzlpz|qst_bxmrygxqwwhiwmdtlpaaroeavwlu"
+            ]
+          },
+          "approval_records": {
+            "added": [],
+            "removed": [],
+            "changed": [
+              "apr_xcrihzeigkoqydxqntnsixehryt|content_approval"
+            ]
+          }
+        },
+        "only_draft_b_changed": true,
+        "external_calls": 0
+      }
+    },
+    "10b_approve_pulse_isolated": {
+      "db_diff": {
+        "weekly_pulses": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "pls_bmgjsdxrbfejbhzjshtknsugqoen|wrun_brpafwgrcxifgjdkvjhiajuygmac"
+          ]
+        },
+        "approval_records": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "apr_cbgosntydbskdxryswpkiddsmcp|content_approval"
+          ]
+        }
+      },
+      "only_pulse_changed": true,
+      "external_calls": 0
+    },
+    "11_docs_authorized_independently": {
+      "authorization_id": "apr_ibiegzfzyracsreawugiweodckj",
+      "payload_sha256": "8bed9de02fd046101954c20bf27770ff359289acb55a253449b7b934e8b40d8a",
+      "destination": "Google Doc …xxxx (configured)",
+      "package": [
+        {
+          "label": "Weekly pulse 2026-W38",
+          "revision": 1,
+          "state": "content_approved",
+          "included": true
+        },
+        {
+          "label": "Explainer topic general.trading_charges_unclear",
+          "revision": 0,
+          "state": "blocked:missing_official_sources,no_registered_source_for_trading_charges",
+          "included": false
+        },
+        {
+          "label": "Explainer general.kyc",
+          "revision": 1,
+          "state": "approved",
+          "included": true
+        }
+      ],
+      "external_calls_after_authorization": 0
+    },
+    "12_gmail_remains_unauthorized": {
+      "gmail_authorization": null
+    },
+    "13_docs_dry_run_and_mocked_execution": {
+      "dry_run": {
+        "status": "dry_run_completed",
+        "delivered": false,
+        "network_requests": 0
+      },
+      "mocked_live": {
+        "status": "succeeded",
+        "label": "MOCKED (fake MCP transport)",
+        "tools_called": [
+          "google_docs_append_content"
+        ],
+        "arguments_equal_preview": true
+      }
+    },
+    "14_gmail_requires_separate_authorization": {
+      "docs_authorization_reuse": [
+        "already_executed"
+      ],
+      "gmail_authorization_id": "apr_bgmjgftbanfwrpeeetvwmfvuschr",
+      "distinct": true,
+      "tools_called_so_far": [
+        "google_docs_append_content"
+      ]
+    },
+    "scenario_d_edit_approved_pulse": {
+      "new_revision": 2,
+      "invalidated_approvals": 2,
+      "approval_states": {
+        "pulse_content_r1": "invalidated",
+        "docs_authorization_r1": "consumed",
+        "gmail_authorization_r1": "invalidated"
+      },
+      "stale_gmail_execution": [
+        "authorization_invalidated"
+      ],
+      "historical_execution_records_intact": true
+    },
+    "15_gmail_draft_only": {
+      "status": "succeeded",
+      "label": "MOCKED (fake MCP transport)",
+      "tool": "gmail_create_draft",
+      "subject": "[Draft] Groww weekly review pulse 2026-W38 (historical dataset)",
+      "pulse_revision": 2,
+      "arguments_equal_preview": true,
+      "send_tool_called": false
+    },
+    "16_duplicate_execution_prevented": {
+      "refusals": {
+        "docs": [
+          "already_executed"
+        ],
+        "gmail": [
+          "already_executed"
+        ]
+      },
+      "tool_calls_total": 2,
+      "ledger": [
+        {
+          "action_type": "google_docs_append",
+          "mode": "dry_run",
+          "status": "dry_run_completed",
+          "attempt": 1,
+          "content_revision": 1
+        },
+        {
+          "action_type": "google_docs_append",
+          "mode": "live",
+          "status": "succeeded",
+          "attempt": 1,
+          "content_revision": 1
+        },
+        {
+          "action_type": "gmail_create_draft",
+          "mode": "live",
+          "status": "succeeded",
+          "attempt": 1,
+          "content_revision": 2
+        }
+      ]
+    },
+    "17_privacy_canaries_absent": {
+      "canary_questions": 10,
+      "accepted_after_redaction": 10,
+      "rejected_unsafe_edits": 10,
+      "leak_counts": {
+        "outbound_mcp_requests": 0,
+        "previews": 0,
+        "logs": 0,
+        "table:reviews": 0,
+        "table:investor_questions": 0,
+        "table:reply_drafts": 0,
+        "table:reply_draft_revisions": 0,
+        "table:weekly_runs": 0,
+        "table:weekly_pulses": 0,
+        "table:canonical_explainers": 0,
+        "table:approval_records": 0,
+        "table:external_executions": 0,
+        "table:revision_edits": 0,
+        "table:operator_sessions": 0,
+        "table:operator_auth_events": 0,
+        "table:reviewer_findings": 0,
+        "table:pulse_action_ideas": 0,
+        "table:canonical_reuse_log": 0
+      },
+      "all_absent": true
+    }
+  },
+  "totals": {
+    "test_approvals": 4,
+    "action_authorizations": 3,
+    "dry_run_executions": 1,
+    "mocked_live_executions": 2,
+    "fake_transport_tool_calls": [
+      "google_docs_append_content",
+      "gmail_create_draft"
+    ],
+    "genuine_external_operations": 0,
+    "generated_at_utc": "2026-12-07T17:44:39+00:00"
+  }
+}

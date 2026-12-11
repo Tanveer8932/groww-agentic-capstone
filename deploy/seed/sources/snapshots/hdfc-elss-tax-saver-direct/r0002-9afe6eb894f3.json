@@ -1,0 +1,608 @@
+{
+ "snapshot_format": 1,
+ "source_id": "hdfc-elss-tax-saver-direct",
+ "revision": 2,
+ "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+ "title": "HDFC ELSS Tax Saver Fund - Direct Plan (scheme page)",
+ "publisher": "HDFC Mutual Fund",
+ "category": "scheme_page",
+ "corpus_origin": "reconstructed_replacement",
+ "scheme_id": "hdfc-elss-tax-saver",
+ "scheme_name": "HDFC ELSS Tax Saver Fund",
+ "plan_type": "direct",
+ "extractor_version": "extract-2",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "interactive_form_content_not_extracted",
+  "link_text_dropped",
+  "out_of_scope_section",
+  "placeholder_value",
+  "promotional_content"
+ ],
+ "excluded_counts": {
+  "out_of_scope_section": 27,
+  "placeholder_value": 3,
+  "promotional_content": 2
+ },
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "plan_in_page_title": "direct",
+ "first_fetched_at": "2026-12-06T16:17:02.569760Z",
+ "raw_sha256": "33d157d18f02925955212200fb34aaf1895f2e68ad4a4dd423f01591fe9c228d",
+ "canonical_text": "HDFC ELSS - Tax Saver Fund\nAbout HDFC ELSS - Tax Saver Fund\nAn Open-ended Equity Linked Savings Scheme with a statutory lock in of 3 years and tax benefit.\nThe fund invests 80-100% of its portfolio in equity or equity related instruments.The equity strategy aims to provide long term capital appreciation from a reasonably diversified portfolio consisting of mid cap and large cap companies which:\nare likely to achive above average growth than the industry,\nenjoy distinct competetive advantages,\nhave superior financial strenghts.\nInception Date\nInception Date: 01/01/2013\nMin SIP\nMin SIP: ₹ 500\nEntry Load\nAn entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.\nTER\nThe Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.\nIncluding Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio\nTER: 1.18\nLock in\nA lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.\nLock in: 3 years\nNAV\nNet Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.\nNAV: AUM (30/11/2026)\nAssets Under Management (AUM) is the total market value of all assets that a Mutual Fund manages on behalf of its investors.\nNAV: ₹16,845.53 Cr.\nFAQs\nInvestors can apply for their transactions requests either offline or electronically using the relevant application / transaction request forms available on our website or at any of our Officials Points of Acceptance. The application form/transaction slip for subscription/ redemption/ switches can be submitted at our Official Points of Acceptances whose addresses are available on the website of the AMC. These include: 1. AMC / RTA’s branches i.e. Investor Services Centres* 2. HDFC MF website and App/ RTA website for Investors to transact 3. MFSS/BSE StAR MF/NMF II platforms of the Stock Exchanges(s) 4. Authorized Points of Service of MF Utilities India Private Limited (MFUI) 5. Channel partners/ Distributors/ RIAs/ Portfolio Managers/Execution Only Platforms (EOPs) who have tied up with the AMC 6. MF Central * Note: Business Centres i.e. Sales offices of HDFC AMC are not Official Points of Acceptance of transactions. Please refer offer documents for more details.\nYes, SIP as well as Lump Sum investments are permitted with the minimum application amount being ₹500. Any additional purchase must have a minimum amount of ₹500. The SIP and Lumpsum are available in direct and regular plan with both Growth and IDCW option.\nUnits of the scheme can be redeemed/switched out on any Business day at NAV based prices. For Redemption (including switch-out) applications • In respect of valid applications received upto 3 p.m. on a Business Day by the Fund, same day's closing NAV shall be applicable. • In respect of valid applications received after 3 p.m. on a Business Day by the Fund, the closing NAV of the next Business Day shall be applicable.\nTransactions through online facilities / electronic modes:\nThe time of transaction done through various online facilities / electronic modes offered by the AMC, for the purpose of determining the applicability of NAV, would be the time when the request for purchase / sale / switch of units is received in the servers of AMC/RTA. The AMC has the right to amend cut off timings subject to SEBI (MF) Regulations for the smooth and efficient functioning of the Scheme.",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund"
+   ],
+   "text": "HDFC ELSS - Tax Saver Fund",
+   "start": 0,
+   "end": 26,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund"
+   ],
+   "text": "About HDFC ELSS - Tax Saver Fund",
+   "start": 27,
+   "end": 59,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund"
+   ],
+   "text": "An Open-ended Equity Linked Savings Scheme with a statutory lock in of 3 years and tax benefit.",
+   "start": 60,
+   "end": 155,
+   "topics": [
+    "lock_in",
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund"
+   ],
+   "text": "The fund invests 80-100% of its portfolio in equity or equity related instruments.The equity strategy aims to provide long term capital appreciation from a reasonably diversified portfolio consisting of mid cap and large cap companies which:",
+   "start": 156,
+   "end": 397,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund"
+   ],
+   "text": "are likely to achive above average growth than the industry,",
+   "start": 398,
+   "end": 458,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund"
+   ],
+   "text": "enjoy distinct competetive advantages,",
+   "start": 459,
+   "end": 497,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund"
+   ],
+   "text": "have superior financial strenghts.",
+   "start": 498,
+   "end": 532,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "Inception Date"
+   ],
+   "text": "Inception Date",
+   "start": 533,
+   "end": 547,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "Inception Date"
+   ],
+   "text": "Inception Date: 01/01/2013",
+   "start": 548,
+   "end": 574,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "Min SIP"
+   ],
+   "text": "Min SIP",
+   "start": 575,
+   "end": 582,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "Min SIP"
+   ],
+   "text": "Min SIP: ₹ 500",
+   "start": 583,
+   "end": 597,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "Entry Load"
+   ],
+   "text": "Entry Load",
+   "start": 598,
+   "end": 608,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "Entry Load"
+   ],
+   "text": "An entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.",
+   "start": 609,
+   "end": 871,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "TER"
+   ],
+   "text": "TER",
+   "start": 872,
+   "end": 875,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "TER"
+   ],
+   "text": "The Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.",
+   "start": 876,
+   "end": 1130,
+   "topics": [
+    "expense_ratio",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "TER"
+   ],
+   "text": "Including Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio",
+   "start": 1131,
+   "end": 1257,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "TER"
+   ],
+   "text": "TER: 1.18",
+   "start": 1258,
+   "end": 1267,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "Lock in"
+   ],
+   "text": "Lock in",
+   "start": 1268,
+   "end": 1275,
+   "topics": [
+    "lock_in"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "Lock in"
+   ],
+   "text": "A lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.",
+   "start": 1276,
+   "end": 1475,
+   "topics": [
+    "lock_in",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "Lock in"
+   ],
+   "text": "Lock in: 3 years",
+   "start": 1476,
+   "end": 1492,
+   "topics": [
+    "lock_in"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "NAV"
+   ],
+   "text": "NAV",
+   "start": 1493,
+   "end": 1496,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "NAV"
+   ],
+   "text": "Net Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.",
+   "start": 1497,
+   "end": 1663,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "NAV"
+   ],
+   "text": "NAV: AUM (30/11/2026)",
+   "start": 1664,
+   "end": 1685,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "NAV"
+   ],
+   "text": "Assets Under Management (AUM) is the total market value of all assets that a Mutual Fund manages on behalf of its investors.",
+   "start": 1686,
+   "end": 1810,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "About HDFC ELSS - Tax Saver Fund",
+    "NAV"
+   ],
+   "text": "NAV: ₹16,845.53 Cr.",
+   "start": 1811,
+   "end": 1830,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "FAQs"
+   ],
+   "text": "FAQs",
+   "start": 1831,
+   "end": 1835,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "FAQs"
+   ],
+   "text": "Investors can apply for their transactions requests either offline or electronically using the relevant application / transaction request forms available on our website or at any of our Officials Points of Acceptance. The application form/transaction slip for subscription/ redemption/ switches can be submitted at our Official Points of Acceptances whose addresses are available on the website of the AMC. These include: 1. AMC / RTA’s branches i.e. Investor Services Centres* 2. HDFC MF website and App/ RTA website for Investors to transact 3. MFSS/BSE StAR MF/NMF II platforms of the Stock Exchanges(s) 4. Authorized Points of Service of MF Utilities India Private Limited (MFUI) 5. Channel partners/ Distributors/ RIAs/ Portfolio Managers/Execution Only Platforms (EOPs) who have tied up with the AMC 6. MF Central * Note: Business Centres i.e. Sales offices of HDFC AMC are not Official Points of Acceptance of transactions. Please refer offer documents for more details.",
+   "start": 1836,
+   "end": 2813,
+   "topics": [
+    "redemption"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "FAQs"
+   ],
+   "text": "Yes, SIP as well as Lump Sum investments are permitted with the minimum application amount being ₹500. Any additional purchase must have a minimum amount of ₹500. The SIP and Lumpsum are available in direct and regular plan with both Growth and IDCW option.",
+   "start": 2814,
+   "end": 3071,
+   "topics": [
+    "minimum_investment",
+    "plan_identity"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "FAQs"
+   ],
+   "text": "Units of the scheme can be redeemed/switched out on any Business day at NAV based prices. For Redemption (including switch-out) applications • In respect of valid applications received upto 3 p.m. on a Business Day by the Fund, same day's closing NAV shall be applicable. • In respect of valid applications received after 3 p.m. on a Business Day by the Fund, the closing NAV of the next Business Day shall be applicable.",
+   "start": 3072,
+   "end": 3493,
+   "topics": [
+    "redemption",
+    "nav"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "FAQs"
+   ],
+   "text": "Transactions through online facilities / electronic modes:",
+   "start": 3494,
+   "end": 3552,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC ELSS - Tax Saver Fund",
+    "FAQs"
+   ],
+   "text": "The time of transaction done through various online facilities / electronic modes offered by the AMC, for the purpose of determining the applicability of NAV, would be the time when the request for purchase / sale / switch of units is received in the servers of AMC/RTA. The AMC has the right to amend cut off timings subject to SEBI (MF) Regulations for the smooth and efficient functioning of the Scheme.",
+   "start": 3553,
+   "end": 3959,
+   "topics": [
+    "redemption",
+    "nav"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "lock_in",
+   "value": "3",
+   "unit": "years",
+   "excerpt": "An Open-ended Equity Linked Savings Scheme with a statutory lock in of 3 years and tax benefit.",
+   "section": "About HDFC ELSS - Tax Saver Fund",
+   "scheme_id": "hdfc-elss-tax-saver",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 60,
+   "end": 155
+  },
+  {
+   "topic": "general",
+   "value": "100",
+   "unit": "percent",
+   "excerpt": "The fund invests 80-100% of its portfolio in equity or equity related instruments.The equity strategy aims to provide long term capital appreciation from a reasonably diversified portfolio consisting of mid cap and large cap companies which:",
+   "section": "About HDFC ELSS - Tax Saver Fund",
+   "scheme_id": "hdfc-elss-tax-saver",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 156,
+   "end": 397
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "500",
+   "unit": "inr",
+   "excerpt": "Min SIP: ₹ 500",
+   "section": "Min SIP",
+   "scheme_id": "hdfc-elss-tax-saver",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 583,
+   "end": 597
+  },
+  {
+   "topic": "expense_ratio",
+   "value": "1.18",
+   "unit": "unstated",
+   "excerpt": "TER: 1.18",
+   "section": "TER",
+   "scheme_id": "hdfc-elss-tax-saver",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 1258,
+   "end": 1267
+  },
+  {
+   "topic": "lock_in",
+   "value": "3",
+   "unit": "years",
+   "excerpt": "Lock in: 3 years",
+   "section": "Lock in",
+   "scheme_id": "hdfc-elss-tax-saver",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 1476,
+   "end": 1492
+  },
+  {
+   "topic": "nav",
+   "value": "16,845.53",
+   "unit": "inr_cr",
+   "excerpt": "NAV: ₹16,845.53 Cr.",
+   "section": "NAV",
+   "scheme_id": "hdfc-elss-tax-saver",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 1811,
+   "end": 1830
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "500",
+   "unit": "inr",
+   "excerpt": "Yes, SIP as well as Lump Sum investments are permitted with the minimum application amount being ₹500.",
+   "section": "FAQs",
+   "scheme_id": "hdfc-elss-tax-saver",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 2814,
+   "end": 2916
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "500",
+   "unit": "inr",
+   "excerpt": "Any additional purchase must have a minimum amount of ₹500.",
+   "section": "FAQs",
+   "scheme_id": "hdfc-elss-tax-saver",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 2917,
+   "end": 2976
+  }
+ ],
+ "content_sha256": "9afe6eb894f35f84a9993e388390066dac764a945829f2be28615799b1b2da6d"
+}

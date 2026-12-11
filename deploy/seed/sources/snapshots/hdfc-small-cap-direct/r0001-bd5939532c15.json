@@ -1,0 +1,1404 @@
+{
+ "snapshot_format": 1,
+ "source_id": "hdfc-small-cap-direct",
+ "revision": 1,
+ "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+ "title": "HDFC Small Cap Fund - Direct Plan (scheme page)",
+ "publisher": "HDFC Mutual Fund",
+ "category": "scheme_page",
+ "corpus_origin": "reconstructed_replacement",
+ "scheme_id": "hdfc-small-cap",
+ "scheme_name": "HDFC Small Cap Fund",
+ "plan_type": "direct",
+ "extractor_version": "extract-1",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "interactive_form_content_not_extracted",
+  "link_text_dropped",
+  "performance_content"
+ ],
+ "excluded_counts": {
+  "performance_content": 3
+ },
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "first_fetched_at": "2026-12-06T16:14:30.117368Z",
+ "raw_sha256": "0984af7560303d5b264497a2574a6b521d420776d9f05b1edd10d3078ee2dd11",
+ "canonical_text": "HDFC Small Cap Fund\nAbout HDFC Small Cap Fund\nAn open ended equity scheme predominantly investing in small cap stocks\nWhat is HDFC Small Cap Fund?\nHDFC Small Cap Fund is an open-ended equity mutual fund scheme that predominantly invests in small-cap companies. Small-cap companies typically represent emerging businesses with strong growth potential.\nBy investing in a diversified portfolio of small-cap stocks, the fund aims to identify companies with scalable business models and participate in their long-term growth journey.\nInvestment Objective is to provide long-term capital appreciation/ income by investing predominantly in small-cap companies. There is no assurance that the investment objective of the scheme will be achieved.\nInvestment Strategy of HDFC Small Cap Fund\nHDFC Small Cap Fund focuses on identifying high-quality small-cap companies with long-term growth potential trading at reasonable valuations.\nThe portfolio construction emphasizes\nBottom-up stock selection based on company fundamentals\nFocus on quality companies, with sound financial strength and reasonable return on equity\nDiversification across sectors and industries\nInvest at sensible valuations in companies trading at reasonable multiples\nWhy invest in HDFC Small Cap Fund?\nUntapped Universe: With more than 1000 companies beyond the top 250 by market cap, the small-cap space offers a wider scope for alpha generation.\nUnder-Researched = Opportunity: Many small-cap stocks are less tracked by analysts, allowing fund managers to identify mispriced winners early.\nPotential Re-rating: As small companies grow, they attract institutional interest and better coverage, often leading to higher valuations.\nProven Strategy: The fund has a 17+ year track record of spotting scalable, quality small-cap businesses with sound management.\nSmart Diversification: Adds potential for high-growth to your portfolio, complementing large and mid-cap exposure of investors\nWho can consider HDFC Small Cap Fund?\nThis fund may suit investors who\nSeek long-term capital appreciation (5+ years)\nAre comfortable with short-term volatility\nWant exposure to emerging growth businesses\nAim to diversify across market-cap segments\nHow to start investing in HDFC Small Cap Fund?\nInvestors can start investing in HDFC Small Cap Fund through the following steps:\nComplete your KYC Keep PAN, Aadhaar and bank details ready.\nVisit HDFC Mutual Fund Website / App Go to the fund page and click Invest Now.\nChoose Investment Mode SIP – invest a fixed amount monthly Lump Sum – invest one time\nSelect Plan & Option Direct or Regular Plan Growth or IDCW option\nEnter Amount & Payment Details Set SIP date or make payment online.\nConfirm & Start Investing Your investment will be processed and units will be allotted.\nReturns\n17.53%\nInception Date\n01/01/2013\nMin SIP\n₹ 100\nWealth Creation\n3 Years and above\nEntry Load\nAn entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.\nTER\nThe Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.\nIncluding Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio\n0.79\nLock in\nA lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.\nNAV NA\nNet Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.\nNA\nAUM (30/11/2026)\nAssets Under Management (AUM) is the total market value of all assets that a Mutual Fund manages on behalf of its investors.\n₹40,825.89 Cr.\nBenchmark\nA benchmark is a standard market index used to compare a Fund’s performance. It helps investors know whether the Fund is performing better, worse, or similar to the market.\nBSE 250 SmallCap Index (Total Returns Index)\nBenchmark Performance\nScheme Returns (%)\nScheme Returns (Rs.)\nBenchmark (Rs.)#\nAdditional Benchmark (Rs.)##\nPortfolio Allocation & Top Holdings\nAs on 31 Oct 2026\nExit Load\nIn respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched out within 1 year from the date of allotment.\nNo Exit Load is payable if Units are redeemed / switched out after 1 year from the date of allotment.\nProduct Suitability\nThis product is suitable for investors who are seeking~\nto generate long-term capital appreciation/income\ninvestments predominantly in Small-Cap companies\n~Investors should consult their financial advisers if in doubt about whether the product is suitable for them.\nFAQs\nA small-cap fund invests mainly in companies ranked beyond the top 250 by market capitalization.\nSmall-cap funds tend to be more volatile but may offer higher growth potential over the long term.\nTypically 5 years or more.\nYes, if they understand equity market volatility and invest for long-term goals.\nSIP helps average costs and reduce timing risk.\nPrimarily yes, but it can allocate a portion to large and mid caps for flexibility.\nIt can form part of a diversified long-term retirement portfolio but is typically not a standalone option.\nIt aims to enhance long-term growth potential within a diversified equity portfolio.\nHDFC Small Cap Fund is benchmarked against BSE 250 SmallCap Index (TRI)\nRs.100/- and any amount thereafter\nA small-cap fund invests primarily in smaller companies, whereas large-cap funds invest mainly in well-established companies with larger market capitalisation. Small-cap funds may offer higher growth potential but can also experience higher volatility.",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "HDFC Small Cap Fund"
+   ],
+   "text": "HDFC Small Cap Fund",
+   "start": 0,
+   "end": 19,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "About HDFC Small Cap Fund"
+   ],
+   "text": "About HDFC Small Cap Fund",
+   "start": 20,
+   "end": 45,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "About HDFC Small Cap Fund"
+   ],
+   "text": "An open ended equity scheme predominantly investing in small cap stocks",
+   "start": 46,
+   "end": 117,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "What is HDFC Small Cap Fund?"
+   ],
+   "text": "What is HDFC Small Cap Fund?",
+   "start": 118,
+   "end": 146,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "What is HDFC Small Cap Fund?"
+   ],
+   "text": "HDFC Small Cap Fund is an open-ended equity mutual fund scheme that predominantly invests in small-cap companies. Small-cap companies typically represent emerging businesses with strong growth potential.",
+   "start": 147,
+   "end": 350,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "What is HDFC Small Cap Fund?"
+   ],
+   "text": "By investing in a diversified portfolio of small-cap stocks, the fund aims to identify companies with scalable business models and participate in their long-term growth journey.",
+   "start": 351,
+   "end": 528,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "What is HDFC Small Cap Fund?"
+   ],
+   "text": "Investment Objective is to provide long-term capital appreciation/ income by investing predominantly in small-cap companies. There is no assurance that the investment objective of the scheme will be achieved.",
+   "start": 529,
+   "end": 737,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Investment Strategy of HDFC Small Cap Fund"
+   ],
+   "text": "Investment Strategy of HDFC Small Cap Fund",
+   "start": 738,
+   "end": 780,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Investment Strategy of HDFC Small Cap Fund"
+   ],
+   "text": "HDFC Small Cap Fund focuses on identifying high-quality small-cap companies with long-term growth potential trading at reasonable valuations.",
+   "start": 781,
+   "end": 922,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Investment Strategy of HDFC Small Cap Fund",
+    "The portfolio construction emphasizes"
+   ],
+   "text": "The portfolio construction emphasizes",
+   "start": 923,
+   "end": 960,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Investment Strategy of HDFC Small Cap Fund",
+    "The portfolio construction emphasizes"
+   ],
+   "text": "Bottom-up stock selection based on company fundamentals",
+   "start": 961,
+   "end": 1016,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Investment Strategy of HDFC Small Cap Fund",
+    "The portfolio construction emphasizes"
+   ],
+   "text": "Focus on quality companies, with sound financial strength and reasonable return on equity",
+   "start": 1017,
+   "end": 1106,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Investment Strategy of HDFC Small Cap Fund",
+    "The portfolio construction emphasizes"
+   ],
+   "text": "Diversification across sectors and industries",
+   "start": 1107,
+   "end": 1152,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Investment Strategy of HDFC Small Cap Fund",
+    "The portfolio construction emphasizes"
+   ],
+   "text": "Invest at sensible valuations in companies trading at reasonable multiples",
+   "start": 1153,
+   "end": 1227,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Why invest in HDFC Small Cap Fund?"
+   ],
+   "text": "Why invest in HDFC Small Cap Fund?",
+   "start": 1228,
+   "end": 1262,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Why invest in HDFC Small Cap Fund?"
+   ],
+   "text": "Untapped Universe: With more than 1000 companies beyond the top 250 by market cap, the small-cap space offers a wider scope for alpha generation.",
+   "start": 1263,
+   "end": 1408,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Why invest in HDFC Small Cap Fund?"
+   ],
+   "text": "Under-Researched = Opportunity: Many small-cap stocks are less tracked by analysts, allowing fund managers to identify mispriced winners early.",
+   "start": 1409,
+   "end": 1552,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Why invest in HDFC Small Cap Fund?"
+   ],
+   "text": "Potential Re-rating: As small companies grow, they attract institutional interest and better coverage, often leading to higher valuations.",
+   "start": 1553,
+   "end": 1691,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Why invest in HDFC Small Cap Fund?"
+   ],
+   "text": "Proven Strategy: The fund has a 17+ year track record of spotting scalable, quality small-cap businesses with sound management.",
+   "start": 1692,
+   "end": 1819,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Why invest in HDFC Small Cap Fund?"
+   ],
+   "text": "Smart Diversification: Adds potential for high-growth to your portfolio, complementing large and mid-cap exposure of investors",
+   "start": 1820,
+   "end": 1946,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Who can consider HDFC Small Cap Fund?"
+   ],
+   "text": "Who can consider HDFC Small Cap Fund?",
+   "start": 1947,
+   "end": 1984,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Who can consider HDFC Small Cap Fund?",
+    "This fund may suit investors who"
+   ],
+   "text": "This fund may suit investors who",
+   "start": 1985,
+   "end": 2017,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Who can consider HDFC Small Cap Fund?",
+    "This fund may suit investors who"
+   ],
+   "text": "Seek long-term capital appreciation (5+ years)",
+   "start": 2018,
+   "end": 2064,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Who can consider HDFC Small Cap Fund?",
+    "This fund may suit investors who"
+   ],
+   "text": "Are comfortable with short-term volatility",
+   "start": 2065,
+   "end": 2107,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Who can consider HDFC Small Cap Fund?",
+    "This fund may suit investors who"
+   ],
+   "text": "Want exposure to emerging growth businesses",
+   "start": 2108,
+   "end": 2151,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Who can consider HDFC Small Cap Fund?",
+    "This fund may suit investors who"
+   ],
+   "text": "Aim to diversify across market-cap segments",
+   "start": 2152,
+   "end": 2195,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?"
+   ],
+   "text": "How to start investing in HDFC Small Cap Fund?",
+   "start": 2196,
+   "end": 2242,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?"
+   ],
+   "text": "Investors can start investing in HDFC Small Cap Fund through the following steps:",
+   "start": 2243,
+   "end": 2324,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?"
+   ],
+   "text": "Complete your KYC Keep PAN, Aadhaar and bank details ready.",
+   "start": 2325,
+   "end": 2384,
+   "topics": [
+    "kyc",
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?"
+   ],
+   "text": "Visit HDFC Mutual Fund Website / App Go to the fund page and click Invest Now.",
+   "start": 2385,
+   "end": 2463,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?"
+   ],
+   "text": "Choose Investment Mode SIP – invest a fixed amount monthly Lump Sum – invest one time",
+   "start": 2464,
+   "end": 2549,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?"
+   ],
+   "text": "Select Plan & Option Direct or Regular Plan Growth or IDCW option",
+   "start": 2550,
+   "end": 2615,
+   "topics": [
+    "scheme_category",
+    "plan_identity"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?"
+   ],
+   "text": "Enter Amount & Payment Details Set SIP date or make payment online.",
+   "start": 2616,
+   "end": 2683,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?"
+   ],
+   "text": "Confirm & Start Investing Your investment will be processed and units will be allotted.",
+   "start": 2684,
+   "end": 2771,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Returns"
+   ],
+   "text": "Returns",
+   "start": 2772,
+   "end": 2779,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Returns"
+   ],
+   "text": "17.53%",
+   "start": 2780,
+   "end": 2786,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Inception Date"
+   ],
+   "text": "Inception Date",
+   "start": 2787,
+   "end": 2801,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Inception Date"
+   ],
+   "text": "01/01/2013",
+   "start": 2802,
+   "end": 2812,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Min SIP"
+   ],
+   "text": "Min SIP",
+   "start": 2813,
+   "end": 2820,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Min SIP"
+   ],
+   "text": "₹ 100",
+   "start": 2821,
+   "end": 2826,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Wealth Creation"
+   ],
+   "text": "Wealth Creation",
+   "start": 2827,
+   "end": 2842,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Wealth Creation"
+   ],
+   "text": "3 Years and above",
+   "start": 2843,
+   "end": 2860,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Entry Load"
+   ],
+   "text": "Entry Load",
+   "start": 2861,
+   "end": 2871,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Entry Load"
+   ],
+   "text": "An entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.",
+   "start": 2872,
+   "end": 3134,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "TER"
+   ],
+   "text": "TER",
+   "start": 3135,
+   "end": 3138,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "TER"
+   ],
+   "text": "The Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.",
+   "start": 3139,
+   "end": 3393,
+   "topics": [
+    "expense_ratio",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "TER"
+   ],
+   "text": "Including Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio",
+   "start": 3394,
+   "end": 3520,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "TER"
+   ],
+   "text": "0.79",
+   "start": 3521,
+   "end": 3525,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Lock in"
+   ],
+   "text": "Lock in",
+   "start": 3526,
+   "end": 3533,
+   "topics": [
+    "lock_in"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Lock in"
+   ],
+   "text": "A lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.",
+   "start": 3534,
+   "end": 3733,
+   "topics": [
+    "lock_in",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "NAV NA"
+   ],
+   "text": "NAV NA",
+   "start": 3734,
+   "end": 3740,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "NAV NA"
+   ],
+   "text": "Net Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.",
+   "start": 3741,
+   "end": 3907,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "NA"
+   ],
+   "text": "NA",
+   "start": 3908,
+   "end": 3910,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "NA"
+   ],
+   "text": "AUM (30/11/2026)",
+   "start": 3911,
+   "end": 3927,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "NA"
+   ],
+   "text": "Assets Under Management (AUM) is the total market value of all assets that a Mutual Fund manages on behalf of its investors.",
+   "start": 3928,
+   "end": 4052,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "NA"
+   ],
+   "text": "₹40,825.89 Cr.",
+   "start": 4053,
+   "end": 4067,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Benchmark"
+   ],
+   "text": "Benchmark",
+   "start": 4068,
+   "end": 4077,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Benchmark"
+   ],
+   "text": "A benchmark is a standard market index used to compare a Fund’s performance. It helps investors know whether the Fund is performing better, worse, or similar to the market.",
+   "start": 4078,
+   "end": 4250,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "How to start investing in HDFC Small Cap Fund?",
+    "Benchmark"
+   ],
+   "text": "BSE 250 SmallCap Index (Total Returns Index)",
+   "start": 4251,
+   "end": 4295,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Benchmark Performance",
+   "start": 4296,
+   "end": 4317,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Scheme Returns (%)",
+   "start": 4318,
+   "end": 4336,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Scheme Returns (Rs.)",
+   "start": 4337,
+   "end": 4357,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Benchmark (Rs.)#",
+   "start": 4358,
+   "end": 4374,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Benchmark Performance"
+   ],
+   "text": "Additional Benchmark (Rs.)##",
+   "start": 4375,
+   "end": 4403,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Portfolio Allocation & Top Holdings"
+   ],
+   "text": "Portfolio Allocation & Top Holdings",
+   "start": 4404,
+   "end": 4439,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Portfolio Allocation & Top Holdings"
+   ],
+   "text": "As on 31 Oct 2026",
+   "start": 4440,
+   "end": 4457,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Exit Load"
+   ],
+   "text": "Exit Load",
+   "start": 4458,
+   "end": 4467,
+   "topics": [
+    "exit_load"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Exit Load"
+   ],
+   "text": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched out within 1 year from the date of allotment.",
+   "start": 4468,
+   "end": 4629,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Exit Load"
+   ],
+   "text": "No Exit Load is payable if Units are redeemed / switched out after 1 year from the date of allotment.",
+   "start": 4630,
+   "end": 4731,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Product Suitability"
+   ],
+   "text": "Product Suitability",
+   "start": 4732,
+   "end": 4751,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Product Suitability"
+   ],
+   "text": "This product is suitable for investors who are seeking~",
+   "start": 4752,
+   "end": 4807,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Product Suitability"
+   ],
+   "text": "to generate long-term capital appreciation/income",
+   "start": 4808,
+   "end": 4857,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Product Suitability"
+   ],
+   "text": "investments predominantly in Small-Cap companies",
+   "start": 4858,
+   "end": 4906,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "Product Suitability"
+   ],
+   "text": "~Investors should consult their financial advisers if in doubt about whether the product is suitable for them.",
+   "start": 4907,
+   "end": 5017,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "FAQs",
+   "start": 5018,
+   "end": 5022,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "A small-cap fund invests mainly in companies ranked beyond the top 250 by market capitalization.",
+   "start": 5023,
+   "end": 5119,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "Small-cap funds tend to be more volatile but may offer higher growth potential over the long term.",
+   "start": 5120,
+   "end": 5218,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "Typically 5 years or more.",
+   "start": 5219,
+   "end": 5245,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "Yes, if they understand equity market volatility and invest for long-term goals.",
+   "start": 5246,
+   "end": 5326,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "SIP helps average costs and reduce timing risk.",
+   "start": 5327,
+   "end": 5374,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "Primarily yes, but it can allocate a portion to large and mid caps for flexibility.",
+   "start": 5375,
+   "end": 5458,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "It can form part of a diversified long-term retirement portfolio but is typically not a standalone option.",
+   "start": 5459,
+   "end": 5565,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "It aims to enhance long-term growth potential within a diversified equity portfolio.",
+   "start": 5566,
+   "end": 5650,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "HDFC Small Cap Fund is benchmarked against BSE 250 SmallCap Index (TRI)",
+   "start": 5651,
+   "end": 5722,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "Rs.100/- and any amount thereafter",
+   "start": 5723,
+   "end": 5757,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Small Cap Fund",
+    "FAQs"
+   ],
+   "text": "A small-cap fund invests primarily in smaller companies, whereas large-cap funds invest mainly in well-established companies with larger market capitalisation. Small-cap funds may offer higher growth potential but can also experience higher volatility.",
+   "start": 5758,
+   "end": 6010,
+   "topics": [
+    "scheme_category"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "general",
+   "value": "17.53",
+   "unit": "percent",
+   "excerpt": "17.53%",
+   "section": "Returns",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 2780,
+   "end": 2786
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "₹ 100",
+   "section": "Min SIP",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 2821,
+   "end": 2826
+  },
+  {
+   "topic": "general",
+   "value": "3",
+   "unit": "years",
+   "excerpt": "3 Years and above",
+   "section": "Wealth Creation",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 2843,
+   "end": 2860
+  },
+  {
+   "topic": "general",
+   "value": "40,825.89",
+   "unit": "inr_cr",
+   "excerpt": "₹40,825.89 Cr.",
+   "section": "NA",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 4053,
+   "end": 4067
+  },
+  {
+   "topic": "exit_load",
+   "value": "1.00",
+   "unit": "percent",
+   "excerpt": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched out within 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 4468,
+   "end": 4629
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched out within 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 4468,
+   "end": 4629
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "No Exit Load is payable if Units are redeemed / switched out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 4630,
+   "end": 4731
+  },
+  {
+   "topic": "general",
+   "value": "5",
+   "unit": "years",
+   "excerpt": "Typically 5 years or more.",
+   "section": "FAQs",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 5219,
+   "end": 5245
+  },
+  {
+   "topic": "general",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "Rs.100/- and any amount thereafter",
+   "section": "FAQs",
+   "scheme_id": "hdfc-small-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 5723,
+   "end": 5757
+  }
+ ],
+ "content_sha256": "bd5939532c15d7e3bdc80bd71aab7fed7e1cc850660ab010bb4f98c30e0e26d8"
+}

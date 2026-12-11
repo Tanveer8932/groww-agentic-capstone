@@ -1,0 +1,40 @@
+# SYNTHETIC labelled question pairs — DEVELOPMENT set for calibrating the Phase 6 grouping
+# threshold. Written by the developer; the threshold is tuned against these pairs, so results on
+# this file are development metrics, never unseen evaluation. Label "same" = the two questions seek
+# substantially the same factual answer; "different" = materially different answers.
+version: 1
+kind: development
+pairs:
+  # ---- positives: the brief's exit-load paraphrases (HDFC Mid Cap, Direct)
+  - {id: p01, label: same, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "How much is the redemption charge for HDFC Mid Cap Direct?"}
+  - {id: p02, label: same, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "What fee applies when redeeming HDFC Mid Cap Direct Plan units?"}
+  - {id: p03, label: same, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "Tell me the exit-load conditions for HDFC Mid Cap Direct."}
+  - {id: p04, label: same, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "What are the withdrawal charges applicable to HDFC Mid Cap Fund Direct Plan?"}
+  - {id: p05, label: same, a: "How much is the redemption charge for HDFC Mid Cap Direct?", b: "What fee applies when redeeming HDFC Mid Cap Direct Plan units?"}
+  - {id: p06, label: same, a: "Tell me the exit-load conditions for HDFC Mid Cap Direct.", b: "What are the withdrawal charges applicable to HDFC Mid Cap Fund Direct Plan?"}
+  - {id: p07, label: same, a: "How much is the redemption charge for HDFC Mid Cap Direct?", b: "What are the withdrawal charges applicable to HDFC Mid Cap Fund Direct Plan?"}
+  - {id: p08, label: same, a: "What fee applies when redeeming HDFC Mid Cap Direct Plan units?", b: "Tell me the exit-load conditions for HDFC Mid Cap Direct."}
+  # ---- positives: KYC documents
+  - {id: p09, label: same, a: "What documents are required for KYC?", b: "Which documents do I need to submit for KYC?"}
+  - {id: p10, label: same, a: "What documents are required for KYC?", b: "What proofs are needed to complete mutual fund KYC?"}
+  - {id: p11, label: same, a: "Which documents do I need to submit for KYC?", b: "What proofs are needed to complete mutual fund KYC?"}
+  # ---- positives: minimum SIP, expense ratio, exact duplicates
+  - {id: p12, label: same, a: "What is the minimum SIP amount for HDFC Mid Cap Fund Direct Plan?", b: "What is the smallest SIP instalment allowed in HDFC Mid Cap Fund Direct Plan?"}
+  - {id: p13, label: same, a: "What is the expense ratio of HDFC Mid Cap Fund Direct Plan?", b: "What is the TER of HDFC Mid Cap Fund Direct Plan?"}
+  - {id: p14, label: same, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "What is the exit load of HDFC Mid Cap Fund Direct Plan?"}
+  - {id: p15, label: same, a: "What is an exit load?", b: "What does exit load mean?"}
+  # ---- negatives the partition must separate (brief examples)
+  - {id: n01, label: different, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "What is the exit load of HDFC Small Cap Fund Direct Plan?"}
+  - {id: n02, label: different, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "What is the exit load of HDFC Mid Cap Fund Regular Plan?"}
+  - {id: n03, label: different, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "What is the expense ratio of HDFC Mid Cap Fund Direct Plan?"}
+  - {id: n04, label: different, a: "What is the minimum SIP amount for HDFC Mid Cap Fund Direct Plan?", b: "What is the minimum lump sum investment for HDFC Mid Cap Fund Direct Plan?"}
+  - {id: n05, label: different, a: "What is an exit load?", b: "What is the exit load of HDFC Mid Cap Fund Direct Plan?"}
+  - {id: n06, label: different, a: "Should I invest in HDFC Mid Cap Fund Direct Plan?", b: "What is the exit load of HDFC Mid Cap Fund Direct Plan?"}
+  - {id: n07, label: different, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "What is the lock-in period of HDFC ELSS Tax Saver Fund Direct Plan?"}
+  # ---- negatives inside one partition (what the threshold must separate)
+  - {id: n08, label: different, a: "What is KYC?", b: "How do I modify my address in my KYC record?"}
+  - {id: n09, label: different, a: "How is NAV calculated?", b: "When is the NAV of a mutual fund declared?"}
+  - {id: n10, label: different, a: "What is the redemption process for mutual funds?", b: "What is the cut-off time for redemption requests?"}
+  - {id: n11, label: different, a: "What is an expense ratio?", b: "Is GST charged on top of the expense ratio?"}
+  - {id: n12, label: different, a: "What is KYC?", b: "Can one KYC be used across all mutual funds?"}
+  - {id: n13, label: different, a: "What is the exit load of HDFC Mid Cap Fund Direct Plan?", b: "Is exit load charged when I switch units of HDFC Mid Cap Fund Direct Plan?"}

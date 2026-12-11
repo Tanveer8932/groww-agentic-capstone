@@ -1,0 +1,270 @@
+{
+  "label": "Phase 8.1 closure — GENUINE live MCP operations (not mocked, not a demonstration). One real Google Docs append and one real Gmail draft (never sent) against the operator's deployed mcp-server-4, executed by the operator with `approvals execute --mode live --confirm-live` after Google OAuth re-authentication. Ledger rows copied read-only from the runtime database; destinations, document IDs, draft IDs and recipients are never stored (hashes/fingerprints only).",
+  "recorded_at_utc": "2026-12-10T08:27:58+00:00",
+  "run_date_utc": "2026-12-10",
+  "target": {
+    "type": "weekly_pulse",
+    "id": "wrun_utoubrwmtdvkotymthocwctowfr",
+    "content_revision": 1,
+    "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+    "note": "Historical review data (week 2026-W35); labelled historical."
+  },
+  "live_handshake_2026_12_10T08_10Z": {
+    "kind": "live handshake only (no tool call)",
+    "healthy": true,
+    "observed_tools": [
+      "gmail_create_draft",
+      "google_docs_append_content"
+    ],
+    "forbidden_tools_present": []
+  },
+  "summary": {
+    "google_docs_append": {
+      "live_attempts": 4,
+      "failed": 3,
+      "failed_error_codes": [
+        "GOOGLE_TOKEN_REFRESH_FAILED"
+      ],
+      "succeeded": 1,
+      "characters_appended": [
+        1621
+      ],
+      "response_status": [
+        "appended"
+      ]
+    },
+    "gmail_create_draft": {
+      "live_attempts": 1,
+      "succeeded": 1,
+      "response_status": [
+        "draft_created"
+      ],
+      "sent": false,
+      "sent_basis": "gmail_send_email is not in the client allowlist and was absent from the live tools/list; only gmail_create_draft was called"
+    },
+    "dry_run_records": 2,
+    "total_execution_rows": 7,
+    "unresolved_reserved_executing_outcome_unknown": 0,
+    "succeeded_live_rows_per_authorization": [
+      [
+        "apr_bwolyakzayjrkliedtljeodatfwk",
+        1
+      ],
+      [
+        "apr_mfzoqhfutocrldfootjbqjcvksr",
+        1
+      ]
+    ]
+  },
+  "action_authorizations": [
+    {
+      "approval_id": "apr_mfzoqhfutocrldfootjbqjcvksr",
+      "action_type": "google_docs_append",
+      "target_type": "weekly_pulse",
+      "target_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "content_revision": 1,
+      "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+      "payload_sha256": "24572407a72bcfbd7c5d9c25fc2f6536d9d92adb5bd349428419c54eb36b41b5",
+      "status": "consumed",
+      "decided_at": "2026-12-10T07:18:19.942569Z",
+      "expires_at": "2026-12-11T07:18:19.942569Z"
+    },
+    {
+      "approval_id": "apr_bwolyakzayjrkliedtljeodatfwk",
+      "action_type": "gmail_create_draft",
+      "target_type": "weekly_pulse",
+      "target_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "content_revision": 1,
+      "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+      "payload_sha256": "ac3fefa7ad7a5516a8a380b34330a02bb7266691812ba9ae5b057fbab50998f1",
+      "status": "consumed",
+      "decided_at": "2026-12-10T07:22:33.938381Z",
+      "expires_at": "2026-12-11T07:22:33.938381Z"
+    }
+  ],
+  "execution_ledger": [
+    {
+      "execution_id": "exe_bxuxrcoenturfjnaaitsordbxieb",
+      "authorization_id": "apr_mfzoqhfutocrldfootjbqjcvksr",
+      "attempt": 1,
+      "action_type": "google_docs_append",
+      "mcp_tool": "google_docs_append_content",
+      "mode": "dry_run",
+      "status": "dry_run_completed",
+      "target_type": "weekly_pulse",
+      "target_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "content_revision": 1,
+      "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+      "payload_sha256": "24572407a72bcfbd7c5d9c25fc2f6536d9d92adb5bd349428419c54eb36b41b5",
+      "operator_id": "operator:tanveer",
+      "reserved_at": "2026-12-10T07:19:24.105781Z",
+      "dispatched_at": null,
+      "completed_at": "2026-12-10T07:19:24.130945Z",
+      "error_code": null,
+      "external_ref_sha256": null,
+      "response_status": "not_sent_dry_run",
+      "characters_appended": null,
+      "reconciliation_code": null
+    },
+    {
+      "execution_id": "exe_btutmckneycubiukpnlvsnyvdztk",
+      "authorization_id": "apr_bwolyakzayjrkliedtljeodatfwk",
+      "attempt": 1,
+      "action_type": "gmail_create_draft",
+      "mcp_tool": "gmail_create_draft",
+      "mode": "dry_run",
+      "status": "dry_run_completed",
+      "target_type": "weekly_pulse",
+      "target_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "content_revision": 1,
+      "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+      "payload_sha256": "ac3fefa7ad7a5516a8a380b34330a02bb7266691812ba9ae5b057fbab50998f1",
+      "operator_id": "operator:tanveer",
+      "reserved_at": "2026-12-10T07:22:42.791866Z",
+      "dispatched_at": null,
+      "completed_at": "2026-12-10T07:22:42.869184Z",
+      "error_code": null,
+      "external_ref_sha256": null,
+      "response_status": "not_sent_dry_run",
+      "characters_appended": null,
+      "reconciliation_code": null
+    },
+    {
+      "execution_id": "exe_vtfmtamdejvplkamkfejzjdfcjg",
+      "authorization_id": "apr_mfzoqhfutocrldfootjbqjcvksr",
+      "attempt": 1,
+      "action_type": "google_docs_append",
+      "mcp_tool": "google_docs_append_content",
+      "mode": "live",
+      "status": "failed",
+      "target_type": "weekly_pulse",
+      "target_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "content_revision": 1,
+      "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+      "payload_sha256": "24572407a72bcfbd7c5d9c25fc2f6536d9d92adb5bd349428419c54eb36b41b5",
+      "operator_id": "operator:tanveer",
+      "reserved_at": "2026-12-10T07:29:15.404065Z",
+      "dispatched_at": "2026-12-10T07:29:21.605441Z",
+      "completed_at": "2026-12-10T07:29:22.024311Z",
+      "error_code": "GOOGLE_TOKEN_REFRESH_FAILED",
+      "external_ref_sha256": null,
+      "response_status": null,
+      "characters_appended": null,
+      "reconciliation_code": null
+    },
+    {
+      "execution_id": "exe_gfwqbvjclnjkozppscbwpbkdjau",
+      "authorization_id": "apr_mfzoqhfutocrldfootjbqjcvksr",
+      "attempt": 2,
+      "action_type": "google_docs_append",
+      "mcp_tool": "google_docs_append_content",
+      "mode": "live",
+      "status": "failed",
+      "target_type": "weekly_pulse",
+      "target_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "content_revision": 1,
+      "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+      "payload_sha256": "24572407a72bcfbd7c5d9c25fc2f6536d9d92adb5bd349428419c54eb36b41b5",
+      "operator_id": "operator:tanveer",
+      "reserved_at": "2026-12-10T07:35:12.424266Z",
+      "dispatched_at": "2026-12-10T07:35:14.718498Z",
+      "completed_at": "2026-12-10T07:35:15.119523Z",
+      "error_code": "GOOGLE_TOKEN_REFRESH_FAILED",
+      "external_ref_sha256": null,
+      "response_status": null,
+      "characters_appended": null,
+      "reconciliation_code": null
+    },
+    {
+      "execution_id": "exe_eyivojncykbuxyctnducnbqcdri",
+      "authorization_id": "apr_mfzoqhfutocrldfootjbqjcvksr",
+      "attempt": 3,
+      "action_type": "google_docs_append",
+      "mcp_tool": "google_docs_append_content",
+      "mode": "live",
+      "status": "failed",
+      "target_type": "weekly_pulse",
+      "target_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "content_revision": 1,
+      "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+      "payload_sha256": "24572407a72bcfbd7c5d9c25fc2f6536d9d92adb5bd349428419c54eb36b41b5",
+      "operator_id": "operator:tanveer",
+      "reserved_at": "2026-12-10T07:35:43.543403Z",
+      "dispatched_at": "2026-12-10T07:35:45.495077Z",
+      "completed_at": "2026-12-10T07:35:45.891962Z",
+      "error_code": "GOOGLE_TOKEN_REFRESH_FAILED",
+      "external_ref_sha256": null,
+      "response_status": null,
+      "characters_appended": null,
+      "reconciliation_code": null
+    },
+    {
+      "execution_id": "exe_xvlggnwhkxozckxxnkfugixvkui",
+      "authorization_id": "apr_mfzoqhfutocrldfootjbqjcvksr",
+      "attempt": 4,
+      "action_type": "google_docs_append",
+      "mcp_tool": "google_docs_append_content",
+      "mode": "live",
+      "status": "succeeded",
+      "target_type": "weekly_pulse",
+      "target_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "content_revision": 1,
+      "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+      "payload_sha256": "24572407a72bcfbd7c5d9c25fc2f6536d9d92adb5bd349428419c54eb36b41b5",
+      "operator_id": "operator:tanveer",
+      "reserved_at": "2026-12-10T08:15:27.378845Z",
+      "dispatched_at": "2026-12-10T08:15:28.981650Z",
+      "completed_at": "2026-12-10T08:15:29.900229Z",
+      "error_code": null,
+      "external_ref_sha256": "20f2ec95044e59a5aeedcf3652392ceb186cdcd2fcebb2a0eecb3177270abb8a",
+      "response_status": "appended",
+      "characters_appended": 1621,
+      "reconciliation_code": null
+    },
+    {
+      "execution_id": "exe_bjhgwttwnwvakkntflnhiykyqiwe",
+      "authorization_id": "apr_bwolyakzayjrkliedtljeodatfwk",
+      "attempt": 1,
+      "action_type": "gmail_create_draft",
+      "mcp_tool": "gmail_create_draft",
+      "mode": "live",
+      "status": "succeeded",
+      "target_type": "weekly_pulse",
+      "target_id": "wrun_utoubrwmtdvkotymthocwctowfr",
+      "content_revision": 1,
+      "content_sha256": "ab56a4e8ac9da5208c28db91a31f258d4d9955dc8469b7bff15363300bc1e724",
+      "payload_sha256": "ac3fefa7ad7a5516a8a380b34330a02bb7266691812ba9ae5b057fbab50998f1",
+      "operator_id": "operator:tanveer",
+      "reserved_at": "2026-12-10T08:16:02.819836Z",
+      "dispatched_at": "2026-12-10T08:16:04.313489Z",
+      "completed_at": "2026-12-10T08:16:05.092059Z",
+      "error_code": null,
+      "external_ref_sha256": "d85d196e12202d3fa041ef61ed402e1ed6dac82a31f59d574b64a40141c44050",
+      "response_status": "draft_created",
+      "characters_appended": null,
+      "reconciliation_code": null
+    }
+  ],
+  "database": {
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "schema_version": 6
+  },
+  "configuration_after": {
+    "EXTERNAL_ACTION_MODE_in_env_file": "dry_run",
+    "note": "live mode was set only in the operator's own shell session"
+  },
+  "offline_regression": {
+    "command": "python -m pytest -q",
+    "result": "797 passed, 0 failed (2026-12-10; 784 baseline + 9 execution-UX + 4 health-evidence tests)",
+    "flaky_note": "An earlier full run in this closure failed 1 test (test_phase3_corpus::test_unchanged_content_keeps_revision_changed_content_creates_one; 1/8 isolated reruns failed): a pre-existing timestamp-tie flake in SqliteSourceRepository.latest_revision (ORDER BY last_checked_at on Windows clock resolution). Not caused by Phase 8.1; not fixed."
+  },
+  "not_verified_here": [
+    "Visual check of the appended text in the Google Doc and of the draft in Gmail Drafts (not recorded by the application).",
+    "Groq: no persisted live-verification record in the application (see phase8_1_live_llm_smoke_retest_v1.json for the live Groq retest)."
+  ],
+  "security_follow_up": [
+    "Rotate the Google OAuth client secret / refresh token and the MCP bearer token: they were handled in local files and terminal sessions during recovery.",
+    "Temporary .env backup and local OAuth recovery token store deleted 2026-12-10."
+  ]
+}

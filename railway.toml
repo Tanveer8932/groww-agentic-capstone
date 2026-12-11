@@ -1,0 +1,11 @@
+# Railway service configuration (Phase 10). Attach a Volume at /data in the service settings.
+[build]
+builder = "dockerfile"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+healthcheckPath = "/_stcore/health"
+healthcheckTimeout = 120
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 5
+numReplicas = 1

@@ -1,0 +1,148 @@
+{
+  "created_at": "2026-12-11T14:17:19.560803Z",
+  "purpose": "Phase 10 deployment seed: isolated demonstration DB + official-source index",
+  "demo_db_integrity": "ok",
+  "demo_db_schema_version": 7,
+  "files": {
+    "demo/phase9_demo.db": {
+      "bytes": 1101824,
+      "sha256": "1b4fc69a508c77b222b28d448b56e1c8a5d267cf5e6b19af5e314f51190eed04"
+    },
+    "demo/phase9_demo.db.demo.json": {
+      "bytes": 523,
+      "sha256": "643d2daf6f942af6e18d3b7bcc0900bb25ada4b891f2b2ce5c5997c3ebdfd998"
+    },
+    "index/chunks.jsonl": {
+      "bytes": 153315,
+      "sha256": "d3aa1e01a9d1999331ba5329b67524b5586d2750d59eefde7776ebdfb8a7652a"
+    },
+    "index/embeddings.npy": {
+      "bytes": 130688,
+      "sha256": "dd275d4c29e3156bb098bccd31f8539241297f4ec15ef1d401dd93f5a3982f26"
+    },
+    "index/manifest.json": {
+      "bytes": 6497,
+      "sha256": "e10d71943912a6663404ea3e7a84eee5d9b6a066c7009bec76d29d6cbcfd0dc6"
+    },
+    "sources/snapshots/amfi-expense-ratio/r0001-578d99479ee3.json": {
+      "bytes": 8086,
+      "sha256": "48fe6c49812cce5f8b2cd676cd25891c3b885a4657fbba91f1a430eae04c1aaa"
+    },
+    "sources/snapshots/amfi-kyc/r0001-6acc1bbac02c.json": {
+      "bytes": 2047,
+      "sha256": "59d25aa4b45115ea1dad8020267875dd58c321a4b9ef309235767783cdbef8f0"
+    },
+    "sources/snapshots/amfi-nav-redemption/r0001-d1633018d19c.json": {
+      "bytes": 18687,
+      "sha256": "099eef5a5787b3ceb720f17cc3249c72d01a2d39a4dc3306e9bdd39cd6f636a4"
+    },
+    "sources/snapshots/amfi-ter-of-mf-schemes/r0001-6b2eb47459b9.json": {
+      "bytes": 7215,
+      "sha256": "ca597b1dd1dc3f0ecc18cc38e7763a51d3222be9b8af8feab75869fa08160500"
+    },
+    "sources/snapshots/hdfc-elss-tax-saver-direct/r0001-72a6104f0b5a.json": {
+      "bytes": 27918,
+      "sha256": "cc5f2665f7b7867d079368188400fd135d905bc93f4545c58a60626f91c433f7"
+    },
+    "sources/snapshots/hdfc-elss-tax-saver-direct/r0002-9afe6eb894f3.json": {
+      "bytes": 19397,
+      "sha256": "46833bc1df12efcfb509f29b7ed00ac907c357298c13afe3e9070e65846df509"
+    },
+    "sources/snapshots/hdfc-elss-tax-saver-direct/r0003-7867589bdbe8.json": {
+      "bytes": 18040,
+      "sha256": "68b61c44e7bda966972ee91907039a079e0d2636adad0c5bd735f16a74be8514"
+    },
+    "sources/snapshots/hdfc-elss-tax-saver-direct/r0004-fff84fb2e282.json": {
+      "bytes": 18998,
+      "sha256": "7f78f66ec6e8a6cb0f573aa1c29b0417f56eba84db059ba0ccdcb15c1d8681bc"
+    },
+    "sources/snapshots/hdfc-flexi-cap-direct/r0001-2569e3ec1ea2.json": {
+      "bytes": 33332,
+      "sha256": "8b2c3ad94c4e042267380ab4332271deff67dcf737b1ba8fbd460ad7c784d3bb"
+    },
+    "sources/snapshots/hdfc-flexi-cap-direct/r0002-629c06e6ead1.json": {
+      "bytes": 25338,
+      "sha256": "a0fbc9087c0fd522b2456c0cafbc44c4f6b328c673c9baeaf408501b549a897a"
+    },
+    "sources/snapshots/hdfc-flexi-cap-direct/r0003-2742b7f9ba5c.json": {
+      "bytes": 24033,
+      "sha256": "48d22798e095c8c858ebd8aaacc3e198f75b6b835525999a2ec8a514b381acab"
+    },
+    "sources/snapshots/hdfc-flexi-cap-direct/r0004-c676235da9c0.json": {
+      "bytes": 26148,
+      "sha256": "8c8289c8bd841f7ce7d73b38c7fec1de2d5821ccbd20ae60a30a5f1ac51b8533"
+    },
+    "sources/snapshots/hdfc-flexi-cap-direct/r0005-6960f3dec063.json": {
+      "bytes": 12470,
+      "sha256": "61265e4610628d8cfe2b9116b7806dfae6dd2ef22750220d364ab706edaca434"
+    },
+    "sources/snapshots/hdfc-flexi-cap-direct/r0006-50d5639b6d43.json": {
+      "bytes": 18158,
+      "sha256": "e868900e64ce712e13524db2edb8a3db8eca84d6b7f4522542394c6b2fff4187"
+    },
+    "sources/snapshots/hdfc-large-cap-direct/r0001-ddcf3d60fb3c.json": {
+      "bytes": 25651,
+      "sha256": "ee7984c35fe6628ff6292724a592e5f0251ee15b2944f2f0c3818c2eddd1e527"
+    },
+    "sources/snapshots/hdfc-large-cap-direct/r0002-e51dc84e7705.json": {
+      "bytes": 17842,
+      "sha256": "d28fdd885da6928a965b05348d42fea6930f522824b26ce4dc51d0013b6d0700"
+    },
+    "sources/snapshots/hdfc-large-cap-direct/r0003-71373d525ee4.json": {
+      "bytes": 16532,
+      "sha256": "71013293ba6e90a69a7d2b5fa526cfda674f3d9501a0403db418670a492629f6"
+    },
+    "sources/snapshots/hdfc-large-cap-direct/r0004-0f22ee813f51.json": {
+      "bytes": 14390,
+      "sha256": "95e2598ff168630c9cbe20342ebe10ee703e2fd993a73fc03b2aeca7696d1e1c"
+    },
+    "sources/snapshots/hdfc-mid-cap-direct/r0001-42e99f40d7a5.json": {
+      "bytes": 25005,
+      "sha256": "cf0af7342b8ffc884c47b65ada98d830002edb600cb6278dd1447c00e673986d"
+    },
+    "sources/snapshots/hdfc-mid-cap-direct/r0002-f79a3a8b3d00.json": {
+      "bytes": 19626,
+      "sha256": "9dfec2bf88da24aff8bf72f92e06a1952795f19a2db66278b8fb867a0dd9c4eb"
+    },
+    "sources/snapshots/hdfc-mid-cap-direct/r0003-f49df1548465.json": {
+      "bytes": 18326,
+      "sha256": "f40746763b33ac8a79aacbdc968ac6f63fc71cae693f6921f77b44068ea1997d"
+    },
+    "sources/snapshots/hdfc-mid-cap-direct/r0004-8f09984c7250.json": {
+      "bytes": 17769,
+      "sha256": "01c3ed55bf58c627124eb91697fec70d3a9ff1926df87f43a72339373193de3a"
+    },
+    "sources/snapshots/hdfc-small-cap-direct/r0001-bd5939532c15.json": {
+      "bytes": 36558,
+      "sha256": "36551399428ff97ff5af76bee97ef5aaa533c711ab1750969824e81705bfb329"
+    },
+    "sources/snapshots/hdfc-small-cap-direct/r0002-c908977d4e0d.json": {
+      "bytes": 28064,
+      "sha256": "1671b98c782c823d7e9a3f33e763e946d419cf8d12439255433f6030962fb13b"
+    },
+    "sources/snapshots/hdfc-small-cap-direct/r0003-c846159566c2.json": {
+      "bytes": 26691,
+      "sha256": "d2dc97f32be0085362155e51539046176c0a31ef211ea8f6e5190422a77eef03"
+    },
+    "sources/snapshots/hdfc-small-cap-direct/r0004-ab543e2109c5.json": {
+      "bytes": 29696,
+      "sha256": "09fcea0788a0dc520dd88de2559a76b85a0ad6aefb287b55c7d0d939420a3afb"
+    },
+    "sources/snapshots/hdfc-small-cap-direct/r0005-5312a701527e.json": {
+      "bytes": 10422,
+      "sha256": "d29c47561270774c24504596bb29447281e4d13bdfc7b5b921fc6e5f357eddb0"
+    },
+    "sources/snapshots/hdfc-small-cap-direct/r0006-1121cf7776a4.json": {
+      "bytes": 16268,
+      "sha256": "3359e800210288797c7f08af6845c111897f45873aa8f079a61fa5fa8f71beab"
+    },
+    "sources/snapshots/sebi-kyc/r0001-6e0f36411c2b.json": {
+      "bytes": 28744,
+      "sha256": "87ed3a2abc485fd096c0b66ab3798bc17bd0ca6c5f1efaa3b25c41a2c31c00c7"
+    },
+    "sources/snapshots/sebi-kyc/r0002-a24f52c7afa6.json": {
+      "bytes": 22764,
+      "sha256": "2a0c136b38b76d82b98635e5829d6ab6e05b957bdb2894048a7266d5c4bdc159"
+    }
+  }
+}

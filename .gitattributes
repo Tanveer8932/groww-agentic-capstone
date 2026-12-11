@@ -1,0 +1,6 @@
+*.sh text eol=lf
+deploy/scheduler/crontab text eol=lf
+Dockerfile text eol=lf
+*.db binary
+*.npy binary
+deploy/seed/** -text

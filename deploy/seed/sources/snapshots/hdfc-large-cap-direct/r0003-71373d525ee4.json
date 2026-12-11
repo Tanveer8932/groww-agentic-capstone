@@ -1,0 +1,588 @@
+{
+ "snapshot_format": 1,
+ "source_id": "hdfc-large-cap-direct",
+ "revision": 3,
+ "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+ "title": "HDFC Large Cap Fund - Direct Plan (scheme page)",
+ "publisher": "HDFC Mutual Fund",
+ "category": "scheme_page",
+ "corpus_origin": "reconstructed_replacement",
+ "scheme_id": "hdfc-large-cap",
+ "scheme_name": "HDFC Large Cap Fund",
+ "plan_type": "direct",
+ "extractor_version": "extract-2",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "interactive_form_content_not_extracted",
+  "link_text_dropped",
+  "out_of_scope_section",
+  "placeholder_value",
+  "promotional_content"
+ ],
+ "excluded_counts": {
+  "out_of_scope_section": 27,
+  "placeholder_value": 4,
+  "promotional_content": 3
+ },
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "plan_in_page_title": "direct",
+ "first_fetched_at": "2026-12-06T16:17:38.533885Z",
+ "raw_sha256": "e4d3214344daba3aa0931b67c8ef4ab54b7e925949b2f6d83da25d58545aeaef",
+ "canonical_text": "HDFC Large Cap Fund\nAbout HDFC Large Cap Fund\nAn open ended equity scheme predominantly investing in large cap stocks.\nThe Scheme will remain diversified across key sectors and economic variables.\nInception Date\nInception Date: 01/01/2013\nMin SIP\nMin SIP: ₹ 100\nEntry Load\nAn entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.\nTER\nThe Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.\nIncluding Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio\nTER: 1.00\nLock in\nA lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.\nNAV\nNet Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.\nExit Load\n● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment\nFAQs\nTo generate long-term capital appreciation / income\nInvestment predominantly in Large-cap companies\n~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them\nInvestors can apply for their transactions requests either offline or electronically using the relevant application / transaction request forms available on our website or at any of our Officials Points of Acceptance.\nThe application form/transaction slip for subscription/ redemption/ switches can be submitted at our Official Points of Acceptances whose addresses are available on the website of the AMC. These include:\nAMC / RTA’s branches i.e. Investor Services Centres*\nHDFC MF website and App/ RTA website for Investors to transact\nMFSS/BSE StAR MF/NMF II platforms of the Stock Exchanges(s)\nAuthorized Points of Service of MF Utilities India Private Limited (MFUI)\nChannel partners/ Distributors/ RIAs/ Portfolio Managers/Execution Only Platforms (EOPs) who have tied up with the AMC\nMF Central\n* Note: Business Centres i.e. Sales offices of HDFC AMC are not Official Points of Acceptance of transactions. The above list is indicative. For further details, including cut-off timing and applicability of NAV, refer Section II. Please refer Scheme Documents above for more details",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "HDFC Large Cap Fund"
+   ],
+   "text": "HDFC Large Cap Fund",
+   "start": 0,
+   "end": 19,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund"
+   ],
+   "text": "About HDFC Large Cap Fund",
+   "start": 20,
+   "end": 45,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund"
+   ],
+   "text": "An open ended equity scheme predominantly investing in large cap stocks.",
+   "start": 46,
+   "end": 118,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund"
+   ],
+   "text": "The Scheme will remain diversified across key sectors and economic variables.",
+   "start": 119,
+   "end": 196,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Inception Date"
+   ],
+   "text": "Inception Date",
+   "start": 197,
+   "end": 211,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Inception Date"
+   ],
+   "text": "Inception Date: 01/01/2013",
+   "start": 212,
+   "end": 238,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Min SIP"
+   ],
+   "text": "Min SIP",
+   "start": 239,
+   "end": 246,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Min SIP"
+   ],
+   "text": "Min SIP: ₹ 100",
+   "start": 247,
+   "end": 261,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Entry Load"
+   ],
+   "text": "Entry Load",
+   "start": 262,
+   "end": 272,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Entry Load"
+   ],
+   "text": "An entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.",
+   "start": 273,
+   "end": 535,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "TER"
+   ],
+   "text": "TER",
+   "start": 536,
+   "end": 539,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "TER"
+   ],
+   "text": "The Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.",
+   "start": 540,
+   "end": 794,
+   "topics": [
+    "expense_ratio",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "TER"
+   ],
+   "text": "Including Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio",
+   "start": 795,
+   "end": 921,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "TER"
+   ],
+   "text": "TER: 1.00",
+   "start": 922,
+   "end": 931,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Lock in"
+   ],
+   "text": "Lock in",
+   "start": 932,
+   "end": 939,
+   "topics": [
+    "lock_in"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "Lock in"
+   ],
+   "text": "A lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.",
+   "start": 940,
+   "end": 1139,
+   "topics": [
+    "lock_in",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "NAV"
+   ],
+   "text": "NAV",
+   "start": 1140,
+   "end": 1143,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "About HDFC Large Cap Fund",
+    "NAV"
+   ],
+   "text": "Net Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.",
+   "start": 1144,
+   "end": 1310,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Exit Load"
+   ],
+   "text": "Exit Load",
+   "start": 1311,
+   "end": 1320,
+   "topics": [
+    "exit_load"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "Exit Load"
+   ],
+   "text": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment",
+   "start": 1321,
+   "end": 1676,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "FAQs",
+   "start": 1677,
+   "end": 1681,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "To generate long-term capital appreciation / income",
+   "start": 1682,
+   "end": 1733,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "Investment predominantly in Large-cap companies",
+   "start": 1734,
+   "end": 1781,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "~ Investors should consult their financial advisers, if in doubt about whether the product is suitable for them",
+   "start": 1782,
+   "end": 1893,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "Investors can apply for their transactions requests either offline or electronically using the relevant application / transaction request forms available on our website or at any of our Officials Points of Acceptance.",
+   "start": 1894,
+   "end": 2111,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "The application form/transaction slip for subscription/ redemption/ switches can be submitted at our Official Points of Acceptances whose addresses are available on the website of the AMC. These include:",
+   "start": 2112,
+   "end": 2315,
+   "topics": [
+    "redemption"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "AMC / RTA’s branches i.e. Investor Services Centres*",
+   "start": 2316,
+   "end": 2368,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "HDFC MF website and App/ RTA website for Investors to transact",
+   "start": 2369,
+   "end": 2431,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "MFSS/BSE StAR MF/NMF II platforms of the Stock Exchanges(s)",
+   "start": 2432,
+   "end": 2491,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "Authorized Points of Service of MF Utilities India Private Limited (MFUI)",
+   "start": 2492,
+   "end": 2565,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "Channel partners/ Distributors/ RIAs/ Portfolio Managers/Execution Only Platforms (EOPs) who have tied up with the AMC",
+   "start": 2566,
+   "end": 2684,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "MF Central",
+   "start": 2685,
+   "end": 2695,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Large Cap Fund",
+    "FAQs"
+   ],
+   "text": "* Note: Business Centres i.e. Sales offices of HDFC AMC are not Official Points of Acceptance of transactions. The above list is indicative. For further details, including cut-off timing and applicability of NAV, refer Section II. Please refer Scheme Documents above for more details",
+   "start": 2696,
+   "end": 2979,
+   "topics": [
+    "redemption",
+    "nav"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "minimum_investment",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "Min SIP: ₹ 100",
+   "section": "Min SIP",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 247,
+   "end": 261
+  },
+  {
+   "topic": "expense_ratio",
+   "value": "1.00",
+   "unit": "unstated",
+   "excerpt": "TER: 1.00",
+   "section": "TER",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 922,
+   "end": 931
+  },
+  {
+   "topic": "exit_load",
+   "value": "1.00",
+   "unit": "percent",
+   "excerpt": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 1321,
+   "end": 1582
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 1321,
+   "end": 1582
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "● In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. ● No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-large-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 1321,
+   "end": 1582
+  }
+ ],
+ "content_sha256": "71373d525ee4d38c0a3d040a1243f633a5262072c430b29ac186c94f86d2cb68"
+}

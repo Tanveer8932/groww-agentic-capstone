@@ -1,0 +1,188 @@
+{
+  "index_format": 1,
+  "built_at": "2026-12-06T16:55:49.172321Z",
+  "embedder": "fastembed:BAAI/bge-small-en-v1.5",
+  "dimensions": 384,
+  "library_versions": {
+    "fastembed": "0.8.1"
+  },
+  "extractor_version": "extract-6",
+  "chunker_version": "chunk-2",
+  "total_chunks": 85,
+  "sources": [
+    {
+      "source_id": "amfi-expense-ratio",
+      "revision": 1,
+      "snapshot_sha256": "578d99479ee3824d271ee06ed804fadf03ee3b5b76f8da54b627ff496e3705b8",
+      "snapshot_relpath": "amfi-expense-ratio/r0001-578d99479ee3.json",
+      "last_checked_at": "2026-12-06T16:55:18.595407Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "images_not_extracted",
+        "link_text_dropped"
+      ],
+      "stated_effective_date": null
+    },
+    {
+      "source_id": "amfi-kyc",
+      "revision": 1,
+      "snapshot_sha256": "6acc1bbac02c25cdc47b59b169167f3f032a012b11d0174cd4c2607f99ac778f",
+      "snapshot_relpath": "amfi-kyc/r0001-6acc1bbac02c.json",
+      "last_checked_at": "2026-12-06T16:55:22.848568Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "images_not_extracted",
+        "link_text_dropped"
+      ],
+      "stated_effective_date": null
+    },
+    {
+      "source_id": "amfi-nav-redemption",
+      "revision": 1,
+      "snapshot_sha256": "d1633018d19c990e2e55eb2c0e2d52a3c026465b766ecfe6102f32375013fa13",
+      "snapshot_relpath": "amfi-nav-redemption/r0001-d1633018d19c.json",
+      "last_checked_at": "2026-12-06T16:55:24.919910Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "images_not_extracted",
+        "link_text_dropped"
+      ],
+      "stated_effective_date": null
+    },
+    {
+      "source_id": "amfi-ter-of-mf-schemes",
+      "revision": 1,
+      "snapshot_sha256": "6b2eb47459b971df80d503383a6ed6da16aaf97e5391ce2127a88d31c8920b4b",
+      "snapshot_relpath": "amfi-ter-of-mf-schemes/r0001-6b2eb47459b9.json",
+      "last_checked_at": "2026-12-06T16:55:20.850486Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "interactive_form_content_not_extracted",
+        "link_text_dropped",
+        "placeholder_value"
+      ],
+      "stated_effective_date": null
+    },
+    {
+      "source_id": "hdfc-elss-tax-saver-direct",
+      "revision": 4,
+      "snapshot_sha256": "fff84fb2e2825e1723b654bd911149c265d78ae49096ffe3b78e8b821738fd41",
+      "snapshot_relpath": "hdfc-elss-tax-saver-direct/r0004-fff84fb2e282.json",
+      "last_checked_at": "2026-12-06T16:55:16.598084Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "faq_from_structured_data",
+        "images_not_extracted",
+        "interactive_form_content_not_extracted",
+        "link_text_dropped",
+        "out_of_scope_section",
+        "placeholder_value",
+        "promotional_content"
+      ],
+      "stated_effective_date": null
+    },
+    {
+      "source_id": "hdfc-flexi-cap-direct",
+      "revision": 6,
+      "snapshot_sha256": "50d5639b6d43c87d80a63e75a37b1fbd8cab2513ddb999a6624a31d3c83f69a1",
+      "snapshot_relpath": "hdfc-flexi-cap-direct/r0006-50d5639b6d43.json",
+      "last_checked_at": "2026-12-06T16:55:14.575721Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "faq_from_structured_data",
+        "images_not_extracted",
+        "interactive_form_content_not_extracted",
+        "link_text_dropped",
+        "out_of_scope_section",
+        "placeholder_value",
+        "promotional_content"
+      ],
+      "stated_effective_date": null
+    },
+    {
+      "source_id": "hdfc-large-cap-direct",
+      "revision": 4,
+      "snapshot_sha256": "0f22ee813f51bef77d592a3b811e158739ddbae0826de4a951478d2c9daabe0c",
+      "snapshot_relpath": "hdfc-large-cap-direct/r0004-0f22ee813f51.json",
+      "last_checked_at": "2026-12-06T16:55:08.291035Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "faq_from_structured_data",
+        "images_not_extracted",
+        "interactive_form_content_not_extracted",
+        "link_text_dropped",
+        "out_of_scope_section",
+        "placeholder_value",
+        "promotional_content"
+      ],
+      "stated_effective_date": null
+    },
+    {
+      "source_id": "hdfc-mid-cap-direct",
+      "revision": 4,
+      "snapshot_sha256": "8f09984c725003a1700601882416557d88f49e1783efdc70d01201b9ba47d91d",
+      "snapshot_relpath": "hdfc-mid-cap-direct/r0004-8f09984c7250.json",
+      "last_checked_at": "2026-12-06T16:55:10.723467Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "faq_from_structured_data",
+        "images_not_extracted",
+        "interactive_form_content_not_extracted",
+        "link_text_dropped",
+        "out_of_scope_section",
+        "placeholder_value"
+      ],
+      "stated_effective_date": null
+    },
+    {
+      "source_id": "hdfc-small-cap-direct",
+      "revision": 6,
+      "snapshot_sha256": "1121cf7776a41b99a7982ad8485e22e982b5fbd4e06dbfd73c4771ffdfc300a2",
+      "snapshot_relpath": "hdfc-small-cap-direct/r0006-1121cf7776a4.json",
+      "last_checked_at": "2026-12-06T16:55:12.609989Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "faq_from_structured_data",
+        "images_not_extracted",
+        "interactive_form_content_not_extracted",
+        "link_text_dropped",
+        "out_of_scope_section",
+        "placeholder_value"
+      ],
+      "stated_effective_date": null
+    },
+    {
+      "source_id": "sebi-kyc",
+      "revision": 1,
+      "snapshot_sha256": "6e0f36411c2b75c54b2afee07d26e3e5df7700155f3ab910c2b0fc8fee5b5dbd",
+      "snapshot_relpath": "sebi-kyc/r0001-6e0f36411c2b.json",
+      "last_checked_at": "2026-12-06T16:55:26.922302Z",
+      "verification_status": "verified",
+      "extraction_status": "partial",
+      "flags": [
+        "images_not_extracted",
+        "link_text_dropped"
+      ],
+      "stated_effective_date": null
+    }
+  ],
+  "rows_correspond_to": "row N of embeddings.npy is line N of chunks.jsonl",
+  "files": {
+    "chunks.jsonl": {
+      "sha256": "d3aa1e01a9d1999331ba5329b67524b5586d2750d59eefde7776ebdfb8a7652a",
+      "bytes": 153315
+    },
+    "embeddings.npy": {
+      "sha256": "dd275d4c29e3156bb098bccd31f8539241297f4ec15ef1d401dd93f5a3982f26"
+    }
+  }
+}

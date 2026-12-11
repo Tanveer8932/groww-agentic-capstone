@@ -1,0 +1,757 @@
+{
+ "snapshot_format": 1,
+ "source_id": "sebi-kyc",
+ "revision": 1,
+ "official_url": "https://investor.sebi.gov.in/kyc.html",
+ "title": "SEBI Investor - Know Your Customer (KYC)",
+ "publisher": "Securities and Exchange Board of India (SEBI)",
+ "category": "regulator_guidance",
+ "corpus_origin": "additional_educational",
+ "scheme_id": null,
+ "scheme_name": null,
+ "plan_type": "not_applicable",
+ "extractor_version": "extract-1",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "link_text_dropped"
+ ],
+ "excluded_counts": {},
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "first_fetched_at": "2026-12-06T16:14:44.859672Z",
+ "raw_sha256": "24f8f5297ff3226c9200a44ef6d6b563d8a1ffd5da833501aff789f391312a6b",
+ "canonical_text": "Know Your Customer (KYC): A Key to Secure Financial Transactions\nAs a regular investor or customer in the financial ecosystem, we have likely heard of the term \"Know Your Customer\" or KYC. We need to understand why is it so crucial and how does it benefit us. Let us break it down in simple terms to explore its importance and understand how smooth the process has become.\nWhat is KYC?\nKYC stands for “Know Your Customer”. It is a mandatory process implemented by financial institutions, including banks, mutual fund companies, and stockbrokers, to verify the identity and address of their customers. This verification ensures that individuals or entities using financial services are genuine and are not involved in fraudulent or illegal activities.\nWhy KYC is Important?\nKYC is the foundation of trust and security in financial transactions. Some key reasons why it matters are as under:\nFraud Prevention: By verifying identities, KYC helps to prevent financial fraud, identity theft and money laundering.\nCustomer Safety: KYC safeguards investor’s financial accounts from unauthorized access and misuse.\nCompliance Requirements: KYC ensures financial institutions comply with Anti-Money Laundering (AML) and combating the Financing of Terrorism (CFT) regulations mandated by SEBI and other regulatory bodies.\nTailored Services: Institutions can better understand customer profiles, enabling them to offer personalized financial products and services.\nImportance of KYC in Financial Institutions\nFinancial institutions rely on KYC for several reasons, including:\nLegal Compliance: KYC is a regulatory requirement under the Prevention of Money Laundering Act (PMLA), 2002. Institutions failing to comply face hefty penalties.\nRisk Mitigation: KYC safeguards investor’s financial accounts from unauthorized access and misuse.\nEnhanced Customer Trust: KYC builds customer confidence in financial eco systems by ensuring transparency and security.\nHow KYC Benefits Investors\nFor investors, KYC is more than a compliance measure. Here is how it benefits the customers:\nHassle-Free Transactions: KYC compliance allows customers to seamlessly invest in various financial products like mutual fund, stocks etc. and engage in stock market activities.\nAccess to Financial Products: Without KYC, access to financial services like loans, credit cards, and investments gets restricted.\nGrievance Redressal: In case of disputes, verified KYC details, helps customers to get their issues resolved swiftly. KYC plays a pivotal role in grievance redressal for investors. When a complaint is filed regarding unauthorized transactions or service issues, verified KYC details help institutions authenticate the investors identity and expedite resolution process.\nKYC Process made easier and simple\nOver the years, the KYC process has been simplified, making it seamless for customers. A quick overview of the KYC process is as under:\nDocument Submission: You need to provide proof of identity (such as PAN card or Aadhaar etc.) and proof of address (such as a utility bill or passport etc.).\nIn-Person Verification (IPV): IPV is necessary process in KYC and many institutions now allow IPV to be completed digitally through video calls or e-KYC using Aadhaar-based authentication.\nAccount Activation: Once the investors documents and details are verified, the account is activated for financial transactions.\nKYC in the Digital Age\nThe KYC process have revolutionized in this age of digital advancements, making it faster and more user-friendly. Some of the highlights are as below:\ne-KYC: Aadhaar-based e-KYC allows instant online verification thereby eliminating the need for physical paperwork.\nVideo KYC: Introduction of video calls enables the customers to seamlessly complete the KYC verification process, ensuring convenience and compliance.\nCentralized KYC (CKYC): Once registered, the KYC details are stored in a centralized database, accessible by all participating institutions, saving time for future transactions.\nReal-Life Example\nCase Study: A retail investor wanted to invest in mutual funds but the KYC was not completed. Later on, using the Aadhaar-based e-KYC option, the investor completed the process within minutes and started investing on the same day. This convenience was unimaginable a few years ago when physical submission and verification were mandatory.\nTips for Investors to Ensure Smooth KYC\nKeep Your Documents Ready: Ensure your Aadhaar, PAN, and address proofs are updated\nUse Digital Platforms: Opt for e-KYC or video KYC for a faster and paperless process.\nUpdate KYC Details: Incase of change in information like address, phone number or other details please inform the respective institutions immediately.\nComparing KYC in Financial vs. Banking Sectors\nBoth financial and banking sectors implement KYC, but the requirements and focus differ slightly due to the nature of their operations: The same is detailed below:\nFinancial Sector — Primary Focus: In the financial sector, KYC is more investment-focused. It ensures that customers are eligible to trade, invest, or buy financial products like mutual funds, insurance, or stocks.\nBanking Sector — Primary Focus: The banking sector emphasizes KYC to ensure secure account opening, monitor transaction patterns, and prevent misuse of accounts for money laundering or illegal activities\nFinancial Sector — Key Requirements: Identity verification, income proof (for high-value investments), and risk appetite profiling. Financial institutions also use KYC to assess suitability for specific investment products.\nBanking Sector — Key Requirements: Typically includes identity verification, address proof, and monitoring high-value transactions. Banks also follow strict AML guidelines for loan approvals and international transactions.\nFinancial Sector — Integration with CKYC: The financial sector extensively uses the Central KYC (CKYC) registry, allowing seamless access to verified customer data across institutions.\nBanking Sector — Integration with CKYC: KYC details are periodically updated, usually every two years for high-risk customers and every ten years for low-risk customers.\nHowever, there are some similarities in both financial and banking sectors also\nBoth sectors rely on digital advancements like e-KYC and video KYC.\nCompliance with AML and CFT regulations is mandatory for both sectors.\nCustomer safety and fraud prevention remain top priorities for both sectors.\nWhile the banking sector focuses on transactional safety, the financial sector’s KYC measures ensures appropriate investment decisions and customer suitability.\nLet us embrace KYC and make our financial transactions secure and hassle-free!",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions"
+   ],
+   "text": "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+   "start": 0,
+   "end": 64,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions"
+   ],
+   "text": "As a regular investor or customer in the financial ecosystem, we have likely heard of the term \"Know Your Customer\" or KYC. We need to understand why is it so crucial and how does it benefit us. Let us break it down in simple terms to explore its importance and understand how smooth the process has become.",
+   "start": 65,
+   "end": 372,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "What is KYC?"
+   ],
+   "text": "What is KYC?",
+   "start": 373,
+   "end": 385,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "What is KYC?"
+   ],
+   "text": "KYC stands for “Know Your Customer”. It is a mandatory process implemented by financial institutions, including banks, mutual fund companies, and stockbrokers, to verify the identity and address of their customers. This verification ensures that individuals or entities using financial services are genuine and are not involved in fraudulent or illegal activities.",
+   "start": 386,
+   "end": 750,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Why KYC is Important?"
+   ],
+   "text": "Why KYC is Important?",
+   "start": 751,
+   "end": 772,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Why KYC is Important?"
+   ],
+   "text": "KYC is the foundation of trust and security in financial transactions. Some key reasons why it matters are as under:",
+   "start": 773,
+   "end": 889,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Why KYC is Important?"
+   ],
+   "text": "Fraud Prevention: By verifying identities, KYC helps to prevent financial fraud, identity theft and money laundering.",
+   "start": 890,
+   "end": 1007,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Why KYC is Important?"
+   ],
+   "text": "Customer Safety: KYC safeguards investor’s financial accounts from unauthorized access and misuse.",
+   "start": 1008,
+   "end": 1106,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Why KYC is Important?"
+   ],
+   "text": "Compliance Requirements: KYC ensures financial institutions comply with Anti-Money Laundering (AML) and combating the Financing of Terrorism (CFT) regulations mandated by SEBI and other regulatory bodies.",
+   "start": 1107,
+   "end": 1311,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Why KYC is Important?"
+   ],
+   "text": "Tailored Services: Institutions can better understand customer profiles, enabling them to offer personalized financial products and services.",
+   "start": 1312,
+   "end": 1453,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Importance of KYC in Financial Institutions"
+   ],
+   "text": "Importance of KYC in Financial Institutions",
+   "start": 1454,
+   "end": 1497,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Importance of KYC in Financial Institutions"
+   ],
+   "text": "Financial institutions rely on KYC for several reasons, including:",
+   "start": 1498,
+   "end": 1564,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Importance of KYC in Financial Institutions"
+   ],
+   "text": "Legal Compliance: KYC is a regulatory requirement under the Prevention of Money Laundering Act (PMLA), 2002. Institutions failing to comply face hefty penalties.",
+   "start": 1565,
+   "end": 1726,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Importance of KYC in Financial Institutions"
+   ],
+   "text": "Risk Mitigation: KYC safeguards investor’s financial accounts from unauthorized access and misuse.",
+   "start": 1727,
+   "end": 1825,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Importance of KYC in Financial Institutions"
+   ],
+   "text": "Enhanced Customer Trust: KYC builds customer confidence in financial eco systems by ensuring transparency and security.",
+   "start": 1826,
+   "end": 1945,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "How KYC Benefits Investors"
+   ],
+   "text": "How KYC Benefits Investors",
+   "start": 1946,
+   "end": 1972,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "How KYC Benefits Investors"
+   ],
+   "text": "For investors, KYC is more than a compliance measure. Here is how it benefits the customers:",
+   "start": 1973,
+   "end": 2065,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "How KYC Benefits Investors"
+   ],
+   "text": "Hassle-Free Transactions: KYC compliance allows customers to seamlessly invest in various financial products like mutual fund, stocks etc. and engage in stock market activities.",
+   "start": 2066,
+   "end": 2243,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "How KYC Benefits Investors"
+   ],
+   "text": "Access to Financial Products: Without KYC, access to financial services like loans, credit cards, and investments gets restricted.",
+   "start": 2244,
+   "end": 2374,
+   "topics": [
+    "kyc",
+    "scheme_restriction"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "How KYC Benefits Investors"
+   ],
+   "text": "Grievance Redressal: In case of disputes, verified KYC details, helps customers to get their issues resolved swiftly. KYC plays a pivotal role in grievance redressal for investors. When a complaint is filed regarding unauthorized transactions or service issues, verified KYC details help institutions authenticate the investors identity and expedite resolution process.",
+   "start": 2375,
+   "end": 2744,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC Process made easier and simple"
+   ],
+   "text": "KYC Process made easier and simple",
+   "start": 2745,
+   "end": 2779,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC Process made easier and simple"
+   ],
+   "text": "Over the years, the KYC process has been simplified, making it seamless for customers. A quick overview of the KYC process is as under:",
+   "start": 2780,
+   "end": 2915,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC Process made easier and simple"
+   ],
+   "text": "Document Submission: You need to provide proof of identity (such as PAN card or Aadhaar etc.) and proof of address (such as a utility bill or passport etc.).",
+   "start": 2916,
+   "end": 3073,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC Process made easier and simple"
+   ],
+   "text": "In-Person Verification (IPV): IPV is necessary process in KYC and many institutions now allow IPV to be completed digitally through video calls or e-KYC using Aadhaar-based authentication.",
+   "start": 3074,
+   "end": 3262,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC Process made easier and simple"
+   ],
+   "text": "Account Activation: Once the investors documents and details are verified, the account is activated for financial transactions.",
+   "start": 3263,
+   "end": 3390,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC in the Digital Age"
+   ],
+   "text": "KYC in the Digital Age",
+   "start": 3391,
+   "end": 3413,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC in the Digital Age"
+   ],
+   "text": "The KYC process have revolutionized in this age of digital advancements, making it faster and more user-friendly. Some of the highlights are as below:",
+   "start": 3414,
+   "end": 3564,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC in the Digital Age"
+   ],
+   "text": "e-KYC: Aadhaar-based e-KYC allows instant online verification thereby eliminating the need for physical paperwork.",
+   "start": 3565,
+   "end": 3679,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC in the Digital Age"
+   ],
+   "text": "Video KYC: Introduction of video calls enables the customers to seamlessly complete the KYC verification process, ensuring convenience and compliance.",
+   "start": 3680,
+   "end": 3830,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "KYC in the Digital Age"
+   ],
+   "text": "Centralized KYC (CKYC): Once registered, the KYC details are stored in a centralized database, accessible by all participating institutions, saving time for future transactions.",
+   "start": 3831,
+   "end": 4008,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Real-Life Example"
+   ],
+   "text": "Real-Life Example",
+   "start": 4009,
+   "end": 4026,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Real-Life Example"
+   ],
+   "text": "Case Study: A retail investor wanted to invest in mutual funds but the KYC was not completed. Later on, using the Aadhaar-based e-KYC option, the investor completed the process within minutes and started investing on the same day. This convenience was unimaginable a few years ago when physical submission and verification were mandatory.",
+   "start": 4027,
+   "end": 4365,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Tips for Investors to Ensure Smooth KYC"
+   ],
+   "text": "Tips for Investors to Ensure Smooth KYC",
+   "start": 4366,
+   "end": 4405,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Tips for Investors to Ensure Smooth KYC"
+   ],
+   "text": "Keep Your Documents Ready: Ensure your Aadhaar, PAN, and address proofs are updated",
+   "start": 4406,
+   "end": 4489,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Tips for Investors to Ensure Smooth KYC"
+   ],
+   "text": "Use Digital Platforms: Opt for e-KYC or video KYC for a faster and paperless process.",
+   "start": 4490,
+   "end": 4575,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Tips for Investors to Ensure Smooth KYC"
+   ],
+   "text": "Update KYC Details: Incase of change in information like address, phone number or other details please inform the respective institutions immediately.",
+   "start": 4576,
+   "end": 4726,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Comparing KYC in Financial vs. Banking Sectors"
+   ],
+   "text": "Comparing KYC in Financial vs. Banking Sectors",
+   "start": 4727,
+   "end": 4773,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Comparing KYC in Financial vs. Banking Sectors"
+   ],
+   "text": "Both financial and banking sectors implement KYC, but the requirements and focus differ slightly due to the nature of their operations: The same is detailed below:",
+   "start": 4774,
+   "end": 4937,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Comparing KYC in Financial vs. Banking Sectors"
+   ],
+   "text": "Financial Sector — Primary Focus: In the financial sector, KYC is more investment-focused. It ensures that customers are eligible to trade, invest, or buy financial products like mutual funds, insurance, or stocks.",
+   "start": 4938,
+   "end": 5152,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Comparing KYC in Financial vs. Banking Sectors"
+   ],
+   "text": "Banking Sector — Primary Focus: The banking sector emphasizes KYC to ensure secure account opening, monitor transaction patterns, and prevent misuse of accounts for money laundering or illegal activities",
+   "start": 5153,
+   "end": 5356,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Comparing KYC in Financial vs. Banking Sectors"
+   ],
+   "text": "Financial Sector — Key Requirements: Identity verification, income proof (for high-value investments), and risk appetite profiling. Financial institutions also use KYC to assess suitability for specific investment products.",
+   "start": 5357,
+   "end": 5580,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Comparing KYC in Financial vs. Banking Sectors"
+   ],
+   "text": "Banking Sector — Key Requirements: Typically includes identity verification, address proof, and monitoring high-value transactions. Banks also follow strict AML guidelines for loan approvals and international transactions.",
+   "start": 5581,
+   "end": 5803,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Comparing KYC in Financial vs. Banking Sectors"
+   ],
+   "text": "Financial Sector — Integration with CKYC: The financial sector extensively uses the Central KYC (CKYC) registry, allowing seamless access to verified customer data across institutions.",
+   "start": 5804,
+   "end": 5988,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "table_row",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "Comparing KYC in Financial vs. Banking Sectors"
+   ],
+   "text": "Banking Sector — Integration with CKYC: KYC details are periodically updated, usually every two years for high-risk customers and every ten years for low-risk customers.",
+   "start": 5989,
+   "end": 6158,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 3,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "However, there are some similarities in both financial and banking sectors also"
+   ],
+   "text": "However, there are some similarities in both financial and banking sectors also",
+   "start": 6159,
+   "end": 6238,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "However, there are some similarities in both financial and banking sectors also"
+   ],
+   "text": "Both sectors rely on digital advancements like e-KYC and video KYC.",
+   "start": 6239,
+   "end": 6306,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "However, there are some similarities in both financial and banking sectors also"
+   ],
+   "text": "Compliance with AML and CFT regulations is mandatory for both sectors.",
+   "start": 6307,
+   "end": 6377,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "However, there are some similarities in both financial and banking sectors also"
+   ],
+   "text": "Customer safety and fraud prevention remain top priorities for both sectors.",
+   "start": 6378,
+   "end": 6454,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "However, there are some similarities in both financial and banking sectors also"
+   ],
+   "text": "While the banking sector focuses on transactional safety, the financial sector’s KYC measures ensures appropriate investment decisions and customer suitability.",
+   "start": 6455,
+   "end": 6615,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "Know Your Customer (KYC): A Key to Secure Financial Transactions",
+    "However, there are some similarities in both financial and banking sectors also"
+   ],
+   "text": "Let us embrace KYC and make our financial transactions secure and hassle-free!",
+   "start": 6616,
+   "end": 6694,
+   "topics": [
+    "kyc"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "kyc",
+   "value": "two",
+   "unit": "years",
+   "excerpt": "Banking Sector — Integration with CKYC: KYC details are periodically updated, usually every two years for high-risk customers and every ten years for low-risk customers.",
+   "section": "Comparing KYC in Financial vs. Banking Sectors",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 5989,
+   "end": 6158
+  },
+  {
+   "topic": "kyc",
+   "value": "ten",
+   "unit": "years",
+   "excerpt": "Banking Sector — Integration with CKYC: KYC details are periodically updated, usually every two years for high-risk customers and every ten years for low-risk customers.",
+   "section": "Comparing KYC in Financial vs. Banking Sectors",
+   "scheme_id": null,
+   "plan_type": "not_applicable",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 5989,
+   "end": 6158
+  }
+ ],
+ "content_sha256": "6e0f36411c2b75c54b2afee07d26e3e5df7700155f3ab910c2b0fc8fee5b5dbd"
+}

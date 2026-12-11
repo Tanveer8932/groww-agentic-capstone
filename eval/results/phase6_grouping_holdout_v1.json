@@ -1,0 +1,243 @@
+{
+  "dataset": "eval/datasets/question_pairs_holdout_v1.yaml",
+  "dataset_kind": "holdout",
+  "label": "SYNTHETIC questions; offline; BGE fastembed:BAAI/bge-small-en-v1.5",
+  "grouping_version": "qfreq-1",
+  "threshold": 0.85,
+  "general_partition_threshold": 0.9,
+  "generated_at": "2026-12-07T16:22:52+00:00",
+  "pairs": 14,
+  "positives": 6,
+  "negatives": 8,
+  "true_positive": 4,
+  "incorrect_splits": 2,
+  "true_negative": 8,
+  "incorrect_merges": 0,
+  "accuracy": 0.8571,
+  "rows": [
+    {
+      "id": "h01",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.8627,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-flexi-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-flexi-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h02",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9836,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "expense_ratio|expense_ratio|hdfc-large-cap|direct",
+      "partition_b": "expense_ratio|expense_ratio|hdfc-large-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h03",
+      "label": "same",
+      "grouped": false,
+      "correct": false,
+      "same_partition": false,
+      "similarity": 0.9974,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "minimum_investment|minimum_investment.lumpsum|hdfc-small-cap|direct",
+      "partition_b": "scheme_category|scheme_category|hdfc-small-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h04",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.882,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "kyc|kyc.documents|general|unspecified",
+      "partition_b": "kyc|kyc.documents|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h05",
+      "label": "same",
+      "grouped": false,
+      "correct": false,
+      "same_partition": true,
+      "similarity": 0.8569,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "lock_in|lock_in|hdfc-elss-tax-saver|direct",
+      "partition_b": "lock_in|lock_in|hdfc-elss-tax-saver|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h06",
+      "label": "same",
+      "grouped": true,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.9954,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "minimum_investment|minimum_investment.sip|hdfc-flexi-cap|direct",
+      "partition_b": "minimum_investment|minimum_investment.sip|hdfc-flexi-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h07",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 1.0,
+      "exact_normalized": true,
+      "qualifiers_equal": true,
+      "partition_a": "exit_load|exit_load|hdfc-flexi-cap|direct",
+      "partition_b": "exit_load|exit_load|hdfc-large-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h08",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 1.0,
+      "exact_normalized": true,
+      "qualifiers_equal": true,
+      "partition_a": "expense_ratio|expense_ratio|hdfc-large-cap|direct",
+      "partition_b": "expense_ratio|expense_ratio|hdfc-large-cap|regular",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h09",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 0.8396,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "minimum_investment|minimum_investment.sip|hdfc-flexi-cap|direct",
+      "partition_b": "minimum_investment|minimum_investment.lumpsum|hdfc-flexi-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h10",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 0.8802,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "expense_ratio|expense_ratio|general|unspecified",
+      "partition_b": "expense_ratio|expense_ratio|hdfc-flexi-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h11",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 0.6771,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "kyc|kyc.documents|general|unspecified",
+      "partition_b": "exit_load|exit_load|hdfc-flexi-cap|direct",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h12",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.734,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "nav|nav|general|unspecified",
+      "partition_b": "nav|nav|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "h13",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": false,
+      "similarity": 0.5349,
+      "exact_normalized": false,
+      "qualifiers_equal": true,
+      "partition_a": "general|general|general|unspecified",
+      "partition_b": "exit_load|exit_load|hdfc-flexi-cap|direct",
+      "eligible": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "h14",
+      "label": "different",
+      "grouped": false,
+      "correct": true,
+      "same_partition": true,
+      "similarity": 0.7164,
+      "exact_normalized": false,
+      "qualifiers_equal": false,
+      "partition_a": "kyc|kyc|general|unspecified",
+      "partition_b": "kyc|kyc|general|unspecified",
+      "eligible": [
+        true,
+        true
+      ]
+    }
+  ]
+}

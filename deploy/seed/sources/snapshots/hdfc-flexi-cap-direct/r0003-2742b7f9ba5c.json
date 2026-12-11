@@ -1,0 +1,863 @@
+{
+ "snapshot_format": 1,
+ "source_id": "hdfc-flexi-cap-direct",
+ "revision": 3,
+ "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+ "title": "HDFC Flexi Cap Fund - Direct Plan (scheme page)",
+ "publisher": "HDFC Mutual Fund",
+ "category": "scheme_page",
+ "corpus_origin": "reconstructed_replacement",
+ "scheme_id": "hdfc-flexi-cap",
+ "scheme_name": "HDFC Flexi Cap Fund",
+ "plan_type": "direct",
+ "extractor_version": "extract-2",
+ "extraction_status": "partial",
+ "flags": [
+  "images_not_extracted",
+  "interactive_form_content_not_extracted",
+  "link_text_dropped",
+  "out_of_scope_section",
+  "placeholder_value",
+  "promotional_content"
+ ],
+ "excluded_counts": {
+  "out_of_scope_section": 27,
+  "placeholder_value": 4,
+  "promotional_content": 6
+ },
+ "redaction_counts": {},
+ "stated_effective_date": null,
+ "plan_in_page_title": "direct",
+ "first_fetched_at": "2026-12-06T16:17:44.828390Z",
+ "raw_sha256": "6f8f3bc98d0f255e075c2d637905d311dfe14379193374c3c727818ebb190974",
+ "canonical_text": "HDFC Flexi Cap Fund\nAbout HDFC Flexi Cap Fund\nAn open ended dynamic equity scheme investing across large cap, mid cap & small cap stocks\nWhat is HDFC Flexi Cap Fund?\nFund Description: HDFC Flexi Cap Fund is an open-ended equity mutual fund scheme that invests across large-cap, mid-cap, and small-cap companies.\nThis allows the fund to combine\nStability from established market leaders\nGrowth potential from mid-sized companies\nEmerging opportunities from smaller businesses\nWho can consider HDFC Flexi Cap Fund?\nThis fund may suit investors who\nHave a long-term investment horizon (5+ years)\nWant diversified equity exposure across market caps\nAre comfortable with short-term market volatility for long-term growth\nHow to start investing\nInvestors can start investing in HDFC Flexi Cap Fund through the following steps:\nComplete your KYC Keep PAN, Aadhaar and bank details ready.\nChoose Investment Mode SIP – invest a fixed amount monthly Lump Sum – invest one time\nSelect Plan & Option Direct or Regular Plan Growth or IDCW option\nEnter Amount & Payment Details Set SIP date or make payment online.\nConfirm & Start Investing Your investment will be processed and units will be allotted.\nInception Date\nInception Date: 01/01/2013\nMin SIP\nMin SIP: ₹ 100\nEntry Load\nAn entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.\nTER\nThe Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.\nIncluding Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio\nTER: 0.74\nLock in\nA lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.\nNAV\nNet Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.\nExit Load\nIn respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment.\nNo Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment.\nFAQs\nHDFC Flexi Cap Fund is an open-ended equity mutual fund that invests across large-cap, mid-cap, and small-cap stocks, giving the fund manager flexibility to capture opportunities across market segments.\nA flexi cap fund dynamically allocates investments across different market capitalizations based on market conditions, valuations, and growth opportunities.\nThe main advantage is flexibility — the fund manager can shift allocation between large, mid, and small caps to optimize risk-reward potential. Please refer Scheme Documents above for more details\nYes, it is generally suited for investors with a long-term horizon (5+ years) who want diversified equity exposure.\nInvestors seeking long-term capital appreciation, diversification across market caps, and professional portfolio management may consider this fund.\nSince it invests in equities across market caps, the fund carries market risk. However, diversification across large, mid, and small caps aims to manage volatility.\nFlexi Cap funds have complete flexibility in allocation across market caps, whereas Multi Cap funds follow SEBI-defined minimum allocation rules for each market segment.\nThe fund follows a diversified approach focusing on quality businesses, valuation discipline, and long-term growth opportunities across sectors and market caps.\nUnlike large-cap funds that mainly invest in large cap companies, this fund can invest across the entire market spectrum, providing wider growth opportunities.\nThe minimum SIP amount for HDFC Flexi Cap Fund is ₹100 (or as specified by the scheme). Investors can start a Systematic Investment Plan with small periodic investments and increase the amount over time based on their financial goals.\nYou can refer website or the scheme information document for the latest investment requirements.\nHDFC Flexi Cap Fund is benchmarked against NIFTY 500 Total Returns Index (TRI), which represents the performance of a broad range of companies across different market capitalisations.",
+ "blocks": [
+  {
+   "kind": "heading",
+   "level": 1,
+   "section_path": [
+    "HDFC Flexi Cap Fund"
+   ],
+   "text": "HDFC Flexi Cap Fund",
+   "start": 0,
+   "end": 19,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "About HDFC Flexi Cap Fund"
+   ],
+   "text": "About HDFC Flexi Cap Fund",
+   "start": 20,
+   "end": 45,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "About HDFC Flexi Cap Fund"
+   ],
+   "text": "An open ended dynamic equity scheme investing across large cap, mid cap & small cap stocks",
+   "start": 46,
+   "end": 136,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "What is HDFC Flexi Cap Fund?"
+   ],
+   "text": "What is HDFC Flexi Cap Fund?",
+   "start": 137,
+   "end": 165,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "What is HDFC Flexi Cap Fund?"
+   ],
+   "text": "Fund Description: HDFC Flexi Cap Fund is an open-ended equity mutual fund scheme that invests across large-cap, mid-cap, and small-cap companies.",
+   "start": 166,
+   "end": 311,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "What is HDFC Flexi Cap Fund?",
+    "This allows the fund to combine"
+   ],
+   "text": "This allows the fund to combine",
+   "start": 312,
+   "end": 343,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "What is HDFC Flexi Cap Fund?",
+    "This allows the fund to combine"
+   ],
+   "text": "Stability from established market leaders",
+   "start": 344,
+   "end": 385,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "What is HDFC Flexi Cap Fund?",
+    "This allows the fund to combine"
+   ],
+   "text": "Growth potential from mid-sized companies",
+   "start": 386,
+   "end": 427,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "What is HDFC Flexi Cap Fund?",
+    "This allows the fund to combine"
+   ],
+   "text": "Emerging opportunities from smaller businesses",
+   "start": 428,
+   "end": 474,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "Who can consider HDFC Flexi Cap Fund?"
+   ],
+   "text": "Who can consider HDFC Flexi Cap Fund?",
+   "start": 475,
+   "end": 512,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "Who can consider HDFC Flexi Cap Fund?",
+    "This fund may suit investors who"
+   ],
+   "text": "This fund may suit investors who",
+   "start": 513,
+   "end": 545,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "Who can consider HDFC Flexi Cap Fund?",
+    "This fund may suit investors who"
+   ],
+   "text": "Have a long-term investment horizon (5+ years)",
+   "start": 546,
+   "end": 592,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "Who can consider HDFC Flexi Cap Fund?",
+    "This fund may suit investors who"
+   ],
+   "text": "Want diversified equity exposure across market caps",
+   "start": 593,
+   "end": 644,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "Who can consider HDFC Flexi Cap Fund?",
+    "This fund may suit investors who"
+   ],
+   "text": "Are comfortable with short-term market volatility for long-term growth",
+   "start": 645,
+   "end": 715,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing"
+   ],
+   "text": "How to start investing",
+   "start": 716,
+   "end": 738,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing"
+   ],
+   "text": "Investors can start investing in HDFC Flexi Cap Fund through the following steps:",
+   "start": 739,
+   "end": 820,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing"
+   ],
+   "text": "Complete your KYC Keep PAN, Aadhaar and bank details ready.",
+   "start": 821,
+   "end": 880,
+   "topics": [
+    "kyc"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing"
+   ],
+   "text": "Choose Investment Mode SIP – invest a fixed amount monthly Lump Sum – invest one time",
+   "start": 881,
+   "end": 966,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing"
+   ],
+   "text": "Select Plan & Option Direct or Regular Plan Growth or IDCW option",
+   "start": 967,
+   "end": 1032,
+   "topics": [
+    "plan_identity"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing"
+   ],
+   "text": "Enter Amount & Payment Details Set SIP date or make payment online.",
+   "start": 1033,
+   "end": 1100,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing"
+   ],
+   "text": "Confirm & Start Investing Your investment will be processed and units will be allotted.",
+   "start": 1101,
+   "end": 1188,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "Inception Date"
+   ],
+   "text": "Inception Date",
+   "start": 1189,
+   "end": 1203,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "Inception Date"
+   ],
+   "text": "Inception Date: 01/01/2013",
+   "start": 1204,
+   "end": 1230,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "Min SIP"
+   ],
+   "text": "Min SIP",
+   "start": 1231,
+   "end": 1238,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "Min SIP"
+   ],
+   "text": "Min SIP: ₹ 100",
+   "start": 1239,
+   "end": 1253,
+   "topics": [
+    "minimum_investment"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "Entry Load"
+   ],
+   "text": "Entry Load",
+   "start": 1254,
+   "end": 1264,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "Entry Load"
+   ],
+   "text": "An entry load is a fee charged to investors when they purchase units of a Mutual Fund scheme. This fee was used to cover distribution and marketing expenses incurred by the Asset Management Company (AMC). Currently, Mutual Funds in India do not levy entry loads.",
+   "start": 1265,
+   "end": 1527,
+   "topics": [
+    "fee_definition"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "TER"
+   ],
+   "text": "TER",
+   "start": 1528,
+   "end": 1531,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "TER"
+   ],
+   "text": "The Total Expense Ration (TER) represents the costs for running and managing a Mutual Fund scheme. It is calculated as a percentage of the scheme’s average Net Asset Value (NAV). The daily NAV of a Mutual Fund is disclosed after deducting these expenses.",
+   "start": 1532,
+   "end": 1786,
+   "topics": [
+    "expense_ratio",
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "TER"
+   ],
+   "text": "Including Additional Expenses and Goods and Service Tax on Management Fees, if any. Click here to view the Total Expense Ratio",
+   "start": 1787,
+   "end": 1913,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "field",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "TER"
+   ],
+   "text": "TER: 0.74",
+   "start": 1914,
+   "end": 1923,
+   "topics": [
+    "expense_ratio"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "Lock in"
+   ],
+   "text": "Lock in",
+   "start": 1924,
+   "end": 1931,
+   "topics": [
+    "lock_in"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "Lock in"
+   ],
+   "text": "A lock-in period is the fixed duration during which investors cannot sell or redeem their investments/Mutual Fund units. For example, Equity Linked Savings Schemes (ELSS) Funds have a 3-year lock-in.",
+   "start": 1932,
+   "end": 2131,
+   "topics": [
+    "lock_in",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 5,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "NAV"
+   ],
+   "text": "NAV",
+   "start": 2132,
+   "end": 2135,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "How to start investing",
+    "NAV"
+   ],
+   "text": "Net Asset Value (NAV) per unit is the total market value of securities of a scheme minus liabilities divided by the total number of outstanding units on a given date.",
+   "start": 2136,
+   "end": 2302,
+   "topics": [
+    "nav"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "Exit Load"
+   ],
+   "text": "Exit Load",
+   "start": 2303,
+   "end": 2312,
+   "topics": [
+    "exit_load"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "Exit Load"
+   ],
+   "text": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment.",
+   "start": 2313,
+   "end": 2474,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "Exit Load"
+   ],
+   "text": "No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment.",
+   "start": 2475,
+   "end": 2576,
+   "topics": [
+    "exit_load",
+    "redemption"
+   ]
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "FAQs",
+   "start": 2577,
+   "end": 2581,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "HDFC Flexi Cap Fund is an open-ended equity mutual fund that invests across large-cap, mid-cap, and small-cap stocks, giving the fund manager flexibility to capture opportunities across market segments.",
+   "start": 2582,
+   "end": 2784,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "A flexi cap fund dynamically allocates investments across different market capitalizations based on market conditions, valuations, and growth opportunities.",
+   "start": 2785,
+   "end": 2941,
+   "topics": [
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "The main advantage is flexibility — the fund manager can shift allocation between large, mid, and small caps to optimize risk-reward potential. Please refer Scheme Documents above for more details",
+   "start": 2942,
+   "end": 3138,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "Yes, it is generally suited for investors with a long-term horizon (5+ years) who want diversified equity exposure.",
+   "start": 3139,
+   "end": 3254,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "Investors seeking long-term capital appreciation, diversification across market caps, and professional portfolio management may consider this fund.",
+   "start": 3255,
+   "end": 3402,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "Since it invests in equities across market caps, the fund carries market risk. However, diversification across large, mid, and small caps aims to manage volatility.",
+   "start": 3403,
+   "end": 3567,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "Flexi Cap funds have complete flexibility in allocation across market caps, whereas Multi Cap funds follow SEBI-defined minimum allocation rules for each market segment.",
+   "start": 3568,
+   "end": 3737,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "The fund follows a diversified approach focusing on quality businesses, valuation discipline, and long-term growth opportunities across sectors and market caps.",
+   "start": 3738,
+   "end": 3898,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "Unlike large-cap funds that mainly invest in large cap companies, this fund can invest across the entire market spectrum, providing wider growth opportunities.",
+   "start": 3899,
+   "end": 4058,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "The minimum SIP amount for HDFC Flexi Cap Fund is ₹100 (or as specified by the scheme). Investors can start a Systematic Investment Plan with small periodic investments and increase the amount over time based on their financial goals.",
+   "start": 4059,
+   "end": 4293,
+   "topics": [
+    "minimum_investment",
+    "scheme_category"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "You can refer website or the scheme information document for the latest investment requirements.",
+   "start": 4294,
+   "end": 4390,
+   "topics": [
+    "general"
+   ]
+  },
+  {
+   "kind": "list_item",
+   "level": 0,
+   "section_path": [
+    "HDFC Flexi Cap Fund",
+    "FAQs"
+   ],
+   "text": "HDFC Flexi Cap Fund is benchmarked against NIFTY 500 Total Returns Index (TRI), which represents the performance of a broad range of companies across different market capitalisations.",
+   "start": 4391,
+   "end": 4574,
+   "topics": [
+    "scheme_category"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "topic": "minimum_investment",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "Min SIP: ₹ 100",
+   "section": "Min SIP",
+   "scheme_id": "hdfc-flexi-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 1239,
+   "end": 1253
+  },
+  {
+   "topic": "expense_ratio",
+   "value": "0.74",
+   "unit": "unstated",
+   "excerpt": "TER: 0.74",
+   "section": "TER",
+   "scheme_id": "hdfc-flexi-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 1914,
+   "end": 1923
+  },
+  {
+   "topic": "exit_load",
+   "value": "1.00",
+   "unit": "percent",
+   "excerpt": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-flexi-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 2313,
+   "end": 2474
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-flexi-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 2313,
+   "end": 2474
+  },
+  {
+   "topic": "exit_load",
+   "value": "1",
+   "unit": "years",
+   "excerpt": "No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment.",
+   "section": "Exit Load",
+   "scheme_id": "hdfc-flexi-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": true,
+   "start": 2475,
+   "end": 2576
+  },
+  {
+   "topic": "minimum_investment",
+   "value": "100",
+   "unit": "inr",
+   "excerpt": "The minimum SIP amount for HDFC Flexi Cap Fund is ₹100 (or as specified by the scheme).",
+   "section": "FAQs",
+   "scheme_id": "hdfc-flexi-cap",
+   "plan_type": "direct",
+   "effective_date": null,
+   "illustrative": false,
+   "has_conditions": false,
+   "start": 4059,
+   "end": 4146
+  }
+ ],
+ "content_sha256": "2742b7f9ba5c80d938da2cb679bcd26b056d3ca57d1ab29baec119ade062f26e"
+}
