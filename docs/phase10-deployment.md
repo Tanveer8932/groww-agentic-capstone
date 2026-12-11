@@ -31,9 +31,125 @@ No genuine scheduled weekly slot occurs before the submission deadline (next slo
 
 ## 2. Deployed service (Railway)
 
-Recorded only after verification against the real URL. Status at the time of writing: **pending
-operator setup** (Railway dashboard: service from GitHub, volume `/data`, variables). See §3.
+| Field | Value |
+|---|---|
+| URL | https://groww-agentic-capstone-production.up.railway.app/ |
+| Repository / commit deployed | https://github.com/Tanveer8932/groww-agentic-capstone (`main`) |
+| Plan | Railway Free (see limitations in §4) |
+| Access | Whole-app sign-in (`APP_ACCESS_MODE=operator`); evaluator account `evaluator`, password shared privately |
 
-## 3. Results of deployed verification
+### 2a. Operator-confirmed setup (Railway dashboard and deploy logs, reported by the operator)
 
-_Not yet performed._
+Not independently observable from outside the container; recorded as the operator's confirmation.
+
+* Service Online; persistent volume mounted at `/data`.
+* `init_db` → SQLite schema v7; demonstration database seeded (first start).
+* Streamlit listening on `0.0.0.0:8080` (Railway-injected `PORT=8080`).
+* Public application loads; application-wide sign-in screen renders; evaluator sign-in succeeds.
+
+### 2b. Port mismatch: diagnosis and correction
+
+| | |
+|---|---|
+| Symptom | Service Online and deploy log healthy, but the public domain returned Railway's "Application failed to respond" page |
+| Diagnosis | The public domain's **target port was 8501** (the Dockerfile's `EXPOSE 8501` / the entrypoint's fallback default), while Railway injected **`PORT=8080`**. The entrypoint runs `streamlit --server.port=$PORT`, so Streamlit listened on 8080 and nothing answered on 8501. |
+| Correction | Railway → Service → Settings → Networking → domain target port changed to **8080**. No code, image, variable or volume change; the database was not reset. |
+| Result | Public URL and health endpoint respond over HTTPS (§3). |
+| Guidance added | [deploy/README.md](../deploy/README.md) step 5 + troubleshooting: the target port must equal the injected `PORT` shown in the deploy log. |
+
+## 3. Results of deployed verification (2026-12-11, from this workstation)
+
+### 3a. HTTPS and health (curl)
+
+| Check | Result |
+|---|---|
+| `GET https://…/` | 200 `text/html` (Streamlit shell), TLS verification ok (`ssl_verify_result=0`) |
+| `GET https://…/_stcore/health` | 200 `ok` |
+| `GET http://…/` | 301 → `https://…/` |
+
+### 3b. Authenticated eight-page smoke (headless Edge via the Chrome DevTools Protocol)
+
+Read-only: nothing was submitted, approved, authorized or executed. The evaluator password was read
+from the local secrets file, typed into the form and never printed or stored; every page's text was
+checked for it (`password_leaked=false` everywhere). Evidence:
+`eval/results/phase10_deployed_smoke_v1.json` (run 1, 15:16:53–15:18:01Z).
+
+| Check | Result |
+|---|---|
+| Gate before sign-in | Shown; 0 metrics, 0 navigation links rendered |
+| Wrong password | Refused; gate stays, 0 metrics |
+| Sign-in (`evaluator`) | Succeeded; 8 navigation links |
+| Overview | 0 exceptions, 0 errors, 1 warning (demonstration banner), 15 metrics; `DEMONSTRATION` marker |
+| Investor Queue | 0 exceptions, 0 errors, 2 warnings |
+| Weekly Pulse | 0 exceptions, 0 errors, 2 warnings, 8 metrics |
+| Canonical Library | 0 exceptions, 0 errors, 1 warning, 4 metrics |
+| Approval Center | 0 exceptions, 0 errors, 1 warning; "Signed in as" + ledger markers |
+| Official Sources | 0 exceptions, 0 errors, 1 warning, 4 metrics; reconstructed-corpus disclosure |
+| Evaluations | 0 exceptions, 0 errors, 1 warning; Phase 9 results + claims |
+| Settings | 0 exceptions, 0 errors, 1 warning; `dry_run` |
+| Sign-out | Clicked (server-side session closed) |
+
+Warnings are the expected labels (demonstration banner on every page; synthetic/insufficient-data
+notes). **Incident during verification:** a second and third scripted run (intended only to capture
+full page text) hit the login lockout (5 failures in 15 min, `operator_auth_events`): run 1's
+deliberate wrong password, run 2's wrong password and its sign-in (run 2 stalled; its sign-in
+outcome was not captured), and run 3's attempts (run 3 showed "Too many failed attempts"). The lockout behaved as designed. No further
+attempt was made until the window expired; see §3c.
+
+### 3c. Heading-verified re-run and deployed configuration (run 5, 15:56:53–15:57:58Z)
+
+Evidence: `eval/results/phase10_deployed_smoke_v2.json`. Run 4 (15:55Z) signed in and rendered
+4 pages with 0 exceptions, then the harness's sidebar clicks stopped navigating (page stayed on
+Canonical Library); it was discarded and the harness changed to accept a page only when its `<h1>`
+equals the page title. Run 5: one sign-in, no wrong-password attempt.
+
+| Check | Result |
+|---|---|
+| Gate / sign-in | Gate shown (0 metrics); sign-in succeeded; signed out at the end |
+| 8 pages, `<h1>` matches title | 8/8; **0 exceptions, 0 errors** on every page; warnings 1–2 (labels); `password_leaked=false` |
+| Knowledge index (Settings readiness) | *Verified locally* — **85 chunks; manifest integrity verified on load** |
+| Official sources | 16 registered, 10 verified, 6 stale or never checked, 85 indexed chunks; reconstructed-corpus disclosure and KIM robots-403 limitation shown |
+| Database | SQLite **schema version 7**; demonstration DB; runtime data not in OneDrive |
+| Evaluation evidence (Evaluations) | Phase 9 assembled-system evaluation (labelled synthetic / historical / dry run), 38-claim grounding section, privacy canaries, all Phase 3–9 result files listed; live MCP stated as ledger-only (Phase 8.1) |
+| External execution | Mode **`dry_run`**; "no recorded live delivery"; Groq *Not configured*; MCP *Not configured* |
+| Operator auth | 1 operator account configured; Approval Center shows "Signed in as operator:evaluator" |
+| Scheduler (Overview) | `weekday=1 09:00 Asia/Kolkata` · **external trigger declared, not verified** · last scheduled slot 2026-W49 `insufficient_data` (`no_live_data`) **via evaluation** (the Phase 9 evaluation row in the seed, not a scheduled run) |
+
+### 3d. What could not be verified from outside the container
+
+* **supercronic is running / an hourly tick has fired on Railway.** No shell access to the Railway
+  container was used, and a tick on an already-finished slot only records a refused duplicate
+  trigger, which no page displays. Verified only in the local container (§1). The dashboard
+  correctly reports the trigger as *declared, not verified*.
+* **No genuine scheduled weekly run has occurred.** The next configured slot is Monday 2026-12-14
+  09:00 IST, after the deadline. With no live Play Store reviews in the demo, a scheduled run would
+  end in `insufficient_data`.
+* **Volume persistence across a Railway redeploy/restart.** The volume mount at `/data` is the
+  operator's confirmation; restart persistence was verified only locally (§1). The seeded data is
+  identical on a fresh volume, so page counts alone cannot prove persistence.
+* No investor question was submitted on the hosted app (read-only smoke). The investor pipeline in
+  the same image was verified locally (§1).
+* Memory usage on Railway was not measured (local peak 329 MB under a 512 MB cap).
+
+### 3e. Known display inconsistency (not fixed; no code change at closure)
+
+The Settings **Readiness** row "Weekly scheduler" still shows the Phase 8 label *Not implemented —
+External scheduling is Phase 9; weekly runs are started manually*
+(`ui/readmodels.py`, asserted by `tests/unit/test_phase8_readmodels.py`). It is out of date: the
+scheduler tick exists (Phase 9) and the container cron is configured (Phase 10). The Overview line
+and the Settings **Weekly scheduling** table show the accurate status (*declared, not verified*).
+
+## 4. Limitations carried into submission
+
+* **Railway Free:** 0.5 GB RAM / 1 vCPU, 0.5 GB volume, $1/month credit shared with the MCP
+  service; the service **sleeps when idle**, so no cron trigger fires while asleep (catch-up of the
+  latest due slot after wake). First request after sleep is slow.
+* **Reconstructed official corpus** (IR-05 partial); snapshots from 2026-12-06, not refreshed in the
+  deployment; HDFC KIM PDFs blocked by robots policy.
+* **Demonstration data only:** historical reviews, synthetic questions/fixtures, test approvals,
+  dry-run executions. No LLM or MCP secrets in the deployment.
+* **Credential rotation outstanding:** the Google OAuth client/tokens and the MCP bearer token
+  exposed during Phase 8.1 troubleshooting must be rotated by the operator before any further live
+  use. Rotate the `evaluator` password after grading (new hash → `OPERATOR_ACCOUNTS`).
+* Login lockout: 5 failed sign-ins in 15 minutes lock the account for the rest of the window
+  (observed during this verification).

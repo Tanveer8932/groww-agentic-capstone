@@ -132,7 +132,10 @@ stores, or Nutrition/Dubai business logic.
   missing files and never overwrites a DB; `DATABASE_URL` is the labelled demo DB; `APP_ACCESS_MODE=operator`
   gates every page with `OPERATOR_ACCOUNTS`; `EXTERNAL_ACTION_MODE=dry_run`; no LLM/MCP secrets in the
   deployment. Sanitized evidence in `eval/results/*.json` and `deploy/seed/` is committed deliberately
-  (`.gitignore` exceptions); everything else in those patterns stays ignored.
+  (`.gitignore` exceptions); everything else in those patterns stays ignored. Railway's public-domain
+  target port must equal the injected `PORT` (8080 here), not the Dockerfile's `EXPOSE 8501`. Hosted
+  smoke tests sign in at most once per run (5 failures / 15 min lock the account); never reset the
+  deployed volume or DB.
 - Phase 9 evaluation: `jobs.phase9_eval` uses only production services on an isolated eval DB;
   approvals by an authenticated `test-operator:`; dry-run delivery only (no mocked-live rows in
   demo DBs, so ledger-derived *Live verified* can never come from them). Official file
@@ -227,7 +230,7 @@ Never weaken a privacy assertion to make a test pass.
 | 8 | Professional dashboard, UX and interface validation | Completed (accepted; 8 pages; AppTest click-through; dry-run only; no schema change) |
 | 8.1 | Live Groq and live MCP integration | Completed (accepted; Groq: strict-schema transform, safe provider error classes, corrected telemetry, live retest §2a; MCP: one live Docs append + one live Gmail draft 2026-12-10, §3b, `eval/results/phase8_1_live_mcp_v1.json`; execution UX in-flight guard; ledger-derived MCP health; 797 offline tests) |
 | 9 | Scheduling and assembled-system evaluations | Completed (accepted; scheduler tick + migration 0007, no external trigger configured; `eval/results/phase9_evaluation_v1.json`; demo DB `phase9_demo_*`; flaky revision test fixed) |
-| 10 | Deployment and submission | In progress 2026-12-11 (Dockerfile + supercronic + `/data` volume on Railway; `APP_ACCESS_MODE=operator` whole-app gate; `deploy/seed/` demo DB + index; evidence files packaged; `docs/phase10-deployment.md`) |
+| 10 | Deployment and submission | Completed 2026-12-11 — awaiting review (Railway: https://groww-agentic-capstone-production.up.railway.app/; Dockerfile + supercronic + `/data` volume; `APP_ACCESS_MODE=operator` whole-app gate; `deploy/seed/` demo DB + index; hosted read-only smoke 8/8 pages, `eval/results/phase10_deployed_smoke_v1.json`/`_v2.json`; port fix: Railway domain target port must equal the injected `PORT` (8080); DP-01 Partial — no scheduler-triggered run yet; `docs/phase10-deployment.md`) |
 
 ## 11. Prohibitions
 

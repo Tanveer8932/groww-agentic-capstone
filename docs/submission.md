@@ -9,7 +9,9 @@
 | Item | Value |
 |---|---|
 | GitHub repository | https://github.com/Tanveer8932/groww-agentic-capstone |
-| Deployed application | Recorded in [phase10-deployment.md](phase10-deployment.md) §2 once verified (sign-in required; `evaluator` credentials shared privately in the form) |
+| Deployed application | https://groww-agentic-capstone-production.up.railway.app/ (sign-in required; operator ID `evaluator`, password shared privately in the form — never in the repository) |
+| Health endpoint | https://groww-agentic-capstone-production.up.railway.app/_stcore/health → `ok` |
+| Deployment verification | [phase10-deployment.md](phase10-deployment.md) §2–3 |
 | Demo script | [demo-script.md](demo-script.md) |
 
 ## 2. Short project description (paste into the form)
@@ -50,11 +52,24 @@ scheduler) · [architecture.md](architecture.md) · [bidirectional-integration.m
 | 10 | Live MCP: 1 Google Docs append (1621 chars) + 1 Gmail draft (never sent), 2026-12-10, per-action operator authorization; 3 earlier failed Docs attempts disclosed | **Genuine live integration** | `eval/results/phase8_1_live_mcp_v1.json`, [live-integration-setup.md §3b](live-integration-setup.md) |
 | 10b | Live Groq retest: 17 requests, 14 structured outputs accepted, 0 provider errors | **Genuine live integration** | `eval/results/phase8_1_live_llm_smoke_retest_v1.json` |
 | 11 | Scheduling: idempotent tick, 22 scheduler tests, container cron, controlled manual ticks (claim, duplicate refusal, insufficient data, restart persistence) | Automated tests + controlled manual trigger (**not** a scheduled run) | [scheduling.md](scheduling.md), [phase10-deployment.md](phase10-deployment.md) |
+| 12 | Hosted deployment: HTTPS + health `ok`; sign-in gate; wrong password refused; 8/8 pages, 0 exceptions / 0 errors; index 85 chunks (manifest verified); schema v7; `dry_run`; port-mismatch fix (target port 8501 → injected `PORT` 8080) | Read-only authenticated browser smoke of the real URL | [phase10-deployment.md §2–3](phase10-deployment.md), `eval/results/phase10_deployed_smoke_v1.json`, `…_v2.json` |
 | — | Requirements coverage | — | [requirements-matrix.md](requirements-matrix.md) |
 
 ## 12. Known limitations
 
-See [README §14](../README.md#14-known-limitations).
+See [README §14](../README.md#14-known-limitations) and [phase10-deployment.md §3d–4](phase10-deployment.md)
+(not verifiable from outside the container: a Railway cron firing and restart persistence; no
+genuine scheduled weekly run before the deadline; Railway Free sleeps when idle; reconstructed
+corpus; credential rotation outstanding).
+
+## 13. Evaluator access
+
+1. Open https://groww-agentic-capstone-production.up.railway.app/ (the first load after idle can
+   take a while on Railway Free).
+2. Operator ID `evaluator`; password as supplied privately with the submission.
+3. Five failed attempts in 15 minutes lock the account for the rest of that window.
+4. Everything is a labelled demonstration: historical reviews, synthetic questions, test approvals,
+   dry-run executions. Nothing is sent to Google Docs or Gmail from the deployment.
 
 ## Recording (if a video is required)
 

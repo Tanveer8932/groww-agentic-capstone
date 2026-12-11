@@ -77,7 +77,22 @@ MCP service. A paid plan is not required for the demonstration and was not purch
    `DATABASE_URL=sqlite:////data/demo/phase9_demo.db`, `WEEKLY_SCHEDULE_PLATFORM=container_cron`.
    **Do not set** `GROQ_API_KEY`, `MCP_ENDPOINT` or `MCP_BEARER_TOKEN` in the demo deployment.
 5. Service → **Settings → Networking → Generate Domain** (HTTPS `*.up.railway.app`).
+   **The domain's target port must equal the port Streamlit actually listens on**, i.e. the `PORT`
+   value Railway injects into the container (the entrypoint uses `--server.port=$PORT`, falling back
+   to 8501 only when `PORT` is unset). Read the real port from the deploy log line
+   `URL: http://0.0.0.0:<port>` and set the domain's target port to that number. Do not rely on the
+   Dockerfile's `EXPOSE 8501`, which is documentation only.
 6. Deploy. Check `https://<domain>/_stcore/health` returns `ok`, then sign in as `evaluator`.
+
+### Troubleshooting: "Application failed to respond" while the deploy log shows Streamlit running
+
+Observed in this deployment on 2026-12-11: the service was Online, the volume was mounted, schema v7
+was initialised and the demo DB was seeded, but the public URL returned Railway's
+application-failed-to-respond page. Cause: the public domain targeted port **8501** while Railway had
+injected `PORT=8080`, so Streamlit was listening on `0.0.0.0:8080` and nothing answered on 8501.
+Fix: Service → Settings → Networking → edit the domain's target port to **8080** (the injected
+`PORT`). No rebuild, variable change or volume change is needed. Afterwards `/_stcore/health`
+returned `ok` over HTTPS. Record: [docs/phase10-deployment.md](../docs/phase10-deployment.md) §2.
 
 ## Evaluator access procedure
 

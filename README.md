@@ -11,7 +11,7 @@ loop** (Google Play reviews → weekly product pulse), linked in both directions
 | | |
 |---|---|
 | Repository | https://github.com/Tanveer8932/groww-agentic-capstone |
-| Deployed demo | See [Deployment status](#deployment-status) (access-protected; credentials shared privately) |
+| Deployed demo | https://groww-agentic-capstone-production.up.railway.app/ (sign-in required; `evaluator` credentials shared privately) — [Deployment status](#deployment-status) |
 | Submission package | [docs/submission.md](docs/submission.md) · demo script [docs/demo-script.md](docs/demo-script.md) |
 
 ## 1. Problem
@@ -186,8 +186,16 @@ under a 512 MB cap. Steps, variables, evaluator access and credential rotation:
 
 ### Deployment status
 
-See [docs/phase10-deployment.md](docs/phase10-deployment.md) for the verified URL (recorded only
-after it was checked) and the verification results.
+**Live:** https://groww-agentic-capstone-production.up.railway.app/ — verified 2026-12-11 from
+outside: HTTPS 200, `/_stcore/health` → `ok`, sign-in gate shown before any data, wrong password
+refused, `evaluator` sign-in, all 8 pages rendered with 0 exceptions / 0 errors, knowledge index 85
+chunks with manifest integrity verified, schema v7, `dry_run`
+(`eval/results/phase10_deployed_smoke_v1.json`, `…_v2.json`). Not verifiable from outside: that
+supercronic has fired on Railway, and volume persistence across a Railway restart (both verified
+in the local container only). The initial "application failed to respond" was a Railway domain
+target port (8501) that did not match the injected `PORT` (8080); see
+[deploy/README.md](deploy/README.md#troubleshooting-application-failed-to-respond-while-the-deploy-log-shows-streamlit-running).
+Full record: [docs/phase10-deployment.md](docs/phase10-deployment.md).
 
 ## 13. Demo walkthrough
 
@@ -212,6 +220,10 @@ historical), **synthetic** investor questions and review fixtures, **test** oper
   (catch-up after wake); no genuine scheduled weekly slot has fired before the deadline. No live
   Play Store reviews exist in the demo, so scheduled runs end in `insufficient_data`.
 * SQLite on a single volume (one replica). PostgreSQL is designed for but not implemented.
+* The Settings *Readiness* row "Weekly scheduler" still shows a stale Phase 8 label ("Not
+  implemented"); the Overview line and the Settings *Weekly scheduling* table show the accurate
+  status (*declared, not verified*).
+* Rotate the `evaluator` password after grading.
 * Privacy detection is pattern-based; it is not universal PII detection.
 
 ## Documentation index

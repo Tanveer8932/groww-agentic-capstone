@@ -1,0 +1,120 @@
+{
+  "label": "PHASE 10 DEPLOYED SMOKE (run 1) - read-only authenticated browser smoke of the hosted Railway URL; headless Edge via Chrome DevTools Protocol; operator evaluator; password read from a local secrets file, never printed or stored; nothing submitted, approved, authorized or executed; one deliberate wrong-password attempt to test refusal.",
+  "method": "Navigate to URL, check sign-in gate, one wrong password, sign in, click each of the 8 sidebar links, count Streamlit exception/error/warning/metric elements, check page markers and that the password string never appears in page text, then sign out.",
+  "url": "https://groww-agentic-capstone-production.up.railway.app/",
+  "started_utc": "2026-12-11T15:16:53Z",
+  "gate": {
+    "shown": true,
+    "seconds": 7.2,
+    "metrics_before_sign_in": 0,
+    "nav_links_before_sign_in": 0
+  },
+  "wrong_password_refused": true,
+  "signed_in": true,
+  "sign_in_seconds": 5.2,
+  "pages": {
+    "Overview": {
+      "nav_clicked": true,
+      "render_seconds": 3.0,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 15,
+      "still_signed_in": true,
+      "markers": {
+        "DEMONSTRATION": true
+      },
+      "password_leaked": false
+    },
+    "Investor Queue": {
+      "nav_clicked": true,
+      "render_seconds": 4.0,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 2,
+      "metrics": 0,
+      "still_signed_in": true,
+      "markers": {},
+      "password_leaked": false
+    },
+    "Weekly Pulse": {
+      "nav_clicked": true,
+      "render_seconds": 5.1,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 2,
+      "metrics": 8,
+      "still_signed_in": true,
+      "markers": {},
+      "password_leaked": false
+    },
+    "Canonical Library": {
+      "nav_clicked": true,
+      "render_seconds": 3.0,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 4,
+      "still_signed_in": true,
+      "markers": {},
+      "password_leaked": false
+    },
+    "Approval Center": {
+      "nav_clicked": true,
+      "render_seconds": 3.0,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 0,
+      "still_signed_in": true,
+      "markers": {
+        "Signed in as": true,
+        "ledger": true
+      },
+      "password_leaked": false
+    },
+    "Official Sources": {
+      "nav_clicked": true,
+      "render_seconds": 3.0,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 4,
+      "still_signed_in": true,
+      "markers": {
+        "reconstructed": true
+      },
+      "password_leaked": false
+    },
+    "Evaluations": {
+      "nav_clicked": true,
+      "render_seconds": 3.1,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 0,
+      "still_signed_in": true,
+      "markers": {
+        "Phase 9": true,
+        "claim": true
+      },
+      "password_leaked": false
+    },
+    "Settings": {
+      "nav_clicked": true,
+      "render_seconds": 3.0,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 0,
+      "still_signed_in": true,
+      "markers": {
+        "dry_run": true
+      },
+      "password_leaked": false
+    }
+  },
+  "all_pages_ok": true,
+  "signed_out": true,
+  "finished_utc": "2026-12-11T15:18:01Z"
+}

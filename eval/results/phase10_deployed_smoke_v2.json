@@ -1,0 +1,148 @@
+{
+  "label": "PHASE 10 DEPLOYED SMOKE (run 5, heading-verified) - read-only authenticated browser smoke of the hosted Railway URL; headless Edge via Chrome DevTools Protocol; operator evaluator; password never printed or stored; nothing submitted, approved, authorized or executed. Each page counted only after its h1 equals the page title. Wrong-password test skipped (recorded in v1) to avoid the login lockout. Run 4 (not kept) signed in and rendered 4 pages with 0 exceptions, then the harness stopped navigating; run 5 replaces it.",
+  "deployed_values_read_from_page_text": {
+    "knowledge_index": "Verified locally - 85 chunks; manifest integrity verified on load",
+    "database": "SQLite schema version 7",
+    "official_sources": "16 registered, 10 verified, 6 stale or never checked, 85 indexed chunks; reconstructed-corpus disclosure shown",
+    "external_execution": "Mode dry_run; no recorded live delivery",
+    "groq": "Not configured",
+    "mcp": "Not configured",
+    "operator_auth": "1 operator account configured",
+    "scheduler_overview": "weekday=1 09:00 Asia/Kolkata; external trigger declared, not verified; last scheduled slot 2026-W49 insufficient_data (no_live_data) via evaluation",
+    "settings_readiness_row_weekly_scheduler": "Not implemented (stale Phase 8 label; disclosed)",
+    "evaluations": "Phase 9 assembled-system evaluation, 38-claim grounding section, result files listed",
+    "approval_center": "Signed in as operator:evaluator; external action mode dry_run; execution ledger tab present"
+  },
+  "url": "https://groww-agentic-capstone-production.up.railway.app/",
+  "started_utc": "2026-12-11T15:56:53Z",
+  "gate": {
+    "shown": true,
+    "seconds": 6.1,
+    "metrics_before_sign_in": 0,
+    "nav_links_before_sign_in": 0
+  },
+  "wrong_password_test": "skipped (recorded in run 1; avoids lockout)",
+  "signed_in": true,
+  "sign_in_seconds": 9.1,
+  "pages": {
+    "Approval Center": {
+      "nav_clicked": true,
+      "h1": "Approval Center",
+      "h1_matches": true,
+      "render_seconds": 4.1,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 0,
+      "still_signed_in": true,
+      "markers": {
+        "Signed in as": true,
+        "ledger": true
+      },
+      "password_leaked": false
+    },
+    "Official Sources": {
+      "nav_clicked": true,
+      "h1": "Official Sources",
+      "h1_matches": true,
+      "render_seconds": 3.0,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 4,
+      "still_signed_in": true,
+      "markers": {
+        "reconstructed": true
+      },
+      "password_leaked": false
+    },
+    "Evaluations": {
+      "nav_clicked": true,
+      "h1": "Evaluations",
+      "h1_matches": true,
+      "render_seconds": 3.1,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 0,
+      "still_signed_in": true,
+      "markers": {
+        "Phase 9": true,
+        "claim": true
+      },
+      "password_leaked": false
+    },
+    "Settings": {
+      "nav_clicked": true,
+      "h1": "Settings",
+      "h1_matches": true,
+      "render_seconds": 3.0,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 0,
+      "still_signed_in": true,
+      "markers": {
+        "dry_run": true
+      },
+      "password_leaked": false
+    },
+    "Overview": {
+      "nav_clicked": true,
+      "h1": "Overview",
+      "h1_matches": true,
+      "render_seconds": 3.1,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 15,
+      "still_signed_in": true,
+      "markers": {
+        "DEMONSTRATION": true
+      },
+      "password_leaked": false
+    },
+    "Investor Queue": {
+      "nav_clicked": true,
+      "h1": "Investor Queue",
+      "h1_matches": true,
+      "render_seconds": 3.1,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 2,
+      "metrics": 0,
+      "still_signed_in": true,
+      "markers": {},
+      "password_leaked": false
+    },
+    "Weekly Pulse": {
+      "nav_clicked": true,
+      "h1": "Weekly Pulse",
+      "h1_matches": true,
+      "render_seconds": 4.1,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 2,
+      "metrics": 8,
+      "still_signed_in": true,
+      "markers": {},
+      "password_leaked": false
+    },
+    "Canonical Library": {
+      "nav_clicked": true,
+      "h1": "Canonical Library",
+      "h1_matches": true,
+      "render_seconds": 3.0,
+      "exceptions": 0,
+      "errors": 0,
+      "warnings": 1,
+      "metrics": 4,
+      "still_signed_in": true,
+      "markers": {},
+      "password_leaked": false
+    }
+  },
+  "all_pages_ok": true,
+  "signed_out": true,
+  "finished_utc": "2026-12-11T15:57:58Z"
+}
