@@ -199,7 +199,8 @@ stores, or Nutrition/Dubai business logic.
 .\.venv\Scripts\python -m groww_capstone.jobs.corpus_migrate status|apply|rollback [--plan deploy/corpus/corpus_v2.json] [--resume]
 .\.venv\Scripts\python deploy\make_corpus_plan.py --out deploy\corpus\<new plan>.json --plan-id <new id>
 .\.venv\Scripts\python -m groww_capstone.jobs.phase11_eval --out <new results file>
-.\.venv\Scripts\python evalun_routing_regression.py --out <new results file>
+.\.venv\Scripts\python eval
+un_routing_regression.py --out <new results file>
 .\.venv\Scripts\python eval\make_source_manifest.py
 .\.venv\Scripts\python eval\make_evals_report.py --tests "<pytest summary>"
 ```
@@ -248,7 +249,7 @@ Never weaken a privacy assertion to make a test pass.
 | 8.1 | Live Groq and live MCP integration | Completed (accepted; Groq: strict-schema transform, safe provider error classes, corrected telemetry, live retest §2a; MCP: one live Docs append + one live Gmail draft 2026-12-10, §3b, `eval/results/phase8_1_live_mcp_v1.json`; execution UX in-flight guard; ledger-derived MCP health; 797 offline tests) |
 | 9 | Scheduling and assembled-system evaluations | Completed (accepted; scheduler tick + migration 0007, no external trigger configured; `eval/results/phase9_evaluation_v1.json`; demo DB `phase9_demo_*`; flaky revision test fixed) |
 | 10 | Deployment and submission | Completed 2026-12-11 (accepted with documented limitations) (Railway: https://groww-agentic-capstone-production.up.railway.app/; Dockerfile + supercronic + `/data` volume; `APP_ACCESS_MODE=operator` whole-app gate; `deploy/seed/` demo DB + index; hosted read-only smoke 8/8 pages, `eval/results/phase10_deployed_smoke_v1.json`/`_v2.json`; port fix: Railway domain target port must equal the injected `PORT` (8080); DP-01 Partial — no scheduler-triggered run yet; `docs/phase10-deployment.md`) |
-| 11 | Final assignment requirements | In progress 2026-12-12 — corpus 38/44 verified (184 chunks); `docs/SOURCE_MANIFEST.md`, `docs/EVALS_REPORT.md`; routing + adversarial-gap fixes; scheduler readiness from evidence; `jobs.corpus_migrate` (Docker-verified); demo script; video, Dec 14 scheduled-run check and hosted re-verification pending |
+| 11 | Final assignment requirements | In progress 2026-12-12 — corpus 38/44 verified (184 chunks); `docs/SOURCE_MANIFEST.md`, `docs/EVALS_REPORT.md`; routing + adversarial-gap fixes; scheduler readiness from evidence; `jobs.corpus_migrate` (Docker-verified); demo script; hosted-verified 2026-12-12 (184 chunks, 38/44, 8 pages, marker survived redeploy, `eval/results/phase11_deployed_smoke_v*.json`); video (operator) and Dec 14 scheduled-run check pending |
 
 ## 11. Prohibitions
 

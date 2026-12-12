@@ -206,6 +206,8 @@ target port (8501) that did not match the injected `PORT` (8080); see
 [deploy/README.md](deploy/README.md#troubleshooting-application-failed-to-respond-while-the-deploy-log-shows-streamlit-running).
 Full record: [docs/phase10-deployment.md](docs/phase10-deployment.md).
 
+**Phase 11 hosted check (2026-12-12):** migration applied on Railway — 184 chunks, 38/44 sources verified, existing demo data unchanged, 8/8 pages with 0 exceptions, scheduler readiness from evidence; a synthetic marker question survived the redeploy of `0d89f6e` (`eval/results/phase11_deployed_smoke_v*.json`).
+
 **Phase 11 update:** the corpus on the existing volume is upgraded by a versioned, non-destructive
 migration (`python -m groww_capstone.jobs.corpus_migrate`, plan `deploy/corpus/corpus_v2.json`,
 pinned content hashes, backups, automatic index restore on failure, no-op once applied). Verified in

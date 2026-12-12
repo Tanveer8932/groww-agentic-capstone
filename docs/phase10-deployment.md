@@ -239,3 +239,12 @@ Read-only authenticated browser smoke (headless Edge via the DevTools protocol, 
 | Configuration | schema v7, `dry_run`, no recorded live delivery, Groq/MCP not configured | same |
 | Phase 11 evaluation evidence visible | Evaluations lists the Phase 11 entries | same |
 | Persistence marker | one synthetic question submitted, not processed: Accepted 67 → **68**, Pending 0 → **1** | `eval/results/phase11_deployed_smoke_v2_marker.json` |
+| Controlled restart | redeploy of commit `0d89f6e` (docs/evidence only) on the same volume, triggered by the push at 11:48Z; checked 11:58Z | — |
+| Persistence after restart | marker survived: Accepted **68**, Pending **1**; 184 chunks; 38 / 44 verified; 8/8 pages, 0 exceptions, 0 errors | `eval/results/phase11_deployed_smoke_v3_after_restart.json` |
+| Settings scheduler readiness (new, evidence-based) | "Configured · not verified — Implementation available (idempotent tick); external trigger declared as container_cron (declaration only, not verified); 1 evaluation/test fixture run(s) (not scheduled executions); no genuine scheduled execution recorded" | `eval/results/phase11_deployed_smoke_v5.json` |
+| Harness note | runs 4 and 5 each missed one sidebar navigation (Canonical Library, then Official Sources): the h1 never changed within 90 s, with 0 exceptions and 0 errors. Both pages rendered in runs 1–3. Recorded as-is; no further sign-ins | `…_v4.json`, `…_v5.json` |
+
+Not observable from outside: Railway's deployment list. The operator should confirm in the dashboard
+that deployment `0d89f6e` became Active before 11:58Z, which makes the marker check a
+restart-persistence check rather than a same-container read. The marker question stays in the demo
+queue as labelled synthetic data. The genuine scheduled run (2026-12-14) is still pending.

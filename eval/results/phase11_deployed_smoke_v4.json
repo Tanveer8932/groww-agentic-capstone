@@ -1,0 +1,198 @@
+{
+ "label": "Phase 11 hosted run 4: read-only, wider capture of the Settings scheduler readiness row",
+ "url": "https://groww-agentic-capstone-production.up.railway.app/",
+ "started_utc": "2026-12-12T11:59:42Z",
+ "gate": {
+  "shown": true,
+  "seconds": 4.1,
+  "metrics_before_sign_in": 0,
+  "nav_links_before_sign_in": 0
+ },
+ "signed_in": true,
+ "sign_in_seconds": 1.0,
+ "pages": {
+  "Overview": {
+   "h1": "Overview",
+   "h1_matches": true,
+   "render_seconds": 0.0,
+   "exceptions": 0,
+   "errors": 0,
+   "warnings": 1,
+   "metrics": [
+    "Accepted questions 68",
+    "Pending processing 1",
+    "Drafts awaiting review 65",
+    "Approved drafts 0",
+    "Rejected drafts 1",
+    "Historical reviews 97",
+    "Live reviews · this week 0",
+    "Live reviews · last week 0",
+    "Weekly runs 8",
+    "Pulses to approve 5",
+    "Verified sources 38 / 44",
+    "Pending explainers 2",
+    "Approved explainers 1",
+    "Awaiting authorization 2",
+    "Authorized, not executed 0"
+   ],
+   "still_signed_in": true,
+   "password_leaked": false,
+   "text_extracts": {
+    "[^\\n]{0,60}\\d+ chunks[^\\n]{0,100}": [
+     "184 chunks; manifest integrity verified on load"
+    ],
+    "Weekly scheduler[^\\n]*\\n?[^\\n]{0,300}": [
+     "Weekly scheduler: weekday=1 09:00 Asia/Kolkata · external trigger declared, not verified · last scheduled slot: 2026-W49 Insufficient data (no_live_data) via evaluation",
+     "Weekly scheduler"
+    ],
+    "SQLite schema version \\d+": [
+     "SQLite schema version 7"
+    ],
+    "Mode \\w+[^\\n]{0,80}": [
+     "Mode dry_run: executions are recorded without any network call; no recorded live delivery"
+    ]
+   }
+  },
+  "Investor Queue": {
+   "h1": "Investor Queue",
+   "h1_matches": true,
+   "render_seconds": 1.0,
+   "exceptions": 0,
+   "errors": 0,
+   "warnings": 1,
+   "metrics": [],
+   "still_signed_in": true,
+   "password_leaked": false,
+   "text_extracts": {
+    "Phase 11[^\\n]{0,120}": [
+     "Phase 11 persistence marker (synthetic): What is a mutual fund factsheet?"
+    ]
+   }
+  },
+  "Weekly Pulse": {
+   "h1": "Weekly Pulse",
+   "h1_matches": true,
+   "render_seconds": 1.0,
+   "exceptions": 0,
+   "errors": 0,
+   "warnings": 2,
+   "metrics": [
+    "Reviews in period 12",
+    "Eligible reviews 12",
+    "Excluded 0",
+    "Unclassified 2",
+    "External actions 0",
+    "#1 Account access, KYC and verification 3",
+    "#2 Customer support responsiveness 3",
+    "#3 Payments and withdrawals 2"
+   ],
+   "still_signed_in": true,
+   "password_leaked": false,
+   "text_extracts": {}
+  },
+  "Canonical Library": {
+   "h1": "Weekly Pulse",
+   "h1_matches": false,
+   "render_seconds": null,
+   "exceptions": 0,
+   "errors": 0,
+   "warnings": 2,
+   "metrics": [
+    "Reviews in period 12",
+    "Eligible reviews 12",
+    "Excluded 0",
+    "Unclassified 2",
+    "External actions 0",
+    "#1 Account access, KYC and verification 3",
+    "#2 Customer support responsiveness 3",
+    "#3 Payments and withdrawals 2"
+   ],
+   "still_signed_in": true,
+   "password_leaked": false,
+   "text_extracts": {}
+  },
+  "Approval Center": {
+   "h1": "Approval Center",
+   "h1_matches": true,
+   "render_seconds": 1.1,
+   "exceptions": 0,
+   "errors": 0,
+   "warnings": 1,
+   "metrics": [],
+   "still_signed_in": true,
+   "password_leaked": false,
+   "text_extracts": {}
+  },
+  "Official Sources": {
+   "h1": "Official Sources",
+   "h1_matches": true,
+   "render_seconds": 1.0,
+   "exceptions": 0,
+   "errors": 0,
+   "warnings": 1,
+   "metrics": [
+    "Registered sources 44",
+    "Verified 38",
+    "Stale or never checked 6",
+    "Indexed chunks 184"
+   ],
+   "still_signed_in": true,
+   "password_leaked": false,
+   "text_extracts": {
+    "\\d+ registered[^\\n]{0,160}": [
+     "4 registered the five KIM PDFs linked from the scheme pages, extracting only the audited actual-expense statement (Direct Plan). SIDs, factsheets, and other KIM sections ar"
+    ],
+    "Phase 11[^\\n]{0,120}": [
+     "Phase 11 (2026-12-11) added further official educational pages from AMFI's investor-education site (Mutual Funds Sahi Hai) and H"
+    ]
+   }
+  },
+  "Evaluations": {
+   "h1": "Evaluations",
+   "h1_matches": true,
+   "render_seconds": 1.2,
+   "exceptions": 0,
+   "errors": 0,
+   "warnings": 1,
+   "metrics": [],
+   "still_signed_in": true,
+   "password_leaked": false,
+   "text_extracts": {
+    "Phase 11[^\\n]{0,120}": [
+     "Phase 11 · Routing regression for the p18/p19 fix (first run)",
+     "Phase 11 · Routing regression (final re-run)",
+     "Phase 11 · Expanded-corpus golden set + adversarial suite (first run)",
+     "Phase 11 · Expanded-corpus golden set + adversarial suite (post-fix re-run)"
+    ]
+   }
+  },
+  "Settings": {
+   "h1": "Settings",
+   "h1_matches": true,
+   "render_seconds": 1.0,
+   "exceptions": 0,
+   "errors": 0,
+   "warnings": 1,
+   "metrics": [],
+   "still_signed_in": true,
+   "password_leaked": false,
+   "text_extracts": {
+    "[^\\n]{0,60}\\d+ chunks[^\\n]{0,100}": [
+     "184 chunks; manifest integrity verified on load"
+    ],
+    "Weekly scheduler[^\\n]*\\n?[^\\n]{0,300}": [
+     "Weekly scheduler"
+    ],
+    "SQLite schema version \\d+": [
+     "SQLite schema version 7"
+    ],
+    "Mode \\w+[^\\n]{0,80}": [
+     "Mode dry_run: executions are recorded without any network call; no recorded live delivery"
+    ]
+   }
+  }
+ },
+ "eight_pages_ok": false,
+ "password_leaked_anywhere": false,
+ "finished_utc": "2026-12-12T12:02:00Z"
+}
