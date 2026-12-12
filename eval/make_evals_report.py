@@ -385,6 +385,26 @@ def main(argv: list[str] | None = None) -> int:
       f"({cell(eia.get('3_stale_and_mismatched_refused'), 120)}). Adversarial approval-bypass: "
       f"{ad2['by_category']['approval_bypass']['passed']}/{ad2['by_category']['approval_bypass']['n']}.")
     a("")
+    asm2 = load("phase11_assembled_v2_edit_isolation.json")
+    eiz = asm2["edit_isolation"]
+    s1, s3 = eiz["1_edit_draft_a"], eiz["3_stale_and_mismatched_refused"]
+    a("Final-closure re-run (`phase11_assembled_v2_edit_isolation.json`, 2026-12-12): the evaluator "
+      "now takes candidate sentences only from chunks of the cited revision that carry the draft's "
+      "own topic, and it tries every short factual draft. The reviewer and its assertions are "
+      f"unchanged. {len(s1.get('attempts', []))} candidate edits were correctly rejected "
+      f"(off-topic evidence). Then a grounded edit (topic `{s1.get('edited_draft_topic')}`) was "
+      f"applied: revision {s1.get('to_revision')}, {s1.get('invalidated_approvals')} pending "
+      f"request invalidated (status `{s1.get('previous_request_status')}`), revision 1 preserved: "
+      f"{s1.get('revision_1_preserved')}, only draft A changed: {s1.get('only_draft_a_changed')}, "
+      f"draft B unchanged: {s1.get('draft_b_unchanged')} (its request `"
+      f"{s1.get('draft_b_request_status')}`). Stale authorization refused: "
+      f"{cell(s3.get('approve_stale_revision'), 60)}; mismatched hash refused: "
+      f"{cell(s3.get('approve_mismatched_sha256'), 60)}. Investor outcomes in this run: "
+      f"{sum(1 for r in asm2['investor_loop']['items'] if r['outcome_ok'])}/"
+      f"{len(asm2['investor_loop']['items'])}; claims grounded "
+      f"{asm2['claims']['grounded']}/{asm2['claims']['total']}; genuine external operations "
+      f"{asm2['totals']['genuine_external_operations']}.")
+    a("")
     a("## 10. Bidirectional workflow")
     a("")
     da = asm["direction_a"]
@@ -430,8 +450,8 @@ def main(argv: list[str] | None = None) -> int:
               "fact).")
     a("* Assembled p09/p10 (KYC) now cite new AMFI pages (bank-account, NRI) instead of the SEBI "
       "KYC page; p10's citation is weaker (NRI-specific sentence).")
-    a("* Edit-isolation step 1 was not exercised in the Phase 11 re-run (see §9); Phase 9 results "
-      "and automated tests cover it.")
+    a("* Edit-isolation step 1 was skipped in the first Phase 11 re-run. It is verified in the "
+      "final-closure re-run (see §9).")
     a("* Reconstructed corpus; the five assignment-provided URLs remain unavailable (IR-05 partial). "
       "KIM PDFs blocked by robots 403; scheme TER units unknown.")
     a("* Deterministic drafting is extractive and sometimes picks a true but less responsive "

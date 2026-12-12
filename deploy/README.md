@@ -124,21 +124,48 @@ evaluators can approve demo content and run **dry-run** deliveries only; nothing
 
 ## Credential rotation checklist (operator, before any future live use)
 
-Earlier OAuth material was exposed during Phase 8.1 troubleshooting. The demo deployment does not
-use it. Before enabling live integrations again:
+Earlier OAuth material and the MCP bearer token were exposed in local files and terminal sessions
+during Phase 8.1 troubleshooting. The demo deployment uses neither. Rotation is safe at any time,
+because the dashboard deployment does not depend on these values. Do it in this order, and never
+paste a value into chat, issues, commits, screenshots or logs.
 
-1. Google Cloud Console → APIs & Services → Credentials → the OAuth client used by the MCP server →
-   **Reset secret** (or create a new client and delete the old one).
-2. Google Account → Security → Third-party access → remove the MCP app's access (revokes the old
-   refresh token).
-3. Locally (outside the repository), re-run the MCP server's auth flow with the new client
-   (`npm run auth -- --callback-server`, token store outside any repo), then `npm run tokens:env`.
-4. Railway → MCP service → Variables: replace `GOOGLE_CLIENT_SECRET` / `GOOGLE_TOKENS_JSON` with the
-   new values; redeploy; delete the local token file.
-5. Rotate the MCP bearer token: `npm run auth:token` (in your MCP checkout) prints a new token and
-   its hash; put the hash in the MCP service's `MCP_AUTH_TOKEN_SHA256` (replacing the old hash) and
-   the plaintext only in your local `.env` (`MCP_BEARER_TOKEN`). Rotate the Groq API key in the Groq console and update your local `.env`.
-6. Never paste values into chat, issues, commits or logs.
+**A. Google OAuth client secret**
+
+1. Google Cloud Console → select the project used by the MCP server → **APIs & Services →
+   Credentials** → *OAuth 2.0 Client IDs* → open the client used by the MCP server.
+2. **Add secret**. Copy the new secret straight into your local MCP `.env` (`GOOGLE_CLIENT_SECRET`),
+   outside this repository.
+3. On the old secret: **Disable**, then **Delete**. If the console offers only *Reset secret*, use
+   it; that replaces the old secret immediately.
+
+**B. Google refresh/access tokens**
+
+4. https://myaccount.google.com/connections (Google Account → Security → *Your connections to
+   third-party apps & services*) → the MCP app → **Delete all connections**. This revokes every
+   refresh token issued to it.
+5. In your local MCP checkout, with `GOOGLE_TOKEN_STORE_PATH` pointing **outside any Git
+   repository**, run `npm run auth -- --callback-server`. Sign in with the intended Google account
+   only, then run `npm run tokens:env`.
+6. Railway → **MCP service** → Variables: replace `GOOGLE_CLIENT_SECRET` and `GOOGLE_TOKENS_JSON`
+   (paste them directly; never echo them in a terminal that is recorded). Let the service redeploy.
+   Then delete the local token file.
+
+**C. MCP bearer token**
+
+7. In the MCP checkout, run `npm run auth:token`. It prints a new token and its SHA-256.
+8. Railway → MCP service → Variables → `MCP_AUTH_TOKEN_SHA256`: replace the old hash with the new
+   one. Do not append, or the old token keeps working. Redeploy.
+9. Put the plaintext only in this project's local `.env` as `MCP_BEARER_TOKEN`. Clear the terminal
+   scrollback.
+10. Check (offline): an unauthenticated request to the MCP root must return `401`. Only run a live
+    `jobs.approvals mcp-smoke` if you separately decide to authorize live use.
+
+**D. Others:** rotate the Groq API key in the Groq console (local `.env` only), and the
+`evaluator` password after grading (`jobs.approvals hash-password` → Railway `OPERATOR_ACCOUNTS`).
+
+Finally, search your local shell history and scratch files for old values and delete them. The old
+values are not in this repository: a full-history scan on 2026-12-12 for Google client-secret,
+access-token, refresh-token and Groq key patterns matched only synthetic test fixtures.
 
 ## Smoke test inside the container
 

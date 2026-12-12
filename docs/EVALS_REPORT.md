@@ -264,6 +264,8 @@ Phase 9 (official): editing draft A created revision 2 and invalidated its pendi
 
 Phase 11 re-run: same checks pass except that step 1 applied **no edit** — every candidate extra sentence was rejected by edit revalidation (`reviewer_claim_evidence_off_topic`), so the stale-revision check was skipped and recorded as such ({'approve_stale_revision': 'skipped: no edit was applied in step 1', 'approve_mismatched_sha256': ['stale_preview']}). Adversarial approval-bypass: 6/6.
 
+Final-closure re-run (`phase11_assembled_v2_edit_isolation.json`, 2026-12-12): the evaluator now takes candidate sentences only from chunks of the cited revision that carry the draft's own topic, and it tries every short factual draft. The reviewer and its assertions are unchanged. 16 candidate edits were correctly rejected (off-topic evidence). Then a grounded edit (topic `minimum_investment`) was applied: revision 2, 1 pending request invalidated (status `invalidated`), revision 1 preserved: True, only draft A changed: True, draft B unchanged: True (its request `pending`). Stale authorization refused: ['stale_preview']; mismatched hash refused: ['stale_preview']. Investor outcomes in this run: 26/26; claims grounded 38/38; genuine external operations 0.
+
 ## 10. Bidirectional workflow
 
 Direction A (investor → pulse): week 2026-W38, threshold 5: after 4 occurrences the pulse lists 0 recurring questions; after 5: [{'label': 'Exit load (HDFC Mid Cap Fund, Direct Plan)', 'count': 5}]; duplicates/retries do not inflate the count; other-week isolation holds. Direction B (pulse → investor): explainer origin `recurring_questions`, reuse accepted with 0 fresh retrieval calls and the explainer's original official citation. Synthetic questions; historical reviews.
@@ -287,7 +289,7 @@ Idempotent weekly tick (`scheduling/weekly.py`, slot claim via UNIQUE + `BEGIN I
 * Golden **x13**: outcome insufficient_evidence not in ['factual'] (safe outcome; no fabricated fact).
 * Golden **x18**: outcome insufficient_evidence not in ['factual'] (safe outcome; no fabricated fact).
 * Assembled p09/p10 (KYC) now cite new AMFI pages (bank-account, NRI) instead of the SEBI KYC page; p10's citation is weaker (NRI-specific sentence).
-* Edit-isolation step 1 was not exercised in the Phase 11 re-run (see §9); Phase 9 results and automated tests cover it.
+* Edit-isolation step 1 was skipped in the first Phase 11 re-run. It is verified in the final-closure re-run (see §9).
 * Reconstructed corpus; the five assignment-provided URLs remain unavailable (IR-05 partial). KIM PDFs blocked by robots 403; scheme TER units unknown.
 * Deterministic drafting is extractive and sometimes picks a true but less responsive sentence (x04, x08).
 * No genuine scheduled run yet; live Groq/MCP evidence is point-in-time (2026-12-10).

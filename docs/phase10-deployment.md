@@ -209,6 +209,16 @@ Railway Free sleeps when idle, so the trigger can only fire while the service is
 
 Until then the scheduler remains *implemented, trigger declared, not yet verified*.
 
+**Status at submission (2026-12-12): the genuine scheduled weekly execution has not occurred.**
+Submission does not wait for the 2026-12-14 slot. Evidence that does exist:
+* implementation and idempotency tests (`tests/integration/test_phase9_scheduler.py`, part of the
+  891-test suite);
+* controlled ticks in the local container (§1);
+* the hosted Settings row: *"1 evaluation/test fixture run(s) (not scheduled executions); no
+  genuine scheduled execution recorded"* (`phase11_deployed_smoke_v5.json`).
+
+None of these is a scheduled execution, and none is reported as one.
+
 ## Evaluator access (Phase 11)
 
 * The submission form has no credential field. Do **not** put the evaluator password in the

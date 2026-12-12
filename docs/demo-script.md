@@ -2,7 +2,8 @@
 
 Target: the deployed demo, https://groww-agentic-capstone-production.up.railway.app/, signed in
 as `evaluator`. Everything on screen comes from the **isolated demonstration database** unless
-stated otherwise. **Status: script ready. The video has not been recorded yet.**
+stated otherwise. **Status: script final (2026-12-12). The video has not been recorded yet.**
+The narration is about 450 words, roughly 3.5 minutes of speech. That leaves about 1.5 minutes for typing and processing waits.
 
 Data labels to say out loud when they appear:
 *historical* = real Google Play reviews from 2026-W30 to W38 (past, not current) ·
@@ -25,7 +26,7 @@ Data labels to say out loud when they appear:
 | 2:40–3:30 | **Canonical Library** → KYC explainer (`general.kyc`) and reuse log. If it is still *in review*, **Approval Center** → approve it (revision + SHA-256 shown). Then **Investor Queue** → submit `Which documents are needed to finish my KYC?` | Explainer: ≤ 6 bullets, 2 official links; new draft generation `canonical_reuse`, 0 fresh retrieval calls | "From the weekly loop comes a canonical explainer: at most six bullets and exactly two official links. I approve this exact revision, and only then is it reused. This new KYC question is answered from it with zero fresh retrieval calls and its original official citations, and the reply still needs its own approval." |
 | 3:30–4:10 | **Approval Center** → a weekly pulse: show revision + SHA-256, the separate **Google Docs** and **Gmail draft** authorizations, run a **dry run**, open the ledger | Two separate authorization controls; dry-run row in the ledger | "Approving content is not delivery. A Google Docs append and a Gmail draft each need their own authorization, bound to the content revision, its SHA-256 and the exact destination. Editing invalidates earlier approvals, and duplicates are refused. Here it is a dry run with no network call. The genuine live test happened once, on December 10: one Google Docs append and one Gmail draft, each separately authorized. Email is never sent." |
 | 4:10–4:45 | **Evaluations** → Phase 11 entries; then **Official Sources** | Golden and adversarial rows; 38 verified / 184 chunks; disclosure | "Every score comes from a recorded run and links to its file. On the assembled golden set all 26 outcomes now match after fixing two routing gaps. 38 of 38 claims are grounded, with zero privacy leaks. The adversarial suite passes 59 of 59 after fixes; the first run was 52 of 58 and is kept as recorded. The corpus is reconstructed and disclosed: 44 official URLs registered, 38 verified and indexed." |
-| 4:45–5:00 | **Settings** briefly; end card with links | dry_run; scheduler state | "The deployment is access-protected, dry-run only, with a weekly scheduler. The code and evaluation report are on GitHub. Thank you." |
+| 4:45–5:00 | **Settings** briefly; end card with links | `dry_run`; *Weekly scheduler: Configured · not verified* | "The deployment is access-protected and dry-run only. The weekly scheduler is built and its trigger is configured, but no genuine scheduled run has happened yet. Code, evaluations and sources are on GitHub. Thank you." |
 
 ## Example inputs (copy exactly)
 

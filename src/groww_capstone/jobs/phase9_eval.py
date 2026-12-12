@@ -177,9 +177,18 @@ def leak_hits(blob: str, canaries: dict[str, str]) -> list[str]:
     return hits
 
 
-def _any_grounded_sentence(env: Any, source_id: str, revision: int, body: str) -> list[str]:
+def _any_grounded_sentence(env: Any, source_id: str, revision: int, body: str,
+                           topic: str | None = None) -> list[str]:
+    """Complete sentences of the cited revision not already in ``body``.
+
+    With ``topic`` only chunks tagged with that topic are used: the independent reviewer rejects
+    a claim whose evidence chunk is off-topic (``claim_evidence_off_topic``), so a valid,
+    genuinely grounded edit must come from an on-topic chunk.
+    """
     out = []
     for ch in env.chunks_for(source_id, revision):
+        if topic is not None and topic not in ch.topics:
+            continue
         for s in re.split(r"(?<=[.!?])\s+", ch.text.replace("\n", " ")):
             s = s.strip()
             if 8 <= len(s.split()) <= 40 and s.endswith(".") and s not in body:
@@ -745,39 +754,45 @@ class Evaluation:
                     drafts.append(v)
         if len(drafts) < 2:
             return {"blocked": "fewer than two short factual drafts"}
-        a = b = None
-        extra = None
-        for cand in drafts:  # pick a draft A for which a grounded extra sentence exists
-            pa = svc.preview(op, R, cand["draft_id"])
-            cit = pa.snapshot.citations[0]
-            opts = _grounded_extra_sentence(env, cit["source_id"], int(cit["revision"]),
-                                            pa.snapshot.meta["body"])
-            # Phase 11: after the corpus expansion KYC answers may cite pages without a second
-            # KYC sentence; fall back to any other complete sentence of the same cited revision.
-            opts = opts or _any_grounded_sentence(env, cit["source_id"], int(cit["revision"]),
-                                                  pa.snapshot.meta["body"])
-            if opts:
-                a, extra = cand, opts
-                break
-        if a is None:
-            a, extra = drafts[0], []
-        b = next(d for d in drafts if d["draft_id"] != a["draft_id"])
-        da, dbb = a["draft_id"], b["draft_id"]
-        pa = svc.preview(op, R, da)
-        pb = svc.preview(op, R, dbb)
-        res["draft_a"], res["draft_b"] = da, dbb
-        # 1. edit A -> new immutable revision; pending request for r1 invalidated; B unchanged
+        # Previews (pending revision-1 approval requests) exist for every candidate before the
+        # edit, so step 1 can show the edited draft's request invalidated and the others intact.
+        previews = {d["draft_id"]: svc.preview(op, R, d["draft_id"]) for d in drafts}
+        # 1. edit A -> new immutable revision; pending request for r1 invalidated; B unchanged.
+        # Final closure: candidate sentences come only from chunks of the cited revision tagged
+        # with the draft's own topic (on-topic first, then the earlier KYC/any fallbacks), and
+        # every short factual draft is tried in turn. Rejected edits change no state (step 2).
         before = _state(db)
         edit: dict[str, Any] = {"attempts": []}
-        for sentence in (extra or [])[:8]:
-            try:
-                o = svc.edit_reply(op, da, pa.snapshot.meta["body"] + " " + sentence,
-                                   expected_revision=1)
-                edit.update(applied=True, to_revision=o.to_revision,
-                            invalidated_approvals=o.invalidated_approvals)
+        a = None
+        for cand in drafts:
+            pc = previews[cand["draft_id"]]
+            cit, body = pc.snapshot.citations[0], pc.snapshot.meta["body"]
+            sid, srev = cit["source_id"], int(cit["revision"])
+            opts: list[str] = []
+            for s in (_any_grounded_sentence(env, sid, srev, body, pc.snapshot.meta.get("topic"))
+                      + _grounded_extra_sentence(env, sid, srev, body)
+                      + _any_grounded_sentence(env, sid, srev, body)):
+                if s not in opts:
+                    opts.append(s)
+            for sentence in opts[:8]:
+                try:
+                    o = svc.edit_reply(op, cand["draft_id"], body + " " + sentence,
+                                       expected_revision=1)
+                    edit.update(applied=True, to_revision=o.to_revision,
+                                invalidated_approvals=o.invalidated_approvals,
+                                edited_draft_topic=pc.snapshot.meta.get("topic"))
+                    a = cand
+                    break
+                except EditRejected as exc:
+                    edit["attempts"].append(exc.codes)
+            if a is not None:
                 break
-            except EditRejected as exc:
-                edit["attempts"].append(exc.codes)
+        if a is None:
+            a = drafts[0]
+        b = next(d for d in drafts if d["draft_id"] != a["draft_id"])
+        da, dbb = a["draft_id"], b["draft_id"]
+        pa, pb = previews[da], previews[dbb]
+        res["draft_a"], res["draft_b"] = da, dbb
         after = _state(db)
         diff = _diff(before, after)
         r1 = db.query("SELECT content_sha256 FROM reply_draft_revisions WHERE draft_id = ? AND"
@@ -793,7 +808,10 @@ class Evaluation:
             "revision_1_preserved": r1 == pa.snapshot.content_sha256,
             "previous_request_status": db.query(
                 "SELECT status FROM approval_records WHERE approval_id = ?",
-                (pa.approval_id,))[0][0]}
+                (pa.approval_id,))[0][0],
+            "draft_b_request_status": db.query(
+                "SELECT status FROM approval_records WHERE approval_id = ?",
+                (pb.approval_id,))[0][0]}
         # 2. edited content independently revalidated: unsafe edits of B rejected, B unchanged
         before = _state(db)
         unsafe = {}

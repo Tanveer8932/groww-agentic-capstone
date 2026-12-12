@@ -239,10 +239,15 @@ historical), **synthetic** investor questions and review fixtures, **test** oper
 * Railway Free: the service sleeps when idle, so the hourly trigger cannot fire while asleep
   (catch-up after wake); no genuine scheduled weekly slot has fired before the deadline. No live
   Play Store reviews exist in the demo, so scheduled runs end in `insufficient_data`.
+* `deploy/seed/` contains sanitized extracts of the original 10 official pages. All rights stay
+  with their publishers, and no reuse licence was established. See
+  [deploy/SEED_NOTICE.md](deploy/SEED_NOTICE.md).
 * SQLite on a single volume (one replica). PostgreSQL is designed for but not implemented.
 * Fixed in Phase 11: the Settings/Overview *Weekly scheduler* readiness row is now derived from
   `scheduler_runs` evidence (genuine scheduled run vs manual tick vs fixtures); it was a stale
-  Phase 8 label. The genuine scheduled-run check for 2026-12-14 09:00 IST is pending.
+  Phase 8 label. **As of submission (2026-12-12) no genuine scheduled weekly execution has
+  occurred.** The first configured slot is Monday 2026-12-14 09:00 IST. Manual, test and
+  evaluation ticks are not scheduled executions and are not counted as such.
 * Rotate the `evaluator` password after grading.
 * Privacy detection is pattern-based; it is not universal PII detection.
 
