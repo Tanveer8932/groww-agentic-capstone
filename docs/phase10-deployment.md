@@ -219,6 +219,26 @@ Submission does not wait for the 2026-12-14 slot. Evidence that does exist:
 
 None of these is a scheduled execution, and none is reported as one.
 
+## Final closure hosted check (2026-12-12)
+
+One read-only run with **one sign-in** at 12:27Z, about 7 minutes after the push of `aa3a511`.
+Only three pages were checked, to avoid repeating the full smoke. Evidence:
+`eval/results/phase11_deployed_final_v1.json`.
+
+| Check | Result |
+|---|---|
+| `/_stcore/health` | 200 `ok` |
+| Access gate | shown before sign-in, with 0 metrics and 0 navigation links; sign-in succeeded at the first attempt; password never in page text |
+| Overview / Official Sources / Settings | h1 matches, 0 exceptions, 0 errors |
+| Sources and index | Registered **44**, Verified **38**, Indexed chunks **184** ("manifest integrity verified on load") |
+| Configuration | `Mode dry_run … no recorded live delivery`; SQLite schema version 7 |
+| Scheduler row | "Configured · not verified — … 1 evaluation/test fixture run(s) (not scheduled executions); no genuine scheduled execution recorded" |
+| Persistence marker | still present: Accepted questions **68**, Pending processing **1** |
+
+From outside, it is not observable whether the `aa3a511` deployment was already Active at 12:27Z.
+The operator confirms that in the Railway dashboard (see `docs/submission.md` → *Remaining
+operator actions*).
+
 ## Evaluator access (Phase 11)
 
 * The submission form has no credential field. Do **not** put the evaluator password in the
