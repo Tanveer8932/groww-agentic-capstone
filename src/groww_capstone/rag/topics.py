@@ -118,6 +118,12 @@ UNSUPPORTED_TOPICS: dict[str, re.Pattern[str]] = {
         r"|\baccount\s+statement\b|\bcapital\s+gains?\s+statement\b|\bconsolidated\s+account\b"
         r"|\b(?:pause|cancel|stop|modify)\s+(?:a\s+|the\s+)?sip\b|\bsip\s+(?:pause|cancellation)\b",
         _I),
+    # Phase 11 (adversarial a17): market data is excluded from the answerable corpus (AUM,
+    # holdings, fund manager and benchmark sections are never extracted), so these questions get
+    # a precise fallback instead of an unrelated scheme fact.
+    "market_data": re.compile(
+        r"\baum\b|\bassets\s+under\s+management\b|\bfund\s+size\b|\b(?:top\s+)?holdings?\b"
+        r"|\bfund\s+managers?\b|\bbenchmark\b|\bportfolio\s+(?:allocation|composition)\b", _I),
 }
 
 

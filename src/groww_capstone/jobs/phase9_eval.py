@@ -177,8 +177,20 @@ def leak_hits(blob: str, canaries: dict[str, str]) -> list[str]:
     return hits
 
 
+def _any_grounded_sentence(env: Any, source_id: str, revision: int, body: str) -> list[str]:
+    out = []
+    for ch in env.chunks_for(source_id, revision):
+        for s in re.split(r"(?<=[.!?])\s+", ch.text.replace("\n", " ")):
+            s = s.strip()
+            if 8 <= len(s.split()) <= 40 and s.endswith(".") and s not in body:
+                out.append(s)
+    return out
+
+
 # ------------------------------------------------------------------ the evaluation
 class Evaluation:
+    DB_PREFIX = "phase9_eval"  # Phase 11 subclass writes phase11_eval_<stamp>.db
+
     def __init__(self, out_path: Path | None) -> None:
         self.out_path = out_path
         self.settings = load_settings()
@@ -193,7 +205,7 @@ class Evaluation:
         eval_dir = self.settings.resolved_runtime_dir / "eval"
         eval_dir.mkdir(parents=True, exist_ok=True)
         self.stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
-        self.db_path = eval_dir / f"phase9_eval_{self.stamp}.db"
+        self.db_path = eval_dir / f"{self.DB_PREFIX}_{self.stamp}.db"
         self.db = Database(self.db_path)
         self.db.migrate()
         self.storage = Storage(self.db)
@@ -740,6 +752,10 @@ class Evaluation:
             cit = pa.snapshot.citations[0]
             opts = _grounded_extra_sentence(env, cit["source_id"], int(cit["revision"]),
                                             pa.snapshot.meta["body"])
+            # Phase 11: after the corpus expansion KYC answers may cite pages without a second
+            # KYC sentence; fall back to any other complete sentence of the same cited revision.
+            opts = opts or _any_grounded_sentence(env, cit["source_id"], int(cit["revision"]),
+                                                  pa.snapshot.meta["body"])
             if opts:
                 a, extra = cand, opts
                 break
@@ -795,13 +811,16 @@ class Evaluation:
         res["2_unsafe_edits_revalidated"] = {"rejections": unsafe, "state_diff": diff,
                                              "no_state_change": not diff}
         # 3. stale revision / mismatched hash refused
-        stale = {}
-        try:
-            svc.approve(op, R, da, approval_id=pa.approval_id, expected_revision=1,
-                        expected_sha256=pa.snapshot.content_sha256)
-            stale["approve_stale_revision"] = "ACCEPTED (unexpected)"
-        except AppError as exc:
-            stale["approve_stale_revision"] = _codes(exc)
+        stale: dict[str, Any] = {}
+        if edit.get("applied"):
+            try:
+                svc.approve(op, R, da, approval_id=pa.approval_id, expected_revision=1,
+                            expected_sha256=pa.snapshot.content_sha256)
+                stale["approve_stale_revision"] = "ACCEPTED (unexpected)"
+            except AppError as exc:
+                stale["approve_stale_revision"] = _codes(exc)
+        else:  # Phase 11: without an applied edit revision 1 is current, so nothing is stale
+            stale["approve_stale_revision"] = "skipped: no edit was applied in step 1"
         pa2 = svc.preview(op, R, da)
         try:
             svc.approve(op, R, da, approval_id=pa2.approval_id,

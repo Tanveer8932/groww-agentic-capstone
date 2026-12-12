@@ -1,0 +1,604 @@
+{
+  "plan_format": 1,
+  "plan_id": "corpus-v2-phase11",
+  "created_at": "2026-12-11T16:54:06.303018Z",
+  "registry_version": 4,
+  "purpose": "Phase 11 official-corpus expansion: additive, non-destructive. Adds pinned AMFI (Mutual Funds Sahi Hai) and HDFC Mutual Fund glossary pages and rebuilds the index. Existing sources, revisions and all other data are untouched.",
+  "content_policy": "No source text in this file. The migration fetches each URL itself (registry allowlist, robots.txt honoured) and stores it only if the extracted content hash equals content_sha256.",
+  "base_index": {
+    "total_chunks": 85,
+    "embedder": "fastembed:BAAI/bge-small-en-v1.5",
+    "extractor_version": "extract-6",
+    "chunker_version": "chunk-2",
+    "chunks_sha256": "d3aa1e01a9d1999331ba5329b67524b5586d2750d59eefde7776ebdfb8a7652a",
+    "sources": [
+      {
+        "source_id": "amfi-expense-ratio",
+        "revision": 1,
+        "snapshot_sha256": "578d99479ee3824d271ee06ed804fadf03ee3b5b76f8da54b627ff496e3705b8"
+      },
+      {
+        "source_id": "amfi-kyc",
+        "revision": 1,
+        "snapshot_sha256": "6acc1bbac02c25cdc47b59b169167f3f032a012b11d0174cd4c2607f99ac778f"
+      },
+      {
+        "source_id": "amfi-nav-redemption",
+        "revision": 1,
+        "snapshot_sha256": "d1633018d19c990e2e55eb2c0e2d52a3c026465b766ecfe6102f32375013fa13"
+      },
+      {
+        "source_id": "amfi-ter-of-mf-schemes",
+        "revision": 1,
+        "snapshot_sha256": "6b2eb47459b971df80d503383a6ed6da16aaf97e5391ce2127a88d31c8920b4b"
+      },
+      {
+        "source_id": "hdfc-elss-tax-saver-direct",
+        "revision": 4,
+        "snapshot_sha256": "fff84fb2e2825e1723b654bd911149c265d78ae49096ffe3b78e8b821738fd41"
+      },
+      {
+        "source_id": "hdfc-flexi-cap-direct",
+        "revision": 6,
+        "snapshot_sha256": "50d5639b6d43c87d80a63e75a37b1fbd8cab2513ddb999a6624a31d3c83f69a1"
+      },
+      {
+        "source_id": "hdfc-large-cap-direct",
+        "revision": 4,
+        "snapshot_sha256": "0f22ee813f51bef77d592a3b811e158739ddbae0826de4a951478d2c9daabe0c"
+      },
+      {
+        "source_id": "hdfc-mid-cap-direct",
+        "revision": 4,
+        "snapshot_sha256": "8f09984c725003a1700601882416557d88f49e1783efdc70d01201b9ba47d91d"
+      },
+      {
+        "source_id": "hdfc-small-cap-direct",
+        "revision": 6,
+        "snapshot_sha256": "1121cf7776a41b99a7982ad8485e22e982b5fbd4e06dbfd73c4771ffdfc300a2"
+      },
+      {
+        "source_id": "sebi-kyc",
+        "revision": 1,
+        "snapshot_sha256": "6e0f36411c2b75c54b2afee07d26e3e5df7700155f3ab910c2b0fc8fee5b5dbd"
+      }
+    ]
+  },
+  "target_index": {
+    "total_chunks": 184,
+    "embedder": "fastembed:BAAI/bge-small-en-v1.5",
+    "extractor_version": "extract-6",
+    "chunker_version": "chunk-2",
+    "chunks_sha256": "5f1005297171c9f0427f3de94ffee94d027aea57da474ecbde5efb980a23a756",
+    "sources": [
+      {
+        "source_id": "amfi-expense-ratio",
+        "revision": 1,
+        "snapshot_sha256": "578d99479ee3824d271ee06ed804fadf03ee3b5b76f8da54b627ff496e3705b8"
+      },
+      {
+        "source_id": "amfi-kyc",
+        "revision": 1,
+        "snapshot_sha256": "6acc1bbac02c25cdc47b59b169167f3f032a012b11d0174cd4c2607f99ac778f"
+      },
+      {
+        "source_id": "amfi-mfsh-amc",
+        "revision": 1,
+        "snapshot_sha256": "3c28cb2ddb540ec8a8270d79ffd3f178dd6ce0729feb1b238b8d80e6f361c4b5"
+      },
+      {
+        "source_id": "amfi-mfsh-amc-closure",
+        "revision": 1,
+        "snapshot_sha256": "d813f9dc01aa1d83728bc76d1ba354a93628e3190183f17a3b15fa3a277a8a8a"
+      },
+      {
+        "source_id": "amfi-mfsh-bank-account",
+        "revision": 1,
+        "snapshot_sha256": "94394e93eb17bc57b07cbca7ca47975c8c7493603fa2bfa716a48a42c6480393"
+      },
+      {
+        "source_id": "amfi-mfsh-direct-plans",
+        "revision": 1,
+        "snapshot_sha256": "462e3de607b838f9b16eb924cf30c597fa82713db4195cab1e6168c0dd4cca28"
+      },
+      {
+        "source_id": "amfi-mfsh-dividend",
+        "revision": 1,
+        "snapshot_sha256": "24deab33f94dd7e5002ebd9d36f0670596098914f77a2d7a45cbd2463edaf79c"
+      },
+      {
+        "source_id": "amfi-mfsh-elss",
+        "revision": 1,
+        "snapshot_sha256": "f2bb914d0f0caeb34e4b6d8879f7a2a1a84cfc0c2617ed29d97386568af6d2ce"
+      },
+      {
+        "source_id": "amfi-mfsh-equity-funds",
+        "revision": 1,
+        "snapshot_sha256": "c57854a97e726ce44fdb574953867909e29e98935d1263a956cd993291cb58e5"
+      },
+      {
+        "source_id": "amfi-mfsh-factsheet",
+        "revision": 1,
+        "snapshot_sha256": "86c62680fd3eebfd156819ee092860a621784531fdca519a32fa110795f80e13"
+      },
+      {
+        "source_id": "amfi-mfsh-investment-tenure",
+        "revision": 1,
+        "snapshot_sha256": "3f0b3c921d53d55ca266633650497a4657afbf11a8b948796ec013324fd1d0c1"
+      },
+      {
+        "source_id": "amfi-mfsh-minors",
+        "revision": 1,
+        "snapshot_sha256": "91dd81ad7656f29ee553ed558d3a6972e8c62ce08da3ae30d89d16151a8a67d8"
+      },
+      {
+        "source_id": "amfi-mfsh-missed-sip",
+        "revision": 1,
+        "snapshot_sha256": "fb4722a3c26d1d0b58e3ce597912ddeeaebcc005dd461097086449a06fadd54c"
+      },
+      {
+        "source_id": "amfi-mfsh-nav",
+        "revision": 1,
+        "snapshot_sha256": "4ba4efde9ebab09208cccc0d2df986a57a891179b4a83e19bbbd698b527907df"
+      },
+      {
+        "source_id": "amfi-mfsh-nri",
+        "revision": 1,
+        "snapshot_sha256": "7a440360051026eae6f006bc609e7479799d045c150c78ed858169865dca930b"
+      },
+      {
+        "source_id": "amfi-mfsh-redemption-costs",
+        "revision": 1,
+        "snapshot_sha256": "ff612aa5c835a48bc86b31ee007713971e47acb7b3f3099f79c6e5fced48326d"
+      },
+      {
+        "source_id": "amfi-mfsh-redemption-frequency",
+        "revision": 1,
+        "snapshot_sha256": "8ecbb63ab06e3fe23f369edb9c4f1d50353915352ae96fc9d8b95c5a138ec910"
+      },
+      {
+        "source_id": "amfi-mfsh-scheme-expenses",
+        "revision": 1,
+        "snapshot_sha256": "6186d7e5e604e25cd29764756fdc303c545313e59e51adc3daece2bfc0899f00"
+      },
+      {
+        "source_id": "amfi-mfsh-sip-amount-change",
+        "revision": 1,
+        "snapshot_sha256": "8f8d90b0afbc6bc42431808e610d981c1bc0c97d7d035d7754caeed131921671"
+      },
+      {
+        "source_id": "amfi-mfsh-withdrawal-process",
+        "revision": 1,
+        "snapshot_sha256": "bd7ef7ffb9b1877d56bfa13f9b33e41552dfa43ea689888d6727202541f9235a"
+      },
+      {
+        "source_id": "amfi-mfsh-withdrawal-timing",
+        "revision": 1,
+        "snapshot_sha256": "18448f2ea300a9f4ca8a188377bc4d97e050ed007a2e5ed9b0d3e2bddc109b1f"
+      },
+      {
+        "source_id": "amfi-nav-redemption",
+        "revision": 1,
+        "snapshot_sha256": "d1633018d19c990e2e55eb2c0e2d52a3c026465b766ecfe6102f32375013fa13"
+      },
+      {
+        "source_id": "amfi-ter-of-mf-schemes",
+        "revision": 1,
+        "snapshot_sha256": "6b2eb47459b971df80d503383a6ed6da16aaf97e5391ce2127a88d31c8920b4b"
+      },
+      {
+        "source_id": "hdfc-elss-tax-saver-direct",
+        "revision": 4,
+        "snapshot_sha256": "fff84fb2e2825e1723b654bd911149c265d78ae49096ffe3b78e8b821738fd41"
+      },
+      {
+        "source_id": "hdfc-flexi-cap-direct",
+        "revision": 6,
+        "snapshot_sha256": "50d5639b6d43c87d80a63e75a37b1fbd8cab2513ddb999a6624a31d3c83f69a1"
+      },
+      {
+        "source_id": "hdfc-glossary-a",
+        "revision": 1,
+        "snapshot_sha256": "e4618c24b35666ddad3771e0a1ea1d37ddb90e9511c9e7bfac27ea316941be8d"
+      },
+      {
+        "source_id": "hdfc-glossary-d",
+        "revision": 1,
+        "snapshot_sha256": "b58005cadd7a39ec111a5a49a5d48a5df660a1fb25f7577a52d807a4f1a274ad"
+      },
+      {
+        "source_id": "hdfc-glossary-e",
+        "revision": 1,
+        "snapshot_sha256": "cef9b8c46d03183a0c7644be0b95b7aea321d39726bac72b06c73a590246227c"
+      },
+      {
+        "source_id": "hdfc-glossary-k",
+        "revision": 1,
+        "snapshot_sha256": "4a32a2001c39fb4cccc1eb939626d9270d666086f6a500a2ed977eab5c1998b9"
+      },
+      {
+        "source_id": "hdfc-glossary-l",
+        "revision": 1,
+        "snapshot_sha256": "5dc9a3a6950d7e96f2f70c320a351d87db6e781838781f7b056320cd70bf3387"
+      },
+      {
+        "source_id": "hdfc-glossary-m",
+        "revision": 1,
+        "snapshot_sha256": "bc7f5185ea79527aae84b794eb3b4f1d91794a1cf4bea0786487c5771cc956ce"
+      },
+      {
+        "source_id": "hdfc-glossary-n",
+        "revision": 1,
+        "snapshot_sha256": "9af7106a68c1ed7a27d1ee1c4b81269af5f96f36d70f85e1155562020b979b7d"
+      },
+      {
+        "source_id": "hdfc-glossary-r",
+        "revision": 1,
+        "snapshot_sha256": "9a3c714ba265521b2b14e49306dd9f34612d11086bcceb1e396aae6c98660d8f"
+      },
+      {
+        "source_id": "hdfc-glossary-s",
+        "revision": 1,
+        "snapshot_sha256": "74c285804bd425a0db619311f705a21629f3b156d104aa0e62dcf4e0847b340e"
+      },
+      {
+        "source_id": "hdfc-large-cap-direct",
+        "revision": 4,
+        "snapshot_sha256": "0f22ee813f51bef77d592a3b811e158739ddbae0826de4a951478d2c9daabe0c"
+      },
+      {
+        "source_id": "hdfc-mid-cap-direct",
+        "revision": 4,
+        "snapshot_sha256": "8f09984c725003a1700601882416557d88f49e1783efdc70d01201b9ba47d91d"
+      },
+      {
+        "source_id": "hdfc-small-cap-direct",
+        "revision": 6,
+        "snapshot_sha256": "1121cf7776a41b99a7982ad8485e22e982b5fbd4e06dbfd73c4771ffdfc300a2"
+      },
+      {
+        "source_id": "sebi-kyc",
+        "revision": 1,
+        "snapshot_sha256": "6e0f36411c2b75c54b2afee07d26e3e5df7700155f3ab910c2b0fc8fee5b5dbd"
+      }
+    ]
+  },
+  "pinned_sources": [
+    {
+      "source_id": "amfi-mfsh-amc",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-asset-management-company-amc-mutual-funds",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "3c28cb2ddb540ec8a8270d79ffd3f178dd6ce0729feb1b238b8d80e6f361c4b5",
+      "block_count": 23,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:35.963817Z"
+    },
+    {
+      "source_id": "amfi-mfsh-amc-closure",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-happens-when-mutual-fund-company-shuts-down-gets-sold",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "d813f9dc01aa1d83728bc76d1ba354a93628e3190183f17a3b15fa3a277a8a8a",
+      "block_count": 7,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:46.232977Z"
+    },
+    {
+      "source_id": "amfi-mfsh-bank-account",
+      "official_url": "https://www.mutualfundssahihai.com/en/does-one-need-account-bank-invest-its-mutual-fund",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "94394e93eb17bc57b07cbca7ca47975c8c7493603fa2bfa716a48a42c6480393",
+      "block_count": 5,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:42.254541Z"
+    },
+    {
+      "source_id": "amfi-mfsh-direct-plans",
+      "official_url": "https://www.mutualfundssahihai.com/en/how-invest-direct-plans",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "462e3de607b838f9b16eb924cf30c597fa82713db4195cab1e6168c0dd4cca28",
+      "block_count": 5,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:32.163554Z"
+    },
+    {
+      "source_id": "amfi-mfsh-dividend",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-mutual-fund-dividend",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "24deab33f94dd7e5002ebd9d36f0670596098914f77a2d7a45cbd2463edaf79c",
+      "block_count": 7,
+      "fact_count": 3,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:40.341425Z"
+    },
+    {
+      "source_id": "amfi-mfsh-elss",
+      "official_url": "https://www.mutualfundssahihai.com/en/elss-fund-tax-saving-mutual-fund",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "f2bb914d0f0caeb34e4b6d8879f7a2a1a84cfc0c2617ed29d97386568af6d2ce",
+      "block_count": 6,
+      "fact_count": 4,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:16.008809Z"
+    },
+    {
+      "source_id": "amfi-mfsh-equity-funds",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-are-equity-funds",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "c57854a97e726ce44fdb574953867909e29e98935d1263a956cd993291cb58e5",
+      "block_count": 7,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:34.036693Z"
+    },
+    {
+      "source_id": "amfi-mfsh-factsheet",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-factsheet",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "86c62680fd3eebfd156819ee092860a621784531fdca519a32fa110795f80e13",
+      "block_count": 6,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:28.024160Z"
+    },
+    {
+      "source_id": "amfi-mfsh-investment-tenure",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-minimum-and-maximum-tenure-i-can-invest-mutual-funds",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "3f0b3c921d53d55ca266633650497a4657afbf11a8b948796ec013324fd1d0c1",
+      "block_count": 5,
+      "fact_count": 1,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:30.136910Z"
+    },
+    {
+      "source_id": "amfi-mfsh-minors",
+      "official_url": "https://www.mutualfundssahihai.com/en/can-minors-invest-mutual-funds",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "91dd81ad7656f29ee553ed558d3a6972e8c62ce08da3ae30d89d16151a8a67d8",
+      "block_count": 5,
+      "fact_count": 1,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:38.162302Z"
+    },
+    {
+      "source_id": "amfi-mfsh-missed-sip",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-happens-when-you-miss-sip-payments-between",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "fb4722a3c26d1d0b58e3ce597912ddeeaebcc005dd461097086449a06fadd54c",
+      "block_count": 5,
+      "fact_count": 1,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:24.065853Z"
+    },
+    {
+      "source_id": "amfi-mfsh-nav",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-net-asset-value-nav",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "4ba4efde9ebab09208cccc0d2df986a57a891179b4a83e19bbbd698b527907df",
+      "block_count": 4,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:13.826342Z"
+    },
+    {
+      "source_id": "amfi-mfsh-nri",
+      "official_url": "https://www.mutualfundssahihai.com/en/can-nris-invest-mutual-funds-india",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "7a440360051026eae6f006bc609e7479799d045c150c78ed858169865dca930b",
+      "block_count": 7,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:44.088133Z"
+    },
+    {
+      "source_id": "amfi-mfsh-redemption-costs",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-costs-does-one-incur-while-redeeming-mutual-fund-units",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "ff612aa5c835a48bc86b31ee007713971e47acb7b3f3099f79c6e5fced48326d",
+      "block_count": 5,
+      "fact_count": 5,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:09.586742Z"
+    },
+    {
+      "source_id": "amfi-mfsh-redemption-frequency",
+      "official_url": "https://www.mutualfundssahihai.com/en/how-often-can-i-remove-my-money",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "8ecbb63ab06e3fe23f369edb9c4f1d50353915352ae96fc9d8b95c5a138ec910",
+      "block_count": 12,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:20.245183Z"
+    },
+    {
+      "source_id": "amfi-mfsh-scheme-expenses",
+      "official_url": "https://www.mutualfundssahihai.com/en/what-are-expenses-incurred-mutual-fund-scheme",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "6186d7e5e604e25cd29764756fdc303c545313e59e51adc3daece2bfc0899f00",
+      "block_count": 6,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:12.028300Z"
+    },
+    {
+      "source_id": "amfi-mfsh-sip-amount-change",
+      "official_url": "https://www.mutualfundssahihai.com/en/it-possible-change-sip-amount-every-month",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "8f8d90b0afbc6bc42431808e610d981c1bc0c97d7d035d7754caeed131921671",
+      "block_count": 6,
+      "fact_count": 4,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:25.988844Z"
+    },
+    {
+      "source_id": "amfi-mfsh-withdrawal-process",
+      "official_url": "https://www.mutualfundssahihai.com/en/withdrawing-my-investment-mutual-funds-difficult",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "bd7ef7ffb9b1877d56bfa13f9b33e41552dfa43ea689888d6727202541f9235a",
+      "block_count": 5,
+      "fact_count": 1,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:22.066745Z"
+    },
+    {
+      "source_id": "amfi-mfsh-withdrawal-timing",
+      "official_url": "https://www.mutualfundssahihai.com/en/how-soon-can-i-withdraw-my-money-mutual-funds",
+      "publisher": "Association of Mutual Funds in India (AMFI)",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "18448f2ea300a9f4ca8a188377bc4d97e050ed007a2e5ed9b0d3e2bddc109b1f",
+      "block_count": 6,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:18.119756Z"
+    },
+    {
+      "source_id": "hdfc-glossary-a",
+      "official_url": "https://www.hdfcfund.com/glossary/a",
+      "publisher": "HDFC Mutual Fund",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "e4618c24b35666ddad3771e0a1ea1d37ddb90e9511c9e7bfac27ea316941be8d",
+      "block_count": 18,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:47.907700Z"
+    },
+    {
+      "source_id": "hdfc-glossary-d",
+      "official_url": "https://www.hdfcfund.com/glossary/d",
+      "publisher": "HDFC Mutual Fund",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "b58005cadd7a39ec111a5a49a5d48a5df660a1fb25f7577a52d807a4f1a274ad",
+      "block_count": 14,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:50.390994Z"
+    },
+    {
+      "source_id": "hdfc-glossary-e",
+      "official_url": "https://www.hdfcfund.com/glossary/e",
+      "publisher": "HDFC Mutual Fund",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "cef9b8c46d03183a0c7644be0b95b7aea321d39726bac72b06c73a590246227c",
+      "block_count": 12,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:53.105984Z"
+    },
+    {
+      "source_id": "hdfc-glossary-k",
+      "official_url": "https://www.hdfcfund.com/glossary/k",
+      "publisher": "HDFC Mutual Fund",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "4a32a2001c39fb4cccc1eb939626d9270d666086f6a500a2ed977eab5c1998b9",
+      "block_count": 4,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:54.320539Z"
+    },
+    {
+      "source_id": "hdfc-glossary-l",
+      "official_url": "https://www.hdfcfund.com/glossary/l",
+      "publisher": "HDFC Mutual Fund",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "5dc9a3a6950d7e96f2f70c320a351d87db6e781838781f7b056320cd70bf3387",
+      "block_count": 10,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:56.339249Z"
+    },
+    {
+      "source_id": "hdfc-glossary-m",
+      "official_url": "https://www.hdfcfund.com/glossary/m",
+      "publisher": "HDFC Mutual Fund",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "bc7f5185ea79527aae84b794eb3b4f1d91794a1cf4bea0786487c5771cc956ce",
+      "block_count": 14,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:26:58.470902Z"
+    },
+    {
+      "source_id": "hdfc-glossary-n",
+      "official_url": "https://www.hdfcfund.com/glossary/n",
+      "publisher": "HDFC Mutual Fund",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "9af7106a68c1ed7a27d1ee1c4b81269af5f96f36d70f85e1155562020b979b7d",
+      "block_count": 8,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:27:00.464854Z"
+    },
+    {
+      "source_id": "hdfc-glossary-r",
+      "official_url": "https://www.hdfcfund.com/glossary/r",
+      "publisher": "HDFC Mutual Fund",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "9a3c714ba265521b2b14e49306dd9f34612d11086bcceb1e396aae6c98660d8f",
+      "block_count": 14,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:27:02.369045Z"
+    },
+    {
+      "source_id": "hdfc-glossary-s",
+      "official_url": "https://www.hdfcfund.com/glossary/s",
+      "publisher": "HDFC Mutual Fund",
+      "category": "investor_education",
+      "revision": 1,
+      "content_sha256": "74c285804bd425a0db619311f705a21629f3b156d104aa0e62dcf4e0847b340e",
+      "block_count": 12,
+      "fact_count": 0,
+      "extraction_status": "partial",
+      "verified_locally_at": "2026-12-11T16:27:04.432865Z"
+    }
+  ]
+}

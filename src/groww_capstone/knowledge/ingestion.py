@@ -75,8 +75,15 @@ def sync_registry(registry: SourceRegistry, storage: Storage) -> None:
 
 def ingest_source(
     source: RegistrySource, *, fetcher: SourceFetcher, storage: Storage, store: SnapshotStore,
-    now: datetime | None = None,
+    now: datetime | None = None, pinned_sha256: str | None = None,
 ) -> SourceIngestOutcome:
+    """Fetch, extract and store one source.
+
+    Phase 11: with ``pinned_sha256`` (used by the deployment corpus migration) only an extraction
+    whose content hash equals the pin is stored; changed content is recorded as a failed attempt
+    (``content_changed_since_pin``) and never becomes a revision, so a deployment can only serve
+    the exact content that was evaluated.
+    """
     now = now or utc_now()
     previous = storage.sources.latest_revision(source.source_id)
     fallback = VerificationStatus.STALE if previous else VerificationStatus.FAILED
@@ -115,7 +122,19 @@ def ingest_source(
     revision = storage.sources.max_revision(source.source_id) + 1
     payload = build_snapshot_payload(source, extraction, revision=revision,
                                      fetched_at_iso=isoformat_utc(now), raw_sha256=result.raw_sha256)
-    existing = storage.sources.revision_by_hash(source.source_id, payload["content_sha256"])
+    if pinned_sha256 is not None and payload["content_sha256"] != pinned_sha256:
+        storage.sources.record_fetch_attempt(
+            source.source_id, attempted_at=now, fetch_status=FetchStatus.FETCHED,
+            http_status=result.http_status, extraction_status=extraction.status.value,
+            reason_code="content_changed_since_pin",
+        )
+        storage.sources.set_status(source.source_id, verification_status=fallback,
+                                   fetch_status=FetchStatus.FETCHED, attempted_at=now)
+        return SourceIngestOutcome(source.source_id, FetchStatus.FETCHED, result.http_status,
+                                   extraction.status, fallback,
+                                   previous.revision if previous else None, False, flags=flags,
+                                   reason_code="content_changed_since_pin")
+    existing =storage.sources.revision_by_hash(source.source_id, payload["content_sha256"])
     new_revision = existing is None
     if existing is not None:
         revision = existing.revision

@@ -36,7 +36,13 @@ Existing MCP service (separate Railway service) ◀── never called: EXTERNAL
 
 1. Copies seed files to `/data` **only where missing** (an existing DB is never overwritten).
 2. `python -m groww_capstone.jobs.init_db` — checksummed migrations; a no-op at schema v7.
-3. Starts supercronic, then `exec`s Streamlit.
+3. **Phase 11:** `python -m groww_capstone.jobs.corpus_migrate apply` (timeout 240 s, non-fatal) —
+   versioned, additive corpus + index migration from `deploy/corpus/corpus_v2.json` (pinned URLs and
+   content hashes only; the container fetches the official pages itself, robots.txt honoured).
+   Backs up the DB and index first, restores the previous index on any failure, and is a no-op once
+   applied. Status: `docker exec … python -m groww_capstone.jobs.corpus_migrate status`; history in
+   `/data/corpus_migrations.json`; rollback: `… corpus_migrate rollback` (then `apply --resume`).
+4. Starts supercronic, then `exec`s Streamlit.
 
 **Demo reset (demo DB only):** set `DEMO_RESET_ID` to a new value (e.g. `reset-2`) and redeploy;
 the demo DB is re-seeded and the previous file kept as `phase9_demo.db.before-reset-<UTC>`.
@@ -49,6 +55,8 @@ the demo DB is re-seeded and the previous file kept as `phase9_demo.db.before-re
 | Idle memory (Streamlit + supercronic) | ~53–66 MiB |
 | Peak container memory while answering an investor question (FastEmbed + LangGraph) | 329 MB (`memory.peak`) |
 | Volume data | 2.1 MB (model is in the image, not the volume) |
+| Phase 11 first start with corpus migration (Phase 10 volume) | healthy after 129 s; peak 355 MiB; volume +~1.5 MB (index 620 KB, snapshots 876 KB, DB backup) |
+| Phase 11 restart after migration | `already_applied`, healthy in 10 s |
 
 Railway Free plan (per Railway docs, checked 2026-12-11): 0.5 GB RAM and 1 vCPU per service,
 0.5 GB volume, 4 GB image, $1/month usage credit, services **sleep when idle**. The app fits the
@@ -95,6 +103,9 @@ Fix: Service → Settings → Networking → edit the domain's target port to **
 returned `ok` over HTTPS. Record: [docs/phase10-deployment.md](../docs/phase10-deployment.md) §2.
 
 ## Evaluator access procedure
+
+Phase 11 procedure (private credential sharing, no public mode): see
+[docs/phase10-deployment.md](../docs/phase10-deployment.md#evaluator-access-phase-11).
 
 The whole application requires a sign-in. Give evaluators the URL and the `evaluator` operator ID
 and share the password **privately** (e.g. in the submission form's private notes), never in the

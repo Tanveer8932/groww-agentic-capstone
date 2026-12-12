@@ -201,7 +201,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out", default=str(ROOT / "results" / "investor_fresh_v1.json"))
     args = ap.parse_args(argv)
     sys.stdout.reconfigure(encoding="utf-8")
-    settings = load_settings()
+    # Phase 11: this evaluation is labelled offline/deterministic (``llm_used: false``), so the LLM
+    # is forced off even when the local .env enables live Groq (RAG_USE_LLM=true since Phase 8.1).
+    settings = load_settings().model_copy(update={"rag_use_llm": False, "weekly_use_llm": False})
     knowledge = load_knowledge(settings, lambda: default_embedder(settings))
     assert knowledge.index is not None, "index required"
     db = Database(":memory:")

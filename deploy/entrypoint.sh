@@ -35,6 +35,15 @@ fi
 cd "$APP"
 python -m groww_capstone.jobs.init_db
 
+# Phase 11: versioned, non-destructive corpus + index migration for the EXISTING volume (seeding
+# above never overwrites, so a new image alone cannot update the corpus). Additive and pinned:
+# fetches the plan's official pages (robots.txt honoured), stores only content whose hash equals
+# the evaluated pin, rebuilds + verifies the index, restores the previous index on any failure, and
+# is a no-op once applied. It runs before Streamlit so two embedding models never share memory.
+# A failure never blocks startup: the app keeps serving the previous, consistent index.
+timeout 240 python -m groww_capstone.jobs.corpus_migrate apply || \
+  echo '{"event":"deploy.corpus_migration","result":"not_applied_previous_index_kept"}'
+
 supercronic -quiet "$APP/deploy/scheduler/crontab" &
 
 exec python -m streamlit run app/streamlit_app.py \

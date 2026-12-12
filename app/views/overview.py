@@ -144,7 +144,7 @@ chunks, index_error, _ = index_status(settings)
 ui.health_list(rm.integration_health(
     settings, database_ok=True, schema_version=schema_version, index_chunks=chunks,
     index_error=index_error, operator_count=rm.operator_count(settings),
-    mcp_evidence=mcp_evidence))
+    mcp_evidence=mcp_evidence, scheduler=sched))
 st.caption("A configured integration is not a verified one. Google Workspace (MCP) is shown as "
            "live verified only from succeeded live executions in this database's execution "
            "ledger; no live Groq validation is persisted by this application.")

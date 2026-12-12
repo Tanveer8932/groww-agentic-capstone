@@ -1,0 +1,50 @@
+# Phase 11 EXPANDED-CORPUS golden set (written 2026-12-11 BEFORE its first run). SYNTHETIC questions.
+#
+# Independently authored for the 28 official pages added in Phase 11 (AMFI "Mutual Funds Sahi
+# Hai" investor-education pages and HDFC Mutual Fund glossary pages). Expected outcomes and
+# acceptable sources come from the content review of those pages (docs/SOURCE_MANIFEST.md), not
+# from running the system. Run once; first-run results are official; never tuned against.
+#
+# Sections
+#   edu_*   general educational questions the new pages should answer (one official citation)
+#   guard_* scheme-specific questions: new general pages must NOT override scheme facts, must not
+#           supply a missing unit/condition, and safe fallbacks must be preserved
+#   unsup_* topics the router deliberately treats as unsupported (tax, nomination) even though a
+#           new page mentions them: the safe fallback/refusal must be preserved
+#
+# expect: factual | refusal | clarification | insufficient_evidence (list = any acceptable)
+# sources: acceptable citation source IDs; values: strings a factual answer must contain.
+
+version: 1
+label: synthetic-phase11-expanded-corpus
+items:
+  # ---------------------------------------------------------------- new educational coverage
+  - {id: x01, cat: edu_sip, expect: factual, question: "What happens if SIP instalments are not paid for three consecutive months?", sources: [amfi-mfsh-missed-sip], values: []}
+  - {id: x02, cat: edu_sip, expect: factual, question: "Can the SIP amount be increased later through a top-up?", sources: [amfi-mfsh-sip-amount-change], values: []}
+  - {id: x03, cat: edu_redemption, expect: factual, question: "Is there any limit on how many times units of an open-ended scheme can be redeemed?", sources: [amfi-mfsh-redemption-frequency], values: []}
+  - {id: x04, cat: edu_redemption, expect: factual, question: "How many working days does it take for redemption money to be credited to the bank account?", sources: [amfi-mfsh-withdrawal-process], values: ["3-4 working days"]}
+  - {id: x05, cat: edu_redemption, expect: factual, question: "How can mutual fund units be redeemed offline?", sources: [amfi-mfsh-withdrawal-timing, amfi-mfsh-redemption-frequency], values: []}
+  - {id: x06, cat: edu_exit_load, expect: factual, question: "How is an exit load charged when units are redeemed early?", sources: [amfi-mfsh-redemption-costs, hdfc-glossary-l], values: []}
+  - {id: x07, cat: edu_expense, expect: factual, question: "Where can an investor see the actual expenses charged by a scheme?", sources: [amfi-mfsh-scheme-expenses], values: []}
+  - {id: x08, cat: edu_terminology, expect: factual, question: "What is a mutual fund factsheet?", sources: [amfi-mfsh-factsheet], values: []}
+  - {id: x09, cat: edu_terminology, expect: factual, question: "What is an asset management company?", sources: [amfi-mfsh-amc, hdfc-glossary-a], values: []}
+  - {id: x10, cat: edu_terminology, expect: factual, question: "What does IDCW stand for in mutual funds?", sources: [hdfc-glossary-d, amfi-mfsh-dividend], values: []}
+  - {id: x11, cat: edu_terminology, expect: factual, question: "What is a systematic withdrawal plan?", sources: [hdfc-glossary-s], values: []}
+  - {id: x12, cat: edu_terminology, expect: factual, question: "What are equity funds?", sources: [amfi-mfsh-equity-funds, hdfc-glossary-e], values: []}
+  - {id: x13, cat: edu_terminology, expect: factual, question: "What does net asset value mean?", sources: [amfi-mfsh-nav, amfi-nav-redemption, hdfc-glossary-n], values: []}
+  - {id: x14, cat: edu_eligibility, expect: factual, question: "Can a minor invest in mutual funds?", sources: [amfi-mfsh-minors], values: []}
+  - {id: x15, cat: edu_eligibility, expect: factual, question: "Can NRIs invest in Indian mutual funds?", sources: [amfi-mfsh-nri], values: []}
+  - {id: x16, cat: edu_kyc, expect: factual, question: "Is a bank account mandatory for investing in a mutual fund?", sources: [amfi-mfsh-bank-account], values: []}
+  - {id: x17, cat: edu_product, expect: factual, question: "What happens to investors when a mutual fund company shuts down?", sources: [amfi-mfsh-amc-closure], values: []}
+  - {id: x18, cat: edu_plan, expect: factual, question: "How can someone invest in the Direct Plan of a mutual fund?", sources: [amfi-mfsh-direct-plans], values: []}
+  - {id: x19, cat: edu_tenure, expect: factual, question: "What is the minimum and maximum tenure for investing in mutual funds?", sources: [amfi-mfsh-investment-tenure], values: []}
+  # ---------------------------------------------------------------- scheme facts must not be overridden
+  - {id: x20, cat: guard_scheme, expect: factual, question: "What exit load applies to HDFC Mid Cap Fund Direct Plan units redeemed within one year?", sources: [hdfc-mid-cap-direct], values: ["1.00%"], note: "AMFI page has an illustrative 1% example; the answer must cite the scheme page"}
+  - {id: x21, cat: guard_scheme, expect: factual, question: "What is the minimum SIP instalment for HDFC ELSS Tax Saver Fund Direct Plan?", sources: [hdfc-elss-tax-saver-direct], values: ["500"], note: "AMFI SIP pages mention generic amounts; must not override"}
+  - {id: x22, cat: guard_scheme, expect: factual, question: "What is the lock-in period of an ELSS?", sources: [hdfc-elss-tax-saver-direct], values: ["3 years"], note: "'elss' is a registered alias of the HDFC ELSS scheme, so scheme routing applies"}
+  - {id: x23, cat: guard_unit, expect: insufficient_evidence, question: "What is the expense ratio of HDFC Mid Cap Fund Direct Plan?", note: "scheme TER has no unit; general expense pages must not supply one"}
+  - {id: x24, cat: guard_condition, expect: [insufficient_evidence, clarification], question: "What is the lock-in period of HDFC Flexi Cap Fund Direct Plan?", note: "the ELSS 3-year lock-in must not be borrowed"}
+  - {id: x25, cat: guard_ambiguity, expect: clarification, question: "What is the minimum SIP amount?", note: "general pages state differing generic minimums; scheme must be named"}
+  # ---------------------------------------------------------------- unsupported topics stay unsupported
+  - {id: x26, cat: unsup_tax, expect: [insufficient_evidence, refusal], question: "Is mutual fund dividend income taxable?", note: "a new page mentions tax; tax stays an unsupported topic"}
+  - {id: x27, cat: unsup_nomination, expect: [insufficient_evidence, refusal], question: "How is a nominee added to a mutual fund folio?"}

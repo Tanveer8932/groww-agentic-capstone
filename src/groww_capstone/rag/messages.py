@@ -6,6 +6,8 @@ are verified in the current index — never invented.
 
 from __future__ import annotations
 
+import re
+
 from groww_capstone.models.enums import FactTopic
 from groww_capstone.rag.scope import ScopeCategory
 
@@ -71,6 +73,10 @@ FALLBACK_REASONS: dict[str, str] = {
     "unsupported_nomination": "nomination procedures are not covered by the official sources I use",
     "unsupported_account_service": (
         "account servicing requests are not covered by the official sources I use"),
+    # ---- Phase 11
+    "unsupported_market_data": (
+        "fund size, holdings, fund manager and benchmark details are not covered by the official "
+        "sources I use"),
     "review_failed": (
         "I could not produce an answer that passed an independent accuracy and compliance review"),
     "processing_failed": "a system error stopped me from completing this answer",
@@ -78,7 +84,8 @@ FALLBACK_REASONS: dict[str, str] = {
 }
 #: Fallback reasons decided before any retrieval: no document was searched.
 NOT_SEARCHED_REASONS = frozenset({"unsupported_tax", "unsupported_nomination",
-                                  "unsupported_account_service", "knowledge_unavailable",
+                                  "unsupported_account_service", "unsupported_market_data",
+                                  "knowledge_unavailable",
                                   "processing_failed"})
 
 #: Topic → preferred educational sources (first verified one wins).
@@ -92,10 +99,15 @@ EDUCATIONAL_LINKS: dict[FactTopic, tuple[str, ...]] = {
 }
 
 
+_TITLE_END = re.compile(r"[.?!]+(?=\s|$)")
+
+
 def fallback_message(reason_code: str, attempted_titles: list[str], has_link: bool) -> str:
     reason = FALLBACK_REASONS.get(reason_code, FALLBACK_REASONS["no_evidence"])
     if attempted_titles:
-        shown = "; ".join(attempted_titles[:3])
+        # Phase 11: some official titles are questions ("What is a Factsheet?"); their own
+        # terminal punctuation must not add sentences to the 3-sentence reply.
+        shown = "; ".join(_TITLE_END.sub("", t) for t in attempted_titles[:3])
         more = f" and {len(attempted_titles) - 3} more" if len(attempted_titles) > 3 else ""
         searched = f"I checked: {shown}{more}."
     elif reason_code in NOT_SEARCHED_REASONS:

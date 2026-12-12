@@ -153,3 +153,73 @@ and the Settings **Weekly scheduling** table show the accurate status (*declared
   use. Rotate the `evaluator` password after grading (new hash → `OPERATOR_ACCOUNTS`).
 * Login lockout: 5 failed sign-ins in 15 minutes lock the account for the rest of the window
   (observed during this verification).
+
+---
+
+# Phase 11 — corpus migration, resources and pending acceptance checks
+
+Submission deadline (updated): **2026-12-20 23:59 IST**. Phase 10 records above are historical and
+unchanged.
+
+## Phase 11 corpus migration (existing volume)
+
+The entrypoint seeds only missing files, so a new image cannot update the corpus on the existing
+`/data` volume. `deploy/entrypoint.sh` now runs `python -m groww_capstone.jobs.corpus_migrate apply`
+after `init_db` and before supercronic/Streamlit (`timeout 240`, non-fatal). Plan:
+`deploy/corpus/corpus_v2.json` (28 pinned official pages, **no source text**). Behaviour: integrity
+check → base-corpus check → backups (`phase9_demo.db.pre-corpus-v2-phase11.bak`,
+`index.pre-corpus-v2-phase11`) → fetch each pinned page (registry allowlist, robots.txt) and keep it
+only if its content hash equals the pin → rebuild the index (staging → verify → swap) → the chunk
+file must be byte-identical to the evaluated one → re-verify; on failure the previous index is
+restored. Re-runs are no-ops (`already_applied`). Rollback: `corpus_migrate rollback` (restores the
+pre-migration index and holds the plan until `apply --resume`; the DB backup is kept for a manual
+restore and never applied automatically). History: `/data/corpus_migrations.json`.
+
+## Local verification (2026-12-11, Docker Desktop, `--memory 512m`)
+
+| Check | Result |
+|---|---|
+| Real upgrade path: Phase 10 image on a fresh volume, stopped; Phase 11 image on the same volume | `applied`: 28 pages fetched, all pins matched, index 85 → **184 chunks**, `index verify` ok |
+| Time to healthy (first start, includes migration) | 129 s (Railway `healthcheckTimeout` raised to 300 s) |
+| Peak memory sampled during migration + startup | **355 MiB** of 512 MiB (migration finishes before Streamlit starts) |
+| Restart | `already_applied`, no fetch, no rebuild, healthy in 10 s |
+| DB preservation (40-table fingerprint before/after) | 37 tables byte-identical; `source_revisions` / `source_fetch_attempts` append-only (30 → 58, 0 → 28); `sources` gained 28 rows and existing rows changed only `updated_at` (registry metadata sync); `integrity_check` ok; schema v7 |
+| Volume usage after migration | index 620 KB, snapshots 876 KB, demo DB + backup 2.2 MB |
+| Rollback / hold / resume / idempotent re-apply (scratch volume) | all as specified; 8 automated tests in `tests/integration/test_phase11_corpus_migration.py` |
+
+Railway Free limits (0.5 GB RAM, 0.5 GB volume): fits with large margin.
+
+## Phase 11 scheduled-run verification
+
+Pending acceptance check for the next normal weekly slot: **Monday 2026-12-14 09:00 IST
+(03:30 UTC)**. The container cron fires hourly at :15 and claims the most recent due slot once.
+Railway Free sleeps when idle, so the trigger can only fire while the service is awake.
+
+1. Any time after 2026-12-14 03:30 UTC, open the deployed URL once to wake the service (one sign-in).
+2. Wait until at least the next :15 UTC past the hour (e.g. 04:15 UTC), then reload **Settings**.
+3. Expected evidence: *Weekly scheduler* shows **genuine scheduled execution recorded:
+   2026-W50 insufficient_data (no_live_data)** — the demonstration has no live reviews, so an
+   explicit insufficient-data outcome (no pulse, no historical substitution) is the correct result.
+   Only a `scheduler_runs` row with `trigger_source = 'scheduler'` counts; manual, test and
+   evaluation runs never do.
+4. Record: time checked (UTC), the Settings line verbatim, and the *Last scheduler-triggered run*
+   row. If nothing is recorded after a :15 trigger while awake, record *not verified* with the time
+   — do not create a manual tick as a substitute.
+5. Railway deploy logs (operator) should show the tick's JSON line for the same time.
+
+Until then the scheduler remains *implemented, trigger declared, not yet verified*.
+
+## Evaluator access (Phase 11)
+
+* The submission form has no credential field. Do **not** put the evaluator password in the
+  repository, README, video or form text that is published. Recommended: send it through the
+  course's private channel to the grader (LMS private message / instructor e-mail sent by the
+  operator), or a one-time secret link (e.g. a self-destructing note) whose URL is shared privately.
+* Operator ID `evaluator`; the password lives only in the operator's local secret store and as a
+  PBKDF2 hash in Railway `OPERATOR_ACCOUNTS`. Rotate it after grading.
+* Authentication is not removed. A public read-only mode was assessed and **not implemented**: it
+  would need a separate code path that hides approval/execution controls and investor text; with
+  private credential sharing it is unnecessary. The deployment cannot write externally in any case
+  (`EXTERNAL_ACTION_MODE=dry_run`, no MCP/LLM secrets).
+* Still required before any further live use: rotate the Google OAuth client/tokens and the MCP
+  bearer token (checklist in `deploy/README.md`).

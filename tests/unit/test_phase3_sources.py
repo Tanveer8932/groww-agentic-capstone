@@ -27,8 +27,9 @@ def reg() -> SourceRegistry:
 # ------------------------------------------------------------------ shipped registry
 def test_shipped_registry_records_provenance_for_every_source() -> None:
     reg = load_registry(default_registry_path())
-    # Phase 4: 5 scheme pages + 5 supplemental KIMs linked from them + 6 AMFI/SEBI pages
-    assert len(reg.sources) == 16 and len(reg.schemes) == 5
+    # Phase 4: 5 scheme pages + 5 supplemental KIMs linked from them + 6 AMFI/SEBI pages;
+    # Phase 11: + 19 AMFI Mutual Funds Sahi Hai pages + 9 HDFC glossary pages (educational only)
+    assert len(reg.sources) == 44 and len(reg.schemes) == 5
     hdfc = [s for s in reg.sources if s.scheme_id]
     assert len(hdfc) == 10
     assert all(s.corpus_origin.value == "reconstructed_replacement" for s in hdfc)
@@ -42,9 +43,16 @@ def test_shipped_registry_records_provenance_for_every_source() -> None:
         assert parent is not None and parent.scheme_id == kim.scheme_id
         assert kim.supplemental_reason and kim.extraction.document_format == "pdf"
     edu = reg.educational_sources()
+    assert len(edu) == 34
     assert all(s.corpus_origin.value == "additional_educational" for s in edu)
+    # Phase 11 sources are educational only: never a scheme, never a supplemental document
+    phase11 = [s for s in reg.sources if s.source_id.startswith(("amfi-mfsh-", "hdfc-glossary-"))]
+    assert len(phase11) == 28
+    assert all(s.scheme_id is None and s.linked_from is None
+               and s.category.value == "investor_education" for s in phase11)
     assert {h.hostname for h in reg.approved_hosts} == {
-        "www.hdfcfund.com", "files.hdfcfund.com", "www.amfiindia.com", "investor.sebi.gov.in"}
+        "www.hdfcfund.com", "files.hdfcfund.com", "www.amfiindia.com",
+        "www.mutualfundssahihai.com", "investor.sebi.gov.in"}
 
 
 def test_amfi_query_parameters_are_preserved_and_exact() -> None:

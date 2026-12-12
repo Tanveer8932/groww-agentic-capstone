@@ -97,6 +97,6 @@ chunks, index_error, _ = index_status(settings)
 ui.health_list(rm.integration_health(settings, database_ok=True, schema_version=schema_version,
                                      index_chunks=chunks, index_error=index_error,
                                      operator_count=ops,
-                                     mcp_evidence=mcp_evidence))
+                                     mcp_evidence=mcp_evidence, scheduler=sched))
 st.info("To prepare live testing, follow `docs/live-integration-setup.md`. Live Groq calls and "
         "Google Workspace actions require explicit opt-in flags and separate authorization.")

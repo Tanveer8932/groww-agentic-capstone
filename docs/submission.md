@@ -1,78 +1,74 @@
 # Submission package — Groww Agentic Capstone
 
-> The original assignment submission instructions are **not available in this repository**; this
-> package follows the deliverables listed in the Phase 10 brief and
-> [problemStatement.md](problemStatement.md). Check the submission form for any extra fields.
+Submission deadline: **2026-12-20 23:59 IST**. **Status: not submitted yet.** Field 3 is still
+waiting for the operator to record and upload the video.
 
-## 1. Links
+## The five required fields
 
-| Item | Value |
-|---|---|
-| GitHub repository | https://github.com/Tanveer8932/groww-agentic-capstone |
-| Deployed application | https://groww-agentic-capstone-production.up.railway.app/ (sign-in required; operator ID `evaluator`, password shared privately in the form — never in the repository) |
-| Health endpoint | https://groww-agentic-capstone-production.up.railway.app/_stcore/health → `ok` |
-| Deployment verification | [phase10-deployment.md](phase10-deployment.md) §2–3 |
-| Demo script | [demo-script.md](demo-script.md) |
-
-## 2. Short project description (paste into the form)
-
-> **Groww Support Intelligence** is an independent educational capstone (not affiliated with
-> Groww): a privacy-first, human-approved multi-agent system built with LangGraph, Streamlit,
-> FastEmbed + BM25 hybrid Agentic RAG and an existing Google Workspace MCP server. An investor
-> response loop answers mutual-fund questions only from registered official sources (≤ 3
-> sentences, exactly one citation, refusals for advice, clarifications, honest fallbacks) with an
-> independent compliance reviewer. A weekly feedback loop turns Google Play reviews into a ≤ 250
-> word pulse (themes, 3 verbatim quotes, 3 actions). The loops are bidirectional: questions asked
-> 5+ times a week enter the pulse, and approved canonical explainers are reused by the investor
-> loop with zero fresh retrieval. Every reply, pulse and explainer needs human approval, and each
-> Google Docs append or Gmail draft needs its own authorization. Evaluation: 26/26 synthetic
-> investor questions accounted for (24/26 routed as expected), 38/38 claim checks grounded, 0
-> privacy leaks over 17 fictional variants, 836 offline tests; one genuine live Docs append and
-> one Gmail draft were verified. Deployed on Railway with an access-protected, dry-run
-> demonstration and a weekly scheduler.
-
-## 3. Architecture and workflows
-
-[README §2–9](../README.md) (diagram, both loops, agents, RAG, compliance, approval, MCP,
-scheduler) · [architecture.md](architecture.md) · [bidirectional-integration.md](bidirectional-integration.md).
-
-## 4. Setup and usage
-
-[README §11–12](../README.md) · [deploy/README.md](../deploy/README.md) · commands in [CLAUDE.md §7](../CLAUDE.md).
-
-## 5–11. Evidence map
-
-| # | Evidence | Kind | Where |
+| # | Field | Value | Status |
 |---|---|---|---|
-| 5 | Evaluation summary | Deterministic evaluation on an isolated DB | [phase9-evaluation.md](phase9-evaluation.md), `eval/results/phase9_evaluation_v1.json` |
-| 6 | Claim grounding: 38/38 checks (37 unique claims), source span / review IDs per claim | Deterministic evaluation | same, claims section; dashboard **Evaluations** |
-| 7 | Privacy and compliance: 0 leaks / 17 fictional variants / 8 categories; refusals, clarifications, fallbacks; 2 safe routing limitations | Deterministic evaluation | same; [compliance-reviewer.md](compliance-reviewer.md) |
-| 8 | Human approval: revision + SHA-256 binding, edit invalidation, separate Docs/Gmail authorizations, ledger | Automated tests + test approvals + dry runs | [human-approval.md](human-approval.md), [approval-evaluation.md](approval-evaluation.md), `eval/results/phase7_approval_demo_v1.json`; live demo step in [demo-script.md](demo-script.md) |
-| 9 | Bidirectional integration: A (4 → 5 → 6 count, enters pulse at 5), B (reuse with 0 fresh retrievals) | Synthetic demonstration | [phase9-evaluation.md §3](phase9-evaluation.md), `eval/results/phase6_bidirectional_demo_v1.json` |
-| 10 | Live MCP: 1 Google Docs append (1621 chars) + 1 Gmail draft (never sent), 2026-12-10, per-action operator authorization; 3 earlier failed Docs attempts disclosed | **Genuine live integration** | `eval/results/phase8_1_live_mcp_v1.json`, [live-integration-setup.md §3b](live-integration-setup.md) |
-| 10b | Live Groq retest: 17 requests, 14 structured outputs accepted, 0 provider errors | **Genuine live integration** | `eval/results/phase8_1_live_llm_smoke_retest_v1.json` |
-| 11 | Scheduling: idempotent tick, 22 scheduler tests, container cron, controlled manual ticks (claim, duplicate refusal, insufficient data, restart persistence) | Automated tests + controlled manual trigger (**not** a scheduled run) | [scheduling.md](scheduling.md), [phase10-deployment.md](phase10-deployment.md) |
-| 12 | Hosted deployment: HTTPS + health `ok`; sign-in gate; wrong password refused; 8/8 pages, 0 exceptions / 0 errors; index 85 chunks (manifest verified); schema v7; `dry_run`; port-mismatch fix (target port 8501 → injected `PORT` 8080) | Read-only authenticated browser smoke of the real URL | [phase10-deployment.md §2–3](phase10-deployment.md), `eval/results/phase10_deployed_smoke_v1.json`, `…_v2.json` |
-| — | Requirements coverage | — | [requirements-matrix.md](requirements-matrix.md) |
+| 1 | GitHub repository | https://github.com/Tanveer8932/groww-agentic-capstone | Ready |
+| 2 | Deployed application | https://groww-agentic-capstone-production.up.railway.app/ | Ready (sign-in required; see *Evaluator access*) |
+| 3 | Five-minute demo video (Google Drive, *Anyone with the link → Viewer*) | **Pending: operator recording and upload** (script and steps: [demo-script.md](demo-script.md)) | Not recorded |
+| 4 | Evaluation report (Golden Dataset, Adversarial Tests, scores) | https://github.com/Tanveer8932/groww-agentic-capstone/blob/main/docs/EVALS_REPORT.md | Ready |
+| 5 | Source Manifest (30+ official URLs actually used) | https://github.com/Tanveer8932/groww-agentic-capstone/blob/main/docs/SOURCE_MANIFEST.md | Ready: 44 registered, **38 verified and indexed**, 184 chunks |
 
-## 12. Known limitations
+## Short project description (paste into the form if asked)
 
-See [README §14](../README.md#14-known-limitations) and [phase10-deployment.md §3d–4](phase10-deployment.md)
-(not verifiable from outside the container: a Railway cron firing and restart persistence; no
-genuine scheduled weekly run before the deadline; Railway Free sleeps when idle; reconstructed
-corpus; credential rotation outstanding).
+> **Groww Support Intelligence** is an independent educational capstone, not affiliated with
+> Groww. It is a privacy-first, human-approved multi-agent system built with LangGraph,
+> Streamlit, FastEmbed + BM25 hybrid Agentic RAG and an existing Google Workspace MCP server.
+> The investor loop answers mutual-fund questions only from 38 verified official HDFC Mutual Fund,
+> AMFI and SEBI pages, with an independent compliance reviewer. Answers are at most three
+> sentences with exactly one citation; advice, comparisons and projections are refused; missing
+> details get a clarification; missing evidence gets an honest fallback. The weekly loop turns
+> Google Play reviews into a pulse of 250 words or fewer. The loops feed each other: questions asked
+> five or more times enter the pulse, and approved explainers are reused with zero fresh retrieval.
+> Every output needs human approval, and each Google Docs append or Gmail draft needs its own
+> authorization. Evaluation: assembled golden set 26/26 outcomes; expanded-corpus golden set 23/27
+> (21/27 first run); adversarial suite 59/59 (52/58 first run); 38/38 grounded claims; 0 privacy
+> leaks. One genuine live Docs append and one live Gmail draft were verified. It is deployed on
+> Railway as an access-protected, dry-run demonstration.
 
-## 13. Evaluator access
+## Evaluator access
 
-1. Open https://groww-agentic-capstone-production.up.railway.app/ (the first load after idle can
-   take a while on Railway Free).
-2. Operator ID `evaluator`; password as supplied privately with the submission.
-3. Five failed attempts in 15 minutes lock the account for the rest of that window.
-4. Everything is a labelled demonstration: historical reviews, synthetic questions, test approvals,
-   dry-run executions. Nothing is sent to Google Docs or Gmail from the deployment.
+The form has no credential field. The operator ID is `evaluator`. The password is **never** in this
+repository, the video or any published text. The operator sends it privately: a private message
+to the grader through the course channel, or a one-time secret link shared privately. Five failed
+sign-ins lock the account for 15 minutes. Everything inside is labelled demonstration data, and
+nothing can be sent externally (`EXTERNAL_ACTION_MODE=dry_run`, no MCP or LLM secrets). Full
+procedure: [phase10-deployment.md](phase10-deployment.md#evaluator-access-phase-11).
 
-## Recording (if a video is required)
+## Evidence map
 
-Record the [demo-script.md](demo-script.md) sequence (5–7 min) on the deployed URL, signed in as
-`evaluator`, at 1280×800 or larger. Do not show the password or any environment variables. Reset
-the demo first if needed (`DEMO_RESET_ID`).
+| Evidence | Kind | Where |
+|---|---|---|
+| Golden Dataset, Adversarial Tests, all scores | deterministic system evaluations + genuine live records | [EVALS_REPORT.md](EVALS_REPORT.md) |
+| Official sources (registered / used / blocked / excluded) | registry + DB + index manifest | [SOURCE_MANIFEST.md](SOURCE_MANIFEST.md) |
+| Deployment, corpus migration, resources, Dec 14 scheduler check | container verification | [phase10-deployment.md](phase10-deployment.md) |
+| Requirements coverage | traceability | [requirements-matrix.md](requirements-matrix.md) |
+| Architecture and setup | — | [README.md](../README.md), [deploy/README.md](../deploy/README.md) |
+
+## Known limitations (also in README §14)
+
+Reconstructed corpus (the five assignment URLs were unavailable). HDFC KIM PDFs are blocked by a
+robots 403. No genuine scheduled weekly run before the Dec 14 slot check. Railway Free sleeps when
+idle. Live Groq and MCP evidence is point-in-time (2026-12-10). The rotation of the Google OAuth
+and MCP bearer credentials is still outstanding.
+
+**Open operator decision:** the Phase 10 deployment seed (`deploy/seed/`) commits sanitized
+full-text snapshots of the original 10 official pages to this public repository. Redistribution
+rights for those copies were never established. Phase 11 did not extend this: the 28 new pages
+are fetched by the deployment itself and only their hashes are committed. Decide whether to keep
+or remove the Phase 10 copies; removing them requires a different seeding path for fresh volumes.
+
+## Remaining operator actions
+
+1. Record the video ([demo-script.md](demo-script.md)), upload it to Google Drive with *Anyone with
+   the link → Viewer*, test the link signed out, and fill field 3.
+2. Share the evaluator password privately with the grader.
+3. After 2026-12-14 03:30 UTC, run the scheduled-run check
+   ([procedure](phase10-deployment.md#phase-11-scheduled-run-verification)).
+4. Rotate the Google OAuth and MCP bearer credentials before any further live use, and rotate the
+   evaluator password after grading.
+5. Submit the form with the five fields above.

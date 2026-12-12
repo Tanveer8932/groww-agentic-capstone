@@ -21,7 +21,7 @@ def test_sources_validate_status_coverage_and_snapshots(clean_env: Path, capsys)
     settings = load_settings()
     assert sources_cli.run(["validate"], settings=settings) == 0
     out = _json(capsys)
-    assert out["sources"] == 16 and "assignment_provided" not in out["corpus_origins"]
+    assert out["sources"] == 44 and "assignment_provided" not in out["corpus_origins"]
     assert sources_cli.run(["status"], settings=settings) == 0
     out = _json(capsys)
     assert "Reconstructed" in out["corpus_disclosure"]

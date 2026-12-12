@@ -14,13 +14,15 @@
 # Do NOT add URLs, financial facts, NAVs, expense ratios, or exit loads from memory.
 # Validation: groww_capstone.knowledge.source_registry.load_registry
 
-version: 3
+version: 4
 status: configured
 corpus_disclosure: >-
   Reconstructed official corpus. The five original assignment-provided HDFC scheme URLs are
   unavailable; the HDFC scheme pages listed here are official replacements whose exact match with
   the original Milestone 1 sources is unverified. AMFI and SEBI pages are additional official
-  educational sources.
+  educational sources. Phase 11 (2026-12-11) added further official educational pages from AMFI's
+  investor-education site (Mutual Funds Sahi Hai) and HDFC Mutual Fund's glossary; they explain
+  terminology and processes and never supply scheme-specific values.
 
 # Narrow host + path allowlist. A URL must ALSO be listed under `sources` to be used.
 approved_hosts:
@@ -32,6 +34,16 @@ approved_hosts:
       - /explore/mutual-funds/hdfc-small-cap-fund/direct
       - /explore/mutual-funds/hdfc-flexi-cap-fund/direct
       - /explore/mutual-funds/hdfc-elss-tax-saver-fund/direct
+      # Phase 11: official glossary pages (exact entries below)
+      - /glossary/a
+      - /glossary/d
+      - /glossary/e
+      - /glossary/k
+      - /glossary/l
+      - /glossary/m
+      - /glossary/n
+      - /glossary/r
+      - /glossary/s
   # Phase 4: supplemental KIM PDFs, linked from the registered scheme pages (exact URLs below).
   - hostname: files.hdfcfund.com
     publisher: HDFC Mutual Fund
@@ -43,6 +55,29 @@ approved_hosts:
       - /investor/knowledge-center-info
       - /ter-of-mf-schemes
       - /kyc
+  # Phase 11: AMFI's official investor-education site (exact page paths only)
+  - hostname: www.mutualfundssahihai.com
+    publisher: Association of Mutual Funds in India (AMFI)
+    path_prefixes:
+      - /en/what-costs-does-one-incur-while-redeeming-mutual-fund-units
+      - /en/what-are-expenses-incurred-mutual-fund-scheme
+      - /en/what-net-asset-value-nav
+      - /en/elss-fund-tax-saving-mutual-fund
+      - /en/how-soon-can-i-withdraw-my-money-mutual-funds
+      - /en/how-often-can-i-remove-my-money
+      - /en/withdrawing-my-investment-mutual-funds-difficult
+      - /en/what-happens-when-you-miss-sip-payments-between
+      - /en/it-possible-change-sip-amount-every-month
+      - /en/what-factsheet
+      - /en/what-minimum-and-maximum-tenure-i-can-invest-mutual-funds
+      - /en/how-invest-direct-plans
+      - /en/what-are-equity-funds
+      - /en/what-asset-management-company-amc-mutual-funds
+      - /en/can-minors-invest-mutual-funds
+      - /en/what-mutual-fund-dividend
+      - /en/does-one-need-account-bank-invest-its-mutual-fund
+      - /en/can-nris-invest-mutual-funds-india
+      - /en/what-happens-when-mutual-fund-company-shuts-down-gets-sold
   - hostname: investor.sebi.gov.in
     publisher: Securities and Exchange Board of India (SEBI)
     path_prefixes:
@@ -275,6 +310,208 @@ sources:
     publisher: Securities and Exchange Board of India (SEBI)
     official_url: https://investor.sebi.gov.in/iematerial.html
     category: regulator_guidance
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+
+  # ---------------------------------------------------------- Phase 11 additional official education
+  # AMFI's official investor-education site (Mutual Funds Sahi Hai). Pages selected 2026-12-11
+  # after content review: no return figures, suitability or promotional framing kept; robots.txt
+  # allows them. Full text is not committed (AMFI: all rights reserved).
+  - source_id: amfi-mfsh-redemption-costs
+    title: "AMFI Mutual Funds Sahi Hai - What costs does one incur while redeeming Mutual Fund units?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-costs-does-one-incur-while-redeeming-mutual-fund-units
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-scheme-expenses
+    title: "AMFI Mutual Funds Sahi Hai - What are the expenses incurred in a Mutual Fund scheme?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-are-expenses-incurred-mutual-fund-scheme
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-nav
+    title: "AMFI Mutual Funds Sahi Hai - What is Net Asset Value (NAV)?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-net-asset-value-nav
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-elss
+    title: "AMFI Mutual Funds Sahi Hai - ELSS Fund - Tax Saving Mutual Fund"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/elss-fund-tax-saving-mutual-fund
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-withdrawal-timing
+    title: "AMFI Mutual Funds Sahi Hai - How soon can I withdraw my money from Mutual Funds?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/how-soon-can-i-withdraw-my-money-mutual-funds
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-redemption-frequency
+    title: "AMFI Mutual Funds Sahi Hai - How often can I remove my money?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/how-often-can-i-remove-my-money
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-withdrawal-process
+    title: "AMFI Mutual Funds Sahi Hai - Is withdrawing my investment from Mutual Funds difficult?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/withdrawing-my-investment-mutual-funds-difficult
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-missed-sip
+    title: "AMFI Mutual Funds Sahi Hai - What happens when you miss SIP payments in-between?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-happens-when-you-miss-sip-payments-between
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-sip-amount-change
+    title: "AMFI Mutual Funds Sahi Hai - Is it possible to change SIP amount every month?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/it-possible-change-sip-amount-every-month
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-factsheet
+    title: "AMFI Mutual Funds Sahi Hai - What is a Factsheet?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-factsheet
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-investment-tenure
+    title: "AMFI Mutual Funds Sahi Hai - What is the minimum and maximum tenure that I can invest in Mutual Funds?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-minimum-and-maximum-tenure-i-can-invest-mutual-funds
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-direct-plans
+    title: "AMFI Mutual Funds Sahi Hai - How to invest in Direct Plans"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/how-invest-direct-plans
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-equity-funds
+    title: "AMFI Mutual Funds Sahi Hai - What are Equity Funds?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-are-equity-funds
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-amc
+    title: "AMFI Mutual Funds Sahi Hai - What is an Asset Management Company (AMC) in Mutual Funds?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-asset-management-company-amc-mutual-funds
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-minors
+    title: "AMFI Mutual Funds Sahi Hai - Can minors invest in Mutual Funds?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/can-minors-invest-mutual-funds
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-dividend
+    title: "AMFI Mutual Funds Sahi Hai - What is Mutual Fund Dividend?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-mutual-fund-dividend
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-bank-account
+    title: "AMFI Mutual Funds Sahi Hai - Does one need an account in a Bank to invest in its Mutual Fund?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/does-one-need-account-bank-invest-its-mutual-fund
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-nri
+    title: "AMFI Mutual Funds Sahi Hai - Can NRIs invest in Mutual Funds in India?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/can-nris-invest-mutual-funds-india
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: amfi-mfsh-amc-closure
+    title: "AMFI Mutual Funds Sahi Hai - What happens when a Mutual Fund company shuts down / gets sold off?"
+    publisher: Association of Mutual Funds in India (AMFI)
+    official_url: https://www.mutualfundssahihai.com/en/what-happens-when-mutual-fund-company-shuts-down-gets-sold
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  # HDFC Mutual Fund's official glossary (terminology only; never scheme values).
+  - source_id: hdfc-glossary-a
+    title: "HDFC Mutual Fund - Glossary A (AMC, asset allocation)"
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/glossary/a
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-glossary-d
+    title: "HDFC Mutual Fund - Glossary D (debt fund, IDCW)"
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/glossary/d
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-glossary-e
+    title: "HDFC Mutual Fund - Glossary E (expense ratio, equity fund)"
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/glossary/e
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-glossary-k
+    title: "HDFC Mutual Fund - Glossary K (KYC)"
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/glossary/k
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-glossary-l
+    title: "HDFC Mutual Fund - Glossary L (load, liquidity)"
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/glossary/l
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-glossary-m
+    title: "HDFC Mutual Fund - Glossary M (management fee, mutual fund)"
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/glossary/m
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-glossary-n
+    title: "HDFC Mutual Fund - Glossary N (NAV, NFO)"
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/glossary/n
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-glossary-r
+    title: "HDFC Mutual Fund - Glossary R (redemption, rupee cost averaging)"
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/glossary/r
+    category: investor_education
+    corpus_origin: additional_educational
+    extraction: {content_root: body, start_heading: h1}
+  - source_id: hdfc-glossary-s
+    title: "HDFC Mutual Fund - Glossary S (SIP, SWP)"
+    publisher: HDFC Mutual Fund
+    official_url: https://www.hdfcfund.com/glossary/s
+    category: investor_education
     corpus_origin: additional_educational
     extraction: {content_root: body, start_heading: h1}
 

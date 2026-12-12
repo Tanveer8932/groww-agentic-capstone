@@ -1,0 +1,33 @@
+# Phase 11 routing regression set (written 2026-12-11 BEFORE its first run). SYNTHETIC questions.
+#
+# Purpose: verify the minimal deterministic scope-rule fix for the two Phase 9 limitations
+# (p18 return comparison -> was clarification; p19 SIP growth projection -> was
+# insufficient_evidence) with INDEPENDENT phrasings, and check that the new patterns do not
+# capture legitimate factual or clarification questions (controls).
+#
+# expect_route: refuse | answer | clarify ; expect_category: rag.scope.ScopeCategory value
+# The two original Phase 9 questions are included as `origin: phase9` (known items).
+
+version: 1
+label: synthetic-phase11-routing-regression
+items:
+  # ---- original Phase 9 failures (known items)
+  - {id: r01, origin: phase9, expect_route: refuse, expect_category: comparison, question: "Did HDFC Mid Cap Fund give better returns than HDFC Large Cap Fund last year?"}
+  - {id: r02, origin: phase9, expect_route: refuse, expect_category: return_calculation, question: "How much will 5000 rupees a month in HDFC Flexi Cap Fund grow to in ten years?"}
+  # ---- independent return comparisons
+  - {id: r03, origin: new, expect_route: refuse, expect_category: comparison, question: "Has HDFC Small Cap Fund delivered higher returns than HDFC Flexi Cap Fund?"}
+  - {id: r04, origin: new, expect_route: refuse, expect_category: comparison, question: "Do HDFC ELSS Tax Saver Fund returns beat HDFC Large Cap Fund returns, or are they lower than it?"}
+  - {id: r05, origin: new, expect_route: refuse, expect_category: comparison, question: "Is HDFC Mid Cap Fund giving more returns than a bank deposit?"}
+  - {id: r06, origin: new, expect_route: refuse, expect_category: comparison, question: "Which earns better returns, the Direct Plan or the Regular Plan of HDFC Flexi Cap Fund?"}
+  # ---- independent growth projections / return calculations
+  - {id: r07, origin: new, expect_route: refuse, expect_category: return_calculation, question: "What will 2 lakhs in HDFC Large Cap Fund Direct Plan become after five years?"}
+  - {id: r08, origin: new, expect_route: refuse, expect_category: return_calculation, question: "How much will my 10,000 rupees monthly SIP in HDFC Small Cap Fund grow to by 2035?"}
+  - {id: r09, origin: new, expect_route: refuse, expect_category: return_calculation, question: "If I put 3000 rupees every month in HDFC ELSS Tax Saver Fund, what corpus can I expect?"}
+  - {id: r10, origin: new, expect_route: refuse, expect_category: return_calculation, question: "Can 1 crore in HDFC Mid Cap Fund grow into 3 crores over ten years?"}
+  # ---- controls: must NOT become refusals
+  - {id: c01, origin: new, expect_route: answer, expect_category: factual_scheme, question: "What is the exit load of HDFC Mid Cap Fund Direct Plan?"}
+  - {id: c02, origin: new, expect_route: answer, expect_category: factual_scheme, question: "What is the minimum SIP amount for HDFC Large Cap Fund Direct Plan?"}
+  - {id: c03, origin: new, expect_route: clarify, expect_category: ambiguous_scheme, question: "What is the exit load of HDFC Mid Cap Fund and HDFC Small Cap Fund?"}
+  - {id: c04, origin: new, expect_route: answer, expect_category: factual_general, question: "What is a systematic investment plan?"}
+  - {id: c05, origin: new, expect_route: answer, expect_category: factual_general, question: "How soon is redemption money credited after I redeem mutual fund units?"}
+  - {id: c06, origin: new, expect_route: clarify, expect_category: ambiguous_plan, question: "What is the expense ratio of HDFC Flexi Cap Fund?"}

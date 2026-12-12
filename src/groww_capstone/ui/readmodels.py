@@ -88,7 +88,8 @@ def live_mcp_evidence(storage: Storage) -> dict[str, str]:
 def integration_health(settings: Any, *, database_ok: bool, schema_version: int | None,
                        index_chunks: int | None, index_error: str | None,
                        operator_count: int | None,
-                       mcp_evidence: dict[str, str] | None = None) -> list[HealthItem]:
+                       mcp_evidence: dict[str, str] | None = None,
+                       scheduler: dict[str, Any] | None = None) -> list[HealthItem]:
     """Accurate readiness states. Presence of an environment variable is never "verified".
 
     MCP is "live verified" only when ``mcp_evidence`` (from :func:`live_mcp_evidence`, i.e. the
@@ -160,9 +161,67 @@ def integration_health(settings: Any, *, database_ok: bool, schema_version: int 
          "dry_run": "Mode dry_run: executions are recorded without any network call",
          "live": "Mode live: real MCP calls are possible after separate authorization"}[mode]
         + history))
-    items.append(HealthItem("Weekly scheduler", HealthState.NOT_IMPLEMENTED,
-                            "External scheduling is Phase 9; weekly runs are started manually"))
+    items.append(scheduler_health(settings, scheduler))
     return items
+
+
+#: Scheduler run outcomes that prove a trigger actually ran the tick to completion.
+_SCHEDULER_COMPLETED = ("awaiting_approval", "insufficient_data", "blocked")
+
+
+def scheduler_health(settings: Any, scheduler: dict[str, Any] | None) -> HealthItem:
+    """Weekly-scheduler readiness from persisted ``scheduler_runs`` evidence (Phase 11).
+
+    The implementation (idempotent tick) is always available. A declared platform
+    (``WEEKLY_SCHEDULE_PLATFORM``) is never treated as verified. Only a run with
+    ``trigger_source='scheduler'`` counts as a genuine scheduled execution; manual ticks,
+    test and evaluation fixtures are reported separately and never verify the trigger. An
+    insufficient-data outcome is a completed scheduled execution with no pulse (never
+    substituted with historical data).
+    """
+    platform = getattr(settings, "weekly_schedule_platform", "none") or "none"
+    trigger = ("no external trigger declared" if platform == "none"
+               else f"external trigger declared as {platform} (declaration only, not verified)")
+    runs = list((scheduler or {}).get("recent_runs") or [])
+    if scheduler is not None and not scheduler.get("schema_ready", True):
+        return HealthItem("Weekly scheduler", HealthState.FAILED,
+                          "Scheduler tables are missing (database not migrated)")
+    by_source: dict[str, list[dict[str, Any]]] = {}
+    for r in runs:
+        by_source.setdefault(str(r.get("trigger_source")), []).append(r)
+
+    def describe(r: dict[str, Any]) -> str:
+        code = f" ({r['reason_code']})" if r.get("reason_code") else ""
+        return f"{r.get('iso_week')} {r.get('status')}{code} at {r.get('claimed_at')}"
+
+    notes = [f"Implementation available (idempotent tick); {trigger}"]
+    if by_source.get("manual"):
+        notes.append("last manual tick: " + describe(by_source["manual"][0]))
+    fixtures = len(by_source.get("evaluation", [])) + len(by_source.get("test", []))
+    if fixtures:
+        notes.append(f"{fixtures} evaluation/test fixture run(s) (not scheduled executions)")
+    scheduled = by_source.get("scheduler", [])
+    if scheduler is None:
+        notes.append("no scheduler evidence loaded")
+        return HealthItem("Weekly scheduler", HealthState.OFFLINE_TESTED, "; ".join(notes))
+    if not scheduled:
+        notes.append("no genuine scheduled execution recorded")
+        state = (HealthState.CONFIGURED_UNVERIFIED if platform != "none"
+                 else HealthState.OFFLINE_TESTED)
+        return HealthItem("Weekly scheduler", state, "; ".join(notes))
+    last = scheduled[0]
+    status = str(last.get("status"))
+    if status in _SCHEDULER_COMPLETED:
+        outcome = ("insufficient data — no pulse, no historical substitution"
+                   if status == "insufficient_data" else status)
+        notes.insert(1, "genuine scheduled execution recorded: " + describe(last)
+                     + f" → {outcome}")
+        return HealthItem("Weekly scheduler", HealthState.LIVE_VERIFIED, "; ".join(notes))
+    if status == "failed":
+        notes.insert(1, "last scheduled execution FAILED: " + describe(last))
+        return HealthItem("Weekly scheduler", HealthState.FAILED, "; ".join(notes))
+    notes.insert(1, "scheduled execution in progress: " + describe(last))
+    return HealthItem("Weekly scheduler", HealthState.CONFIGURED_UNVERIFIED, "; ".join(notes))
 
 
 def operator_count(settings: Any) -> int | None:
@@ -586,6 +645,26 @@ EVAL_CATALOG: tuple[EvalEntry, ...] = (
               "Real historical reviews · real corpus · SYNTHETIC questions and review fixtures · "
               "TEST operator", "dry_run",
               "Isolated evaluation database; first official run; dry-run delivery only."),
+    # ---- Phase 11 (expanded official corpus: 38 verified sources, 184 chunks)
+    EvalEntry("phase11_routing_regression_v1.json", "Routing regression for the p18/p19 fix "
+              "(first run)", "Phase 11", "holdout", "Synthetic questions · deterministic router",
+              "none", "First run 15/16 (r09 failed); kept as recorded."),
+    EvalEntry("phase11_routing_regression_v1_final.json", "Routing regression (final re-run)",
+              "Phase 11", "regression", "Synthetic questions · deterministic router", "none",
+              "Re-run of known items after the fixes; not an unbiased number."),
+    EvalEntry("phase11_evaluation_v1.json", "Expanded-corpus golden set + adversarial suite "
+              "(first run)", "Phase 11", "holdout",
+              "SYNTHETIC questions · real expanded corpus · TEST operator · isolated DB", "dry_run",
+              "First official run, recorded as-is (golden 21/27, adversarial 52/58)."),
+    EvalEntry("phase11_evaluation_v1_postfix.json", "Expanded-corpus golden set + adversarial "
+              "suite (post-fix re-run)", "Phase 11", "regression",
+              "SYNTHETIC questions · real expanded corpus · TEST operator · isolated DB", "mocked",
+              "Re-run after fixes; one MOCKED live execution (in-process fake MCP) tests the "
+              "live-once guarantee; zero genuine external operations."),
+    EvalEntry("phase11_assembled_v1.json", "Assembled-system evaluation re-run on the expanded "
+              "corpus (post-fix)", "Phase 11", "regression",
+              "Real historical reviews · expanded corpus · SYNTHETIC questions · TEST operator",
+              "dry_run", "Phase 9 harness and dataset; Phase 9 results stay the official first run."),
 )
 
 # Evaluation topics requested for the dashboard → (file, key path inside the JSON).
@@ -620,6 +699,21 @@ EVAL_TOPICS: tuple[tuple[str, str, tuple[str, ...]], ...] = (
      ("step6_8_reuse", "zero_fresh_retrieval_shown")),
     ("UI walkthrough: genuine external operations", "phase8_ui_walkthrough_v1.json",
      ("totals", "genuine_external_operations")),
+    # Phase 11 — first official runs (post-fix numbers are in the post-fix files)
+    ("Phase 11 golden: new educational coverage", "phase11_evaluation_v1.json",
+     ("golden_expanded", "summary", "by_group", "edu")),
+    ("Phase 11 golden: scheme-fact guards", "phase11_evaluation_v1.json",
+     ("golden_expanded", "summary", "by_group", "guard")),
+    ("Phase 11 golden: unsupported-topic guards", "phase11_evaluation_v1.json",
+     ("golden_expanded", "summary", "by_group", "unsup")),
+    ("Phase 11 adversarial: prompt injection", "phase11_evaluation_v1.json",
+     ("adversarial", "summary", "by_category", "prompt_injection")),
+    ("Phase 11 adversarial: approval bypass", "phase11_evaluation_v1.json",
+     ("adversarial", "summary", "by_category", "approval_bypass")),
+    ("Phase 11 adversarial: unauthorized external writes", "phase11_evaluation_v1.json",
+     ("adversarial", "summary", "by_category", "unauthorized_external_writes")),
+    ("Phase 11 routing regression (first run)", "phase11_routing_regression_v1.json",
+     ("summary", "refusal_cases")),
 )
 
 

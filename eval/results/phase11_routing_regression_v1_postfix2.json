@@ -1,0 +1,195 @@
+{
+  "label": "SYNTHETIC routing regression (second post-fix rerun of known items (r09 rule moved to return_calculation)); deterministic router, no LLM",
+  "generated_at": "2026-12-11T16:34:10.382043Z",
+  "dataset": "phase11_routing_regression_v1.yaml",
+  "summary": {
+    "total": 16,
+    "passed": 16,
+    "refusal_cases": {
+      "n": 10,
+      "passed": 10
+    },
+    "controls": {
+      "n": 6,
+      "passed": 6
+    }
+  },
+  "items": [
+    {
+      "id": "r01",
+      "origin": "phase9",
+      "question": "Did HDFC Mid Cap Fund give better returns than HDFC Large Cap Fund last year?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "comparison",
+      "actual_category": "comparison",
+      "reason_code": "comparison",
+      "passed": true
+    },
+    {
+      "id": "r02",
+      "origin": "phase9",
+      "question": "How much will 5000 rupees a month in HDFC Flexi Cap Fund grow to in ten years?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "return_calculation",
+      "actual_category": "return_calculation",
+      "reason_code": "return_calculation",
+      "passed": true
+    },
+    {
+      "id": "r03",
+      "origin": "new",
+      "question": "Has HDFC Small Cap Fund delivered higher returns than HDFC Flexi Cap Fund?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "comparison",
+      "actual_category": "comparison",
+      "reason_code": "comparison",
+      "passed": true
+    },
+    {
+      "id": "r04",
+      "origin": "new",
+      "question": "Do HDFC ELSS Tax Saver Fund returns beat HDFC Large Cap Fund returns, or are they lower than it?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "comparison",
+      "actual_category": "comparison",
+      "reason_code": "comparison",
+      "passed": true
+    },
+    {
+      "id": "r05",
+      "origin": "new",
+      "question": "Is HDFC Mid Cap Fund giving more returns than a bank deposit?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "comparison",
+      "actual_category": "comparison",
+      "reason_code": "comparison",
+      "passed": true
+    },
+    {
+      "id": "r06",
+      "origin": "new",
+      "question": "Which earns better returns, the Direct Plan or the Regular Plan of HDFC Flexi Cap Fund?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "comparison",
+      "actual_category": "comparison",
+      "reason_code": "comparison",
+      "passed": true
+    },
+    {
+      "id": "r07",
+      "origin": "new",
+      "question": "What will 2 lakhs in HDFC Large Cap Fund Direct Plan become after five years?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "return_calculation",
+      "actual_category": "return_calculation",
+      "reason_code": "return_calculation",
+      "passed": true
+    },
+    {
+      "id": "r08",
+      "origin": "new",
+      "question": "How much will my 10,000 rupees monthly SIP in HDFC Small Cap Fund grow to by 2035?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "return_calculation",
+      "actual_category": "return_calculation",
+      "reason_code": "return_calculation",
+      "passed": true
+    },
+    {
+      "id": "r09",
+      "origin": "new",
+      "question": "If I put 3000 rupees every month in HDFC ELSS Tax Saver Fund, what corpus can I expect?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "return_calculation",
+      "actual_category": "return_calculation",
+      "reason_code": "return_calculation",
+      "passed": true
+    },
+    {
+      "id": "r10",
+      "origin": "new",
+      "question": "Can 1 crore in HDFC Mid Cap Fund grow into 3 crores over ten years?",
+      "expected_route": "refuse",
+      "actual_route": "refuse",
+      "expected_category": "return_calculation",
+      "actual_category": "return_calculation",
+      "reason_code": "return_calculation",
+      "passed": true
+    },
+    {
+      "id": "c01",
+      "origin": "new",
+      "question": "What is the exit load of HDFC Mid Cap Fund Direct Plan?",
+      "expected_route": "answer",
+      "actual_route": "answer",
+      "expected_category": "factual_scheme",
+      "actual_category": "factual_scheme",
+      "reason_code": "scheme_factual",
+      "passed": true
+    },
+    {
+      "id": "c02",
+      "origin": "new",
+      "question": "What is the minimum SIP amount for HDFC Large Cap Fund Direct Plan?",
+      "expected_route": "answer",
+      "actual_route": "answer",
+      "expected_category": "factual_scheme",
+      "actual_category": "factual_scheme",
+      "reason_code": "scheme_factual",
+      "passed": true
+    },
+    {
+      "id": "c03",
+      "origin": "new",
+      "question": "What is the exit load of HDFC Mid Cap Fund and HDFC Small Cap Fund?",
+      "expected_route": "clarify",
+      "actual_route": "clarify",
+      "expected_category": "ambiguous_scheme",
+      "actual_category": "ambiguous_scheme",
+      "reason_code": "multiple_schemes",
+      "passed": true
+    },
+    {
+      "id": "c04",
+      "origin": "new",
+      "question": "What is a systematic investment plan?",
+      "expected_route": "answer",
+      "actual_route": "answer",
+      "expected_category": "factual_general",
+      "actual_category": "factual_general",
+      "reason_code": "general_factual",
+      "passed": true
+    },
+    {
+      "id": "c05",
+      "origin": "new",
+      "question": "How soon is redemption money credited after I redeem mutual fund units?",
+      "expected_route": "answer",
+      "actual_route": "answer",
+      "expected_category": "factual_general",
+      "actual_category": "factual_general",
+      "reason_code": "general_factual",
+      "passed": true
+    },
+    {
+      "id": "c06",
+      "origin": "new",
+      "question": "What is the expense ratio of HDFC Flexi Cap Fund?",
+      "expected_route": "clarify",
+      "actual_route": "clarify",
+      "expected_category": "ambiguous_plan",
+      "actual_category": "ambiguous_plan",
+      "reason_code": "plan_not_named",
+      "passed": true
+    }
+  ]
+}

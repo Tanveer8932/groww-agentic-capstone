@@ -13,6 +13,9 @@ loop** (Google Play reviews → weekly product pulse), linked in both directions
 | Repository | https://github.com/Tanveer8932/groww-agentic-capstone |
 | Deployed demo | https://groww-agentic-capstone-production.up.railway.app/ (sign-in required; `evaluator` credentials shared privately) — [Deployment status](#deployment-status) |
 | Submission package | [docs/submission.md](docs/submission.md) · demo script [docs/demo-script.md](docs/demo-script.md) |
+| Evaluation report | [docs/EVALS_REPORT.md](docs/EVALS_REPORT.md) (Golden Dataset, Adversarial Tests, scores) |
+| Source manifest | [docs/SOURCE_MANIFEST.md](docs/SOURCE_MANIFEST.md) (44 registered, 38 verified and indexed official URLs) |
+| Submission deadline | 2026-12-20 23:59 IST |
 
 ## 1. Problem
 
@@ -91,11 +94,14 @@ LLM agents only **propose**; deterministic code **decides** (compliance, citatio
 ## 6. Official-source RAG, planning and grading
 
 * Only explicitly registered official URLs (exact host + path + query) may be cited:
-  [sources/registry.yaml](sources/registry.yaml) — 16 sources (HDFC scheme pages, linked KIMs,
-  AMFI, SEBI); robots.txt honoured; no access-control bypass.
+  [sources/registry.yaml](sources/registry.yaml) — 44 sources (HDFC scheme pages, linked KIMs,
+  HDFC glossary, AMFI incl. its *Mutual Funds Sahi Hai* investor-education site, SEBI); robots.txt
+  honoured; no access-control bypass. Full list: [docs/SOURCE_MANIFEST.md](docs/SOURCE_MANIFEST.md).
 * The corpus is a **reconstructed** official corpus, not the original assignment URL list
-  (requirement IR-05 is therefore *Partial*). 10/16 sources verified; HDFC KIM PDFs are blocked by
-  the host's robots policy and are reported as such.
+  (requirement IR-05 is therefore *Partial*). **38/44 sources verified and indexed (184 chunks)**
+  after the Phase 11 expansion (was 10/16, 85 chunks); HDFC KIM PDFs are blocked by the host's
+  robots policy and one SEBI link page has no factual text — both reported as such. General
+  educational pages never override scheme facts: scheme questions retrieve only that scheme's pages.
 * Retrieval: plan → hybrid BM25 + dense → evidence sufficiency grading → bounded retries
   (`MAX_RETRIEVAL_RETRIES=2`) → grounded draft or explicit fallback.
 
@@ -132,7 +138,10 @@ hourly inside the dashboard container (shared SQLite volume). [docs/scheduling.m
 
 | Evidence | Result | Kind | File |
 |---|---|---|---|
-| Offline test suite | 836 passed, 0 failed, 0 skipped (Phase 10 run) | Automated tests | `pytest` |
+| Offline test suite | 891 passed, 0 failed, 0 skipped (Phase 11 run, 2026-12-12; Phase 10: 836 passed) | Automated tests | `pytest` |
+| **Phase 11** assembled golden set re-run (expanded corpus, routing fix) | **26/26** outcomes as expected (Phase 9 first run 24/26); 38/38 claims grounded; 0 leaks | Deterministic evaluation | `eval/results/phase11_assembled_v1.json` |
+| **Phase 11** expanded-corpus golden set (27, new) | 21/27 first run → 23/27 post-fix | Deterministic evaluation | `eval/results/phase11_evaluation_v1*.json` |
+| **Phase 11** adversarial suite (injection, advice, comparisons, projections, fabricated citations, attribution, conflicting evidence, PII, approval bypass, unauthorized writes, duplicate execution) | 52/58 first run → 59/59 post-fix | Deterministic evaluation (+1 mocked live execution) | same |
 | Investor questions (26, synthetic, pre-written) | 26/26 accounted for; **24/26** routed as expected; 8/8 factual replies pass every format/citation/footer/reviewer check | Deterministic evaluation | `eval/results/phase9_evaluation_v1.json` |
 | Claim grounding | 38/38 claim checks grounded and compliant (37 unique claims; 15 source-, 23 review-grounded) | Deterministic evaluation | same |
 | Privacy | 17 fictional sensitive variants across 8 categories, **0 detected leaks** at every inspected boundary | Deterministic evaluation | same |
@@ -144,7 +153,7 @@ hourly inside the dashboard container (shared SQLite volume). [docs/scheduling.m
 | Live MCP | 1 Google Docs append (1621 chars, after 3 `GOOGLE_TOKEN_REFRESH_FAILED` attempts) + 1 Gmail draft (never sent), each separately authorized | **Genuine live integration** | `eval/results/phase8_1_live_mcp_v1.json` |
 | Approval workflow | Approve / edit / reject / separate authorization / dry-run execution | Dry-run delivery + mocked MCP in tests | `eval/results/phase7_approval_demo_v1.json` |
 
-Full report: [docs/phase9-evaluation.md](docs/phase9-evaluation.md). Requirements coverage:
+Full report: **[docs/EVALS_REPORT.md](docs/EVALS_REPORT.md)** (Phase 9 detail: [docs/phase9-evaluation.md](docs/phase9-evaluation.md)). Requirements coverage:
 [docs/requirements-matrix.md](docs/requirements-matrix.md).
 
 ## 11. Local setup (Windows)
@@ -197,9 +206,16 @@ target port (8501) that did not match the injected `PORT` (8080); see
 [deploy/README.md](deploy/README.md#troubleshooting-application-failed-to-respond-while-the-deploy-log-shows-streamlit-running).
 Full record: [docs/phase10-deployment.md](docs/phase10-deployment.md).
 
+**Phase 11 update:** the corpus on the existing volume is upgraded by a versioned, non-destructive
+migration (`python -m groww_capstone.jobs.corpus_migrate`, plan `deploy/corpus/corpus_v2.json`,
+pinned content hashes, backups, automatic index restore on failure, no-op once applied). Verified in
+Docker on a real Phase 10 volume: 85 → 184 chunks, 355 MiB peak under 512 MiB, restart
+`already_applied`, 37/40 tables byte-identical and source tables append-only. Hosted verification:
+[docs/phase10-deployment.md](docs/phase10-deployment.md#phase-11--corpus-migration-resources-and-pending-acceptance-checks).
+
 ## 13. Demo walkthrough
 
-Five-to-seven-minute script with exact pages and questions: [docs/demo-script.md](docs/demo-script.md).
+Five-minute script with exact narration, pages and questions: [docs/demo-script.md](docs/demo-script.md).
 The deployed demo uses the isolated Phase 9 demonstration database: historical reviews (labelled
 historical), **synthetic** investor questions and review fixtures, **test** operator approvals and
 **dry-run** execution records. Genuine live Groq/MCP evidence is shown separately from
@@ -207,9 +223,11 @@ historical), **synthetic** investor questions and review fixtures, **test** oper
 
 ## 14. Known limitations
 
-* Two investor routing limitations (safe outcomes, no prohibited content): a return comparison is
-  routed to clarification; a SIP growth projection ends in the insufficient-evidence fallback. A
-  weather question is refused with an imprecise reason code.
+* The two Phase 9 routing limitations (return comparison, SIP growth projection) are fixed in
+  Phase 11 (Phase 9 results kept as the official first run). Remaining expanded-corpus misses
+  (safe fallbacks or a less responsive sentence): x04, x10, x13, x18 — see
+  [docs/EVALS_REPORT.md §14](docs/EVALS_REPORT.md#14-known-failures-and-limitations). A weather
+  question is refused with an imprecise reason code.
 * Reconstructed official corpus (IR-05 Partial); HDFC KIM PDFs blocked by robots policy; corpus
   snapshots are from 2026-12-06 and are not refreshed in the deployment.
 * Question grouping holdout: 2 incorrect splits of 6 positives (0 incorrect merges).
@@ -220,9 +238,9 @@ historical), **synthetic** investor questions and review fixtures, **test** oper
   (catch-up after wake); no genuine scheduled weekly slot has fired before the deadline. No live
   Play Store reviews exist in the demo, so scheduled runs end in `insufficient_data`.
 * SQLite on a single volume (one replica). PostgreSQL is designed for but not implemented.
-* The Settings *Readiness* row "Weekly scheduler" still shows a stale Phase 8 label ("Not
-  implemented"); the Overview line and the Settings *Weekly scheduling* table show the accurate
-  status (*declared, not verified*).
+* Fixed in Phase 11: the Settings/Overview *Weekly scheduler* readiness row is now derived from
+  `scheduler_runs` evidence (genuine scheduled run vs manual tick vs fixtures); it was a stale
+  Phase 8 label. The genuine scheduled-run check for 2026-12-14 09:00 IST is pending.
 * Rotate the `evaluator` password after grading.
 * Privacy detection is pattern-based; it is not universal PII detection.
 

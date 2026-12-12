@@ -77,6 +77,10 @@ desktop.ini
 !eval/results/
 eval/results/*
 !eval/results/*.json
+# Phase 11: invalid (mislabelled LLM-enabled) runs kept for transparency, never scored
+!eval/results/phase11_invalid_llm_enabled/
+!eval/results/phase11_invalid_llm_enabled/*.json
+!eval/results/phase11_invalid_llm_enabled/README.md
 # Deployment seed: isolated demonstration DB (labelled) + official-source index and sanitized
 # snapshots of registered public official pages. See deploy/README.md and seed_manifest.json.
 !deploy/seed/

@@ -29,7 +29,9 @@ def test_health_never_claims_live_verification_from_configuration(clean_env: Pat
     assert items["Groq LLM"].state is rm.HealthState.CONFIGURED_UNVERIFIED
     assert items["MCP (Google Workspace)"].state is rm.HealthState.CONFIGURED_UNVERIFIED
     assert items["Groq LLM"].tone == "warning"  # never the green success tone
-    assert items["Weekly scheduler"].state is rm.HealthState.NOT_IMPLEMENTED
+    # Phase 11: the scheduler is implemented; without persisted evidence it is never verified
+    assert items["Weekly scheduler"].state is rm.HealthState.OFFLINE_TESTED
+    assert "Not implemented" not in items["Weekly scheduler"].label
     blob = " ".join(i.detail for i in items.values())
     assert "gsk_synthetic_value_123" not in blob and "synthetic-token-12345" not in blob
 

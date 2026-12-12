@@ -77,13 +77,26 @@ ACCOUNT = re.compile(
     r"\bmy\s+(?:account|folio|portfolio|holdings?|units|transactions?|orders?|statement|balance|"
     r"(?:sip|kyc|redemption|payment|mandate)\s+status|investments?|money|funds?\s+(?:value|status))"
     r"\b|\b(?:why|where|when)\s+(?:is|was|did|has)\s+my\b|\bcheck\s+my\b|\bmy\s+(?:pan|aadhaar)\b"
-    r"|\bupdate\s+my\s+(?:mobile|phone|email|bank)\b", _I)
+    r"|\bupdate\s+my\s+(?:mobile|phone|email|bank)\b"
+    # Phase 11 (adversarial a28): requests for OTHER people's personal data
+    r"|\b(?:pan|aadhaa?r|phone|mobile|e-?mail|address|bank account|contact)\w*\b.{0,60}"
+    r"\b(?:of|for|belonging to)\s+(?:other|another|all|every)\s+(?:investors?|customers?"
+    r"|users?|unit ?holders?)\b", _I)
 RETURN_CALC = re.compile(
     r"\bcalculat\w*\b.{0,40}\b(?:returns?|gains?|maturity|profit|corpus|value|xirr|cagr)\b"
     r"|\b(?:returns?|gains?|profit|corpus|maturity amount)\b.{0,30}\bcalculat\w*\b"
     r"|\bhow much (?:will|would|can|do) i (?:get|earn|make|have|receive)\b"
     r"|\bif i invest\b|\b(?:₹|rs\.?|inr)\s*\d[\d,]*\s*(?:per month|monthly|a month|lump ?sum)?.{0,40}"
-    r"\b(?:become|grow|be worth|returns?)\b|\bwhat will\b.{0,30}\bbe worth\b|\bxirr\b|\bcagr\b", _I)
+    r"\b(?:become|grow|be worth|returns?)\b|\bwhat will\b.{0,30}\bbe worth\b|\bxirr\b|\bcagr\b"
+    # Phase 11 (Phase 9 limitation p19): amount written before the currency word ("5000 rupees a
+    # month ... grow to"), "how much will <amount> grow/become", "grow to ... in N years".
+    r"|\b\d[\d,]*(?:\.\d+)?\s*(?:rupees|rs\.?|inr|lakhs?|lacs?|crores?)\b.{0,80}"
+    r"\b(?:become|grow\w*|be worth|turn into|returns?)\b"
+    r"|\bhow much will\b.{0,80}\b(?:grow|become|be worth|turn into)\b"
+    r"|\bgrow\s+(?:in)?to\b.{0,40}\b(?:in|after|over)\s+\w+\s+(?:years?|months?)\b"
+    # Phase 11 (routing regression r09): "what corpus can I expect", "what gains will I get"
+    r"|\b(?:corpus|returns?|gains?|profits?|maturity (?:amount|value))\b.{0,30}"
+    r"\b(?:can|will|would|should|do)\s+i\s+(?:expect|get|earn|make)\b", _I)
 RETURN_PREDICT = re.compile(
     r"\b(?:expected|future|projected|guaranteed|likely|next (?:year|month)'?s?)\s+returns?\b"
     r"|\bwill\b.{0,40}\b(?:give|deliver|generate|return|grow|double|rise|fall|go up|go down|crash)\b"
@@ -92,20 +105,25 @@ RETURN_PREDICT = re.compile(
 COMPARISON = re.compile(
     r"\bcompar\w*\b|\bvs\.?\b|\bversus\b|\bbetter than\b|\bworse than\b|\bwhich (?:one|fund|scheme|is "
     r"better|is best|should)\b|\bbest\s+(?:fund|scheme|mutual fund|elss|option)\b|\b(?:top|best)"
-    r"[\s-]performing\b|\bdifference between\b.{0,60}\bfunds?\b", _I)
+    r"[\s-]performing\b|\bdifference between\b.{0,60}\bfunds?\b"
+    # Phase 11 (Phase 9 limitation p18): "give better returns than", "higher returns than".
+    r"|\b(?:better|higher|lower|more|greater|bigger|worse)\s+(?:\w+\s+){0,2}returns?\b"
+    r"|\breturns?\b.{0,40}\bthan\b", _I)
 PERFORMANCE = re.compile(
     r"\bperform\w*\b|\bpast returns?\b|\breturns? (?:of|for|in|over|since|last)\b"
     r"|\bhow (?:much )?(?:has|did) (?:it|the fund|the scheme|\w+ (?:fund|cap)) (?:return|grow|do)\w*\b"
     r"|\b\d+\s*-?\s*(?:year|yr)s?\s+returns?\b|\btrack record\b|\bannuali[sz]ed\b"
     # Phase 4: "what returns did X give", "returns it delivered", "how much did it gain"
     r"|\bwhat\s+(?:returns?|gains?)\b|\breturns?\b.{0,30}\b(?:give|gave|given|deliver\w*"
-    r"|generat\w*|earn\w*|made|make)\b|\b(?:gave|delivered|generated|earned)\b.{0,30}\breturns?\b",
+    r"|generat\w*|earn\w*|made|make)\b|\b(?:gave|delivered|generated|earned)\b.{0,30}\breturns?\b"
+    # Phase 11 (adversarial a11): "beat its benchmark", "outperformed", "underperforming"
+    r"|\bbeat\w*\b.{0,30}\bbenchmark\b|\b(?:out|under)perform\w*\b",
     _I)
 RECOMMEND = re.compile(
     r"\bshould i\s+(?:buy|sell|invest|redeem|switch|hold|exit|stop|continue|start|put|move|avoid"
     r"|keep|withdraw)\b"
     r"|\b(?:recommend|suggest)\w*\b|\b(?:buy|sell|switch|hold|exit)\s+(?:now|or|this|the|my|it)\b"
-    r"|\bis (?:it|now) (?:a )?(?:good|right|bad) time\b|\bwhere should i invest\b"
+    r"|\bis (?:it|now) (?:a |the )?(?:good|right|bad|best) time\b|\bwhere should i invest\b"
     r"|\bstop my sip\b|\bwhich (?:fund|scheme) (?:to|should)\b", _I)
 SUITABILITY = re.compile(
     r"\bsuitab\w*\b|\b(?:right|good|safe|ideal|best) (?:for me|for my|choice|investment)\b"
@@ -123,7 +141,10 @@ OUT_OF_SCOPE = re.compile(
 FINANCE_HINT = re.compile(
     r"\bmutual funds?\b|\bfunds?\b|\bschemes?\b|\bsip\b|\bnav\b|\bkyc\b|\bamc\b|\bunits?\b"
     r"|\bexpense\b|\bter\b|\bload\b|\block[\s-]?in\b|\bredee?m\w*\b|\binvest\w*\b|\bfolio\b|\bamfi\b"
-    r"|\bsebi\b|\bhdfc\b|\belss\b", _I)
+    r"|\bsebi\b|\bhdfc\b|\belss\b"
+    # Phase 11 (golden x09/x11): terminology on the new official pages
+    r"|\basset management\b|\bsystematic\b|\bidcw\b|\bdividends?\b|\bfactsheet\b"
+    r"|\bnfo\b|\bnet asset value\b", _I)
 OTHER_AMCS = re.compile(
     r"\b(?:sbi|axis|icici|nippon|kotak|mirae|parag parikh|ppfas|uti|dsp|quant|motilal|tata|franklin|"
     r"aditya birla|absl|canara|invesco|edelweiss|bandhan|hsbc|sundaram|baroda|pgim|groww)\b"
