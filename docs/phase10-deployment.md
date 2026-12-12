@@ -223,3 +223,19 @@ Until then the scheduler remains *implemented, trigger declared, not yet verifie
   (`EXTERNAL_ACTION_MODE=dry_run`, no MCP/LLM secrets).
 * Still required before any further live use: rotate the Google OAuth client/tokens and the MCP
   bearer token (checklist in `deploy/README.md`).
+
+## Phase 11 hosted verification (2026-12-12, commit 7759a9c)
+
+Read-only authenticated browser smoke (headless Edge via the DevTools protocol, operator
+`evaluator`, **one sign-in per run**, password never printed or stored).
+
+| Check | Result | Evidence |
+|---|---|---|
+| HTTPS + `/_stcore/health` | 200 `ok` | curl |
+| Access gate before sign-in | shown; 0 metrics and 0 navigation links before sign-in | `eval/results/phase11_deployed_smoke_v1.json` |
+| 8 pages (Overview, Investor Queue, Weekly Pulse, Canonical Library, Approval Center, Official Sources, Evaluations, Settings) | 8/8: h1 matches, 0 exceptions, 0 errors; password never in page text | same |
+| Corpus migration on the existing Railway volume | applied: knowledge index **184 chunks** (manifest verified on load); Overview **Verified sources 38 / 44** (was 85 chunks, 10/16) | same |
+| Existing data preserved | Overview counts after migration equal the pre-migration volume: 67 accepted questions, 97 historical reviews, 8 weekly runs, 65 drafts awaiting review, 1 approved explainer | same; DB fingerprint in the local Docker upgrade test |
+| Configuration | schema v7, `dry_run`, no recorded live delivery, Groq/MCP not configured | same |
+| Phase 11 evaluation evidence visible | Evaluations lists the Phase 11 entries | same |
+| Persistence marker | one synthetic question submitted, not processed: Accepted 67 → **68**, Pending 0 → **1** | `eval/results/phase11_deployed_smoke_v2_marker.json` |
